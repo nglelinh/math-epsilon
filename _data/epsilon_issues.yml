@@ -1,1 +1,226 @@
-issues: []
+issues:
+- slug: so-01
+  issue: '1'
+  year: 2015
+  date_label: Tháng 2/2015
+  label: Số 1
+  title: Tạp chí Epsilon — Số 1 (Tháng 2/2015)
+  pages: '154'
+  cover: /public/epsilon/so-01/photos/cover.webp
+  url: /epsilon/so-01/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: '5'
+    url: /epsilon/so-01/loi-ngo/
+  - slug: 02-so-phuc-va-da-thuc
+    section: Chuyên đề
+    title: Số phức và đa thức
+    pages: 9–20
+    url: /epsilon/so-01/so-phuc-va-da-thuc/
+  - slug: 03-thuat-toan-phuc-hoi-so-huu-ti
+    section: Thuật toán & Số học
+    title: Thuật toán phục hồi số hữu tỉ
+    pages: 21–30
+    url: /epsilon/so-01/thuat-toan-phuc-hoi-so-huu-ti/
+  - slug: 04-toan-hoc-giai-tri-va-cac-bai-toan-doi-non
+    section: Toán học giải trí
+    title: Toán học giải trí và các bài toán đội nón
+    pages: 31–46
+    url: /epsilon/so-01/toan-hoc-giai-tri-va-cac-bai-toan-doi-non/
+  - slug: 05-ve-bai-hinh-hoc-thi-vmo-2015
+    section: Chuyên đề VMO 2015
+    title: Về bài hình học thi VMO 2015
+    pages: 47–56
+    url: /epsilon/so-01/ve-bai-hinh-hoc-thi-vmo-2015/
+  - slug: 06-ve-bai-bat-dang-thuc-trong-de-thi-vmo-2015
+    section: Chuyên đề VMO 2015
+    title: Về bài bất đẳng thức trong đề thi VMO 2015
+    pages: 57–100
+    url: /epsilon/so-01/ve-bai-bat-dang-thuc-trong-de-thi-vmo-2015/
+  - slug: 07-phan-tich-va-mo-rong-trong-cac-bai-toan-to-hop
+    section: Tổ hợp
+    title: Phân tích và mở rộng trong các bài toán tổ hợp
+    pages: 101–138
+    url: /epsilon/so-01/phan-tich-va-mo-rong-trong-cac-bai-toan-to-hop/
+  - slug: 08-cac-van-de-co-dien-va-hien-dai
+    section: Các vấn đề cổ điển và hiện đại
+    title: Các vấn đề cổ điển và hiện đại
+    pages: 139–146
+    url: /epsilon/so-01/cac-van-de-co-dien-va-hien-dai/
+  - slug: 09-bai-toan-chuyen-xe-bus
+    section: Toán học ứng dụng
+    title: Bài toán chuyến xe Bus
+    pages: 147–150
+    url: /epsilon/so-01/bai-toan-chuyen-xe-bus/
+  - slug: 10-nhan-xet-ve-ky-thi-vmo-2015
+    section: Chuyên đề VMO 2015
+    title: Nhận xét về kỳ thi VMO 2015
+    pages: 151–154
+    url: /epsilon/so-01/nhan-xet-ve-ky-thi-vmo-2015/
+- slug: so-02
+  issue: '2'
+  year: 2015
+  date_label: Tháng 4/2015
+  label: Số 2
+  title: Tạp chí Epsilon — Số 2 (Tháng 4/2015)
+  pages: '197'
+  cover: /public/epsilon/so-02/photos/cover.webp
+  url: /epsilon/so-02/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ cho Epsilon số 2
+    pages: 5–6
+    url: /epsilon/so-02/loi-ngo/
+  - slug: 02-laurent-schwartz
+    section: Chân dung nhà toán học
+    title: Nhân 100 năm ngày sinh Laurent Schwartz
+    pages: 9–14
+    url: /epsilon/so-02/laurent-schwartz/
+  - slug: 03-phuong-trinh-dai-so-mot-an-so
+    section: Chuyên đề
+    title: Phương trình đại số một ẩn số
+    pages: 15–34
+    url: /epsilon/so-02/phuong-trinh-dai-so-mot-an-so/
+  - slug: 04-evariste-galois
+    section: Chân dung nhà toán học
+    title: Évariste Galois
+    pages: 35–40
+    url: /epsilon/so-02/evariste-galois/
+  - slug: 05-nghich-dao-mobius
+    section: Chuyên đề
+    title: Nghịch đảo Möbius
+    pages: 41–52
+    url: /epsilon/so-02/nghich-dao-mobius/
+  - slug: 06-cac-bai-toan-doi-non
+    section: Toán học giải trí
+    title: Các bài toán đội nón
+    pages: 53–72
+    url: /epsilon/so-02/cac-bai-toan-doi-non/
+  - slug: 07-bai-toan-frobenius-ve-nhung-dong-xu
+    section: Chuyên đề
+    title: Bài toán Frobenius về những đồng xu
+    pages: 73–88
+    url: /epsilon/so-02/bai-toan-frobenius-ve-nhung-dong-xu/
+  - slug: 08-viet-nam-tst-2015
+    section: Các kỳ thi
+    title: 'Đề thi Việt Nam TST 2015: Nhận xét và gợi ý giải'
+    pages: 89–96
+    url: /epsilon/so-02/viet-nam-tst-2015/
+  - slug: 09-hai-bai-hinh-tst-2015
+    section: Các kỳ thi
+    title: Lời giải và bình luận hai bài hình thi chọn đội tuyển Việt Nam 2015
+    pages: 97–114
+    url: /epsilon/so-02/hai-bai-hinh-tst-2015/
+  - slug: 10-cac-van-de-co-dien-va-hien-dai
+    section: Chuyên mục
+    title: Các vấn đề cổ điển và hiện đại
+    pages: 115–120
+    url: /epsilon/so-02/cac-van-de-co-dien-va-hien-dai/
+  - slug: 11-bat-dang-thuc-shapiro
+    section: Chuyên mục
+    title: Bất đẳng thức Shapiro
+    pages: 121–124
+    url: /epsilon/so-02/bat-dang-thuc-shapiro/
+  - slug: 12-mo-rong-dinh-ly-hinh-hoc-co-dien
+    section: Hình học
+    title: Phương pháp mở rộng và sáng tạo các định lý hình học cổ điển
+    pages: 125–152
+    url: /epsilon/so-02/mo-rong-dinh-ly-hinh-hoc-co-dien/
+  - slug: 13-fibonacci-and-lucas-numbers
+    section: Chuyên đề
+    title: 'Inequalities: A Journey into Fibonacci & Lucas Numbers'
+    pages: 153–182
+    url: /epsilon/so-02/fibonacci-and-lucas-numbers/
+  - slug: 14-toan-hoc-trong-mat-ai
+    section: Giới thiệu sách
+    title: Toán học trong mắt ai
+    pages: 183–197
+    url: /epsilon/so-02/toan-hoc-trong-mat-ai/
+- slug: so-03
+  issue: '3'
+  year: 2015
+  date_label: Tháng 6/2015
+  label: Số 3
+  title: Tạp chí Epsilon — Số 3 (Tháng 6/2015)
+  pages: '237'
+  cover: /public/epsilon/so-03/photos/cover.webp
+  url: /epsilon/so-03/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: 3–5
+    url: /epsilon/so-03/loi-ngo/
+  - slug: 02-ma-tran-ngau-nhien
+    section: Toán học hiện đại
+    title: Ma trận ngẫu nhiên
+    pages: 9–28
+    url: /epsilon/so-03/ma-tran-ngau-nhien/
+  - slug: 03-vinh-thuc
+    section: Toán học hiện đại
+    title: Vĩnh thức
+    pages: 29–60
+    url: /epsilon/so-03/vinh-thuc/
+  - slug: 04-tu-hoc-la-tot-nhung-co-thay-tot-hon
+    section: Giảng dạy toán học
+    title: Tự học là tốt nhưng có thầy tốt hơn
+    pages: 61–70
+    url: /epsilon/so-03/tu-hoc-la-tot-nhung-co-thay-tot-hon/
+  - slug: 05-thu-cua-kapitsa-ve-khoa-hoc
+    section: Lịch sử khoa học
+    title: Thư của Kapitsa về khoa học
+    pages: 71–80
+    url: /epsilon/so-03/thu-cua-kapitsa-ve-khoa-hoc/
+  - slug: 06-nhung-triet-ly-song-cua-einstein
+    section: Lịch sử khoa học
+    title: Những triết lý sống của Einstein
+    pages: 81–88
+    url: /epsilon/so-03/nhung-triet-ly-song-cua-einstein/
+  - slug: 07-loi-giai-va-binh-luan-de-thi-tst-2015
+    section: Toán sơ cấp
+    title: Lời giải và bình luận đề thi TST 2015
+    pages: 89–104
+    url: /epsilon/so-03/loi-giai-va-binh-luan-de-thi-tst-2015/
+  - slug: 08-martin-gardner-nguoi-lam-vuon-cua-toan-hoc
+    section: Danh nhân toán học
+    title: Martin Gardner - Người làm vườn của toán học
+    pages: 105–122
+    url: /epsilon/so-03/martin-gardner-nguoi-lam-vuon-cua-toan-hoc/
+  - slug: 09-cuc-tri-tap-hop
+    section: Tổ hợp & Giải tích
+    title: Cực trị tập hợp
+    pages: 123–174
+    url: /epsilon/so-03/cuc-tri-tap-hop/
+  - slug: 10-mot-bai-toan-so-hoc-hay-voi-nhieu-cach-giai
+    section: Olympic & Toán sơ cấp
+    title: Một bài toán số học hay với nhiều cách giải
+    pages: 175–180
+    url: /epsilon/so-03/mot-bai-toan-so-hoc-hay-voi-nhieu-cach-giai/
+  - slug: 11-dinh-ly-carnot-va-ung-dung
+    section: Hình học
+    title: Định lý Carnot và ứng dụng
+    pages: 181–192
+    url: /epsilon/so-03/dinh-ly-carnot-va-ung-dung/
+  - slug: 12-ve-mot-bai-toan-hinh-hoc-tu-dien-dan-aops
+    section: Hình học
+    title: Về một bài toán hình học từ diễn đàn AoPS
+    pages: 193–204
+    url: /epsilon/so-03/ve-mot-bai-toan-hinh-hoc-tu-dien-dan-aops/
+  - slug: 13-dinh-ly-buom-kep-doi-voi-tu-giac
+    section: Hình học
+    title: Định lý bướm kép đối với tứ giác
+    pages: 205–210
+    url: /epsilon/so-03/dinh-ly-buom-kep-doi-voi-tu-giac/
+  - slug: 14-dem-truoc-nhung-ban-thao-sap-in
+    section: Diễn đàn & Điểm sách
+    title: Đêm trước những bản thảo sắp in
+    pages: 211–222
+    url: /epsilon/so-03/dem-truoc-nhung-ban-thao-sap-in/
+  - slug: 15-cac-van-de-co-dien-va-hien-dai
+    section: Chuyên mục bài toán
+    title: Các vấn đề cổ điển và hiện đại
+    pages: 223–237
+    url: /epsilon/so-03/cac-van-de-co-dien-va-hien-dai/

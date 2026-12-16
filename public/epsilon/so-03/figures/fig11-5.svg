@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 340" font-family="system-ui, sans-serif">
+<rect width="490" height="340" fill="#ffffff"/>
+<circle cx="224.0" cy="106.5" r="75.6" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="142.6" cy="237.7" r="71.5" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="334.6" cy="270.8" r="71.0" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="180" y1="45" x2="267.9" y2="168.0" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="85" y1="280" x2="200.2" y2="195.3" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="405" y1="280" x2="264.2" y2="261.7" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="224.0" y1="-73.5" x2="224.0" y2="286.5" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="6,4"/>
+<line x1="12.6" y1="362.2" x2="272.6" y2="113.2" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="6,4"/>
+<line x1="501.5" y1="338.3" x2="167.7" y2="203.4" stroke="#ea580c" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polygon points="180,45 85,280 405,280" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="180.0" cy="45.0" r="2.4" fill="#1e293b"/>
+<text x="170.0" y="37.0" font-size="12" text-anchor="middle" fill="#1e293b">A</text>
+<circle cx="85.0" cy="280.0" r="2.4" fill="#1e293b"/>
+<text x="73.0" y="292.0" font-size="12" text-anchor="middle" fill="#1e293b">B</text>
+<circle cx="405.0" cy="280.0" r="2.4" fill="#1e293b"/>
+<text x="417.0" y="292.0" font-size="12" text-anchor="middle" fill="#1e293b">C</text>
+<circle cx="264.2" cy="280.0" r="2.4" fill="#15803d"/>
+<text x="268.2" y="295.0" font-size="12" text-anchor="middle" fill="#15803d">N<tspan dy="3" font-size="9">a</tspan></text>
+<circle cx="200.2" cy="280.0" r="2.4" fill="#db2777"/>
+<text x="196.2" y="295.0" font-size="12" text-anchor="middle" fill="#db2777">P<tspan dy="3" font-size="9">a</tspan></text>
+<circle cx="232.2" cy="280.0" r="2.4" fill="#dc2626"/>
+<text x="232.2" y="295.0" font-size="12" text-anchor="middle" fill="#dc2626">X<tspan dy="3" font-size="9">a</tspan></text>
+<circle cx="283.5" cy="153.1" r="2.4" fill="#15803d"/>
+<text x="295.5" y="149.1" font-size="12" text-anchor="middle" fill="#15803d">N<tspan dy="3" font-size="9">b</tspan></text>
+<circle cx="328.5" cy="200.1" r="2.4" fill="#db2777"/>
+<text x="340.5" y="210.1" font-size="12" text-anchor="middle" fill="#db2777">P<tspan dy="3" font-size="9">b</tspan></text>
+<circle cx="306.0" cy="176.6" r="2.4" fill="#dc2626"/>
+<text x="318.0" y="180.6" font-size="12" text-anchor="middle" fill="#dc2626">X<tspan dy="3" font-size="9">b</tspan></text>
+<circle cx="130.6" cy="167.2" r="2.4" fill="#15803d"/>
+<text x="116.6" y="165.2" font-size="12" text-anchor="middle" fill="#15803d">N<tspan dy="3" font-size="9">c</tspan></text>
+<circle cx="149.6" cy="120.2" r="2.4" fill="#db2777"/>
+<text x="135.6" y="116.2" font-size="12" text-anchor="middle" fill="#db2777">P<tspan dy="3" font-size="9">c</tspan></text>
+<circle cx="140.1" cy="143.7" r="2.4" fill="#dc2626"/>
+<text x="126.1" y="141.7" font-size="12" text-anchor="middle" fill="#dc2626">X<tspan dy="3" font-size="9">c</tspan></text>
+<circle cx="224.0" cy="106.5" r="2.4" fill="#2563eb"/>
+<text x="234.0" y="110.5" font-size="12" text-anchor="middle" fill="#2563eb">A<tspan dy="3" font-size="9">1</tspan></text>
+<circle cx="142.6" cy="237.7" r="2.4" fill="#2563eb"/>
+<text x="152.6" y="247.7" font-size="12" text-anchor="middle" fill="#2563eb">B<tspan dy="3" font-size="9">1</tspan></text>
+<circle cx="334.6" cy="270.8" r="2.4" fill="#2563eb"/>
+<text x="342.6" y="262.8" font-size="12" text-anchor="middle" fill="#2563eb">C<tspan dy="3" font-size="9">1</tspan></text>
+<circle cx="267.9" cy="168.0" r="2.4" fill="#1e293b"/>
+<text x="255.9" y="172.0" font-size="12" text-anchor="middle" fill="#1e293b">T<tspan dy="3" font-size="9">a</tspan></text>
+<circle cx="200.2" cy="195.3" r="2.4" fill="#1e293b"/>
+<text x="212.2" y="203.3" font-size="12" text-anchor="middle" fill="#1e293b">T<tspan dy="3" font-size="9">b</tspan></text>
+<circle cx="264.2" cy="261.7" r="2.4" fill="#1e293b"/>
+<text x="252.2" y="257.7" font-size="12" text-anchor="middle" fill="#1e293b">T<tspan dy="3" font-size="9">c</tspan></text>
+</svg>

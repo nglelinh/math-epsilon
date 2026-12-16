@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140" width="380" height="140">
+<defs><marker id="ab8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#222"/></marker></defs>
+<rect width="380" height="140" fill="#fff"/>
+<!-- Left bolt -->
+<rect x="25" y="50" width="26" height="44" rx="2" fill="#e6e6e6" stroke="#222" stroke-width="1.5"/>
+<line x1="25" y1="62" x2="51" y2="62" stroke="#222" stroke-width="1"/>
+<line x1="25" y1="82" x2="51" y2="82" stroke="#222" stroke-width="1"/>
+<rect x="51" y="61" width="150" height="22" fill="#f5f5f5" stroke="#222" stroke-width="1.4"/>
+<!-- Threads on left bolt -->
+<g stroke="#444" stroke-width="1.2">
+  <line x1="65" y1="61" x2="72" y2="83"/><line x1="75" y1="61" x2="82" y2="83"/><line x1="85" y1="61" x2="92" y2="83"/>
+  <line x1="95" y1="61" x2="102" y2="83"/><line x1="105" y1="61" x2="112" y2="83"/><line x1="115" y1="61" x2="122" y2="83"/>
+  <line x1="125" y1="61" x2="132" y2="83"/><line x1="135" y1="61" x2="142" y2="83"/><line x1="145" y1="61" x2="152" y2="83"/>
+  <line x1="155" y1="61" x2="162" y2="83"/><line x1="165" y1="61" x2="172" y2="83"/><line x1="175" y1="61" x2="182" y2="83"/>
+  <line x1="185" y1="61" x2="192" y2="83"/>
+</g>
+<!-- Right bolt -->
+<rect x="329" y="42" width="26" height="44" rx="2" fill="#e6e6e6" stroke="#222" stroke-width="1.5"/>
+<line x1="329" y1="54" x2="355" y2="54" stroke="#222" stroke-width="1"/>
+<line x1="329" y1="74" x2="355" y2="74" stroke="#222" stroke-width="1"/>
+<rect x="179" y="53" width="150" height="22" fill="#f5f5f5" stroke="#222" stroke-width="1.4"/>
+<g stroke="#444" stroke-width="1.2">
+  <line x1="186" y1="53" x2="193" y2="75"/><line x1="196" y1="53" x2="203" y2="75"/><line x1="206" y1="53" x2="213" y2="75"/>
+  <line x1="216" y1="53" x2="223" y2="75"/><line x1="226" y1="53" x2="233" y2="75"/><line x1="236" y1="53" x2="243" y2="75"/>
+  <line x1="246" y1="53" x2="253" y2="75"/><line x1="256" y1="53" x2="263" y2="75"/><line x1="266" y1="53" x2="273" y2="75"/>
+  <line x1="276" y1="53" x2="283" y2="75"/><line x1="286" y1="53" x2="293" y2="75"/><line x1="296" y1="53" x2="303" y2="75"/>
+  <line x1="306" y1="53" x2="313" y2="75"/><line x1="316" y1="53" x2="323" y2="75"/>
+</g>
+<!-- Rotation arrows -->
+<path d="M 180 42 C 165 18, 205 18, 210 38" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ab8)"/>
+<path d="M 170 98 C 185 122, 220 118, 215 95" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ab8)"/>
+</svg>

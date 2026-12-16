@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .label { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px; fill: #0f172a; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; fill: #0f172a; }
+      .box { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; rx: 6; ry: 6; }
+      .diamond { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; }
+      .line { fill: none; stroke: #1e293b; stroke-width: 1.4; }
+    </style>
+  </defs>
+
+  <!-- Input -->
+  <text x="115" y="42" text-anchor="middle" class="label">Nhập 2 số tự nhiên <tspan font-style="italic">K, M</tspan></text>
+  <line x1="205" y1="38" x2="262" y2="38" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Init box -->
+  <rect x="265" y="15" width="230" height="46" class="box"/>
+  <text x="380" y="34" text-anchor="middle" class="mono">r₁ := M;   v₁ := 0;</text>
+  <text x="380" y="52" text-anchor="middle" class="mono">r₂ := K;   v₂ := 1;</text>
+
+  <line x1="380" y1="61" x2="380" y2="92" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Diamond 1: v_2 >= sqrt(M/2)? -->
+  <polygon points="380,95 455,145 380,195 305,145" class="diamond"/>
+  <text x="380" y="149" text-anchor="middle" class="label"><tspan font-style="italic">v</tspan>₂ ≥ √(<tspan font-style="italic">M</tspan>/2)?</text>
+
+  <!-- DÚNG (right) -->
+  <line x1="455" y1="145" x2="547" y2="145" class="line" marker-end="url(#arrow)"/>
+  <text x="500" y="137" text-anchor="middle" class="label">ĐÚNG</text>
+
+  <rect x="550" y="112" width="190" height="66" class="box"/>
+  <text x="645" y="132" text-anchor="middle" class="label">Xuất (0, 0);</text>
+  <text x="645" y="150" text-anchor="middle" class="label" font-style="italic">(tức là “Không tồn tại”)</text>
+  <text x="645" y="168" text-anchor="middle" class="label" font-weight="600">STOP;</text>
+
+  <!-- SAI (down) -->
+  <line x1="380" y1="195" x2="380" y2="252" class="line" marker-end="url(#arrow)"/>
+  <text x="400" y="228" text-anchor="middle" class="label">SAI</text>
+
+  <!-- Diamond 2: r_2 < sqrt(M/2)? -->
+  <polygon points="380,255 455,305 380,355 305,305" class="diamond"/>
+  <text x="380" y="309" text-anchor="middle" class="label"><tspan font-style="italic">r</tspan>₂ &lt; √(<tspan font-style="italic">M</tspan>/2)?</text>
+
+  <!-- DÚNG (right) -->
+  <line x1="455" y1="305" x2="547" y2="305" class="line" marker-end="url(#arrow)"/>
+  <text x="500" y="297" text-anchor="middle" class="label">ĐÚNG</text>
+
+  <rect x="550" y="272" width="190" height="66" class="box"/>
+  <text x="645" y="298" text-anchor="middle" class="label">Xuất ( (<tspan font-style="italic">v</tspan>₂/|v₂|)·<tspan font-style="italic">r</tspan>₂, |<tspan font-style="italic">v</tspan>₂| );</text>
+  <text x="645" y="324" text-anchor="middle" class="label" font-weight="600">STOP;</text>
+
+  <!-- SAI (left) -->
+  <line x1="305" y1="305" x2="218" y2="305" class="line" marker-end="url(#arrow)"/>
+  <text x="260" y="297" text-anchor="middle" class="label">SAI</text>
+
+  <!-- Update box -->
+  <rect x="35" y="272" width="180" height="66" class="box"/>
+  <text x="125" y="292" text-anchor="middle" class="mono">Q := ⌊r₁/r₂⌋;</text>
+  <text x="125" y="310" text-anchor="middle" class="mono">r₁ := r₁ - Qr₂;</text>
+  <text x="125" y="328" text-anchor="middle" class="mono">v₁ := v₁ - Qv₂;</text>
+
+  <line x1="125" y1="272" x2="125" y2="178" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Swap box -->
+  <rect x="35" y="118" width="180" height="56" class="box"/>
+  <text x="125" y="141" text-anchor="middle" class="label">ĐẢO(<tspan class="mono">r₁, r₂</tspan>);</text>
+  <text x="125" y="161" text-anchor="middle" class="label">ĐẢO(<tspan class="mono">v₁, v₂</tspan>);</text>
+
+  <line x1="215" y1="145" x2="302" y2="145" class="line" marker-end="url(#arrow)"/>
+</svg>

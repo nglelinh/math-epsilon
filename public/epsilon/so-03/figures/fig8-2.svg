@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+<defs>
+  <radialGradient id="ringGrad" cx="40%" cy="35%" r="65%">
+    <stop offset="0%" stop-color="#e5e8ec"/>
+    <stop offset="50%" stop-color="#b0b6be"/>
+    <stop offset="100%" stop-color="#6c737d"/>
+  </radialGradient>
+</defs>
+<rect width="220" height="150" fill="#fff"/>
+<path d="M 110 20 A 75 55 0 1 0 110 130 A 75 55 0 1 0 110 20 Z M 110 47 A 38 28 0 1 1 110 103 A 38 28 0 1 1 110 47 Z" fill="url(#ringGrad)" fill-rule="evenodd" stroke="#444" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" font-family="system-ui, -apple-system, sans-serif">
+<rect width="340" height="190" fill="#ffffff"/>
+<ellipse cx="170" cy="98" rx="135" ry="72" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<text x="170" y="18" font-size="13" text-anchor="middle" fill="#1e293b">T</text>
+<ellipse cx="135" cy="98" rx="95" ry="62" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+<text x="90" y="96" font-size="13" fill="#2563eb">S</text>
+<text x="262" y="96" font-size="12" fill="#1e293b">X \ S</text>
+<ellipse cx="180" cy="118" rx="34" ry="22" fill="#eff6ff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="166" y="114" font-size="11" fill="#1e293b">f(x)</text>
+<circle cx="174" cy="126" r="2.2" fill="#1e293b"/>
+<circle cx="192" cy="118" r="2.2" fill="#1e293b"/>
+<circle cx="186" cy="128" r="2.2" fill="#1e293b"/>
+<circle cx="242" cy="114" r="2.5" fill="#dc2626"/>
+<text x="242" y="106" font-size="12" text-anchor="middle" fill="#dc2626">x</text>
+</svg>

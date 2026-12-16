@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .label { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px; fill: #0f172a; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #0f172a; }
+      .box { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; rx: 6; ry: 6; }
+      .diamond { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.5; }
+      .line { fill: none; stroke: #1e293b; stroke-width: 1.4; }
+    </style>
+  </defs>
+
+  <!-- Input -->
+  <text x="200" y="28" text-anchor="middle" class="label">Nhập 2 số tự nhiên <tspan font-style="italic">a, b</tspan></text>
+  <line x1="200" y1="36" x2="200" y2="82" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Diamond: Kiểm tra b != 0? -->
+  <polygon points="200,85 265,135 200,185 135,135" class="diamond"/>
+  <text x="200" y="131" text-anchor="middle" class="label">Kiểm tra</text>
+  <text x="200" y="149" text-anchor="middle" class="label"><tspan font-style="italic">b</tspan> ≠ 0?</text>
+
+  <!-- Branch b != 0 (down) -->
+  <line x1="200" y1="185" x2="200" y2="225" class="line" marker-end="url(#arrow)"/>
+  <text x="172" y="210" text-anchor="middle" class="label"><tspan font-style="italic">b</tspan> ≠ 0</text>
+
+  <!-- Process box -->
+  <rect x="110" y="228" width="180" height="72" class="box"/>
+  <text x="200" y="249" text-anchor="middle" class="mono">r := a mod b</text>
+  <text x="200" y="268" text-anchor="middle" class="mono">a := b</text>
+  <text x="200" y="287" text-anchor="middle" class="mono">b := r</text>
+
+  <!-- Loop back -->
+  <polyline points="110,264 45,264 45,60 197,60" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Branch b = 0 (right) -->
+  <polyline points="265,135 410,135 410,235" class="line" marker-end="url(#arrow)"/>
+  <text x="305" y="127" text-anchor="middle" class="label"><tspan font-style="italic">b</tspan> = 0</text>
+
+  <!-- Output box -->
+  <rect x="330" y="238" width="160" height="50" class="box"/>
+  <text x="410" y="259" text-anchor="middle" class="mono">d := a</text>
+  <text x="410" y="278" text-anchor="middle" class="label">Xuất <tspan font-style="italic">d</tspan></text>
+
+  <!-- STOP -->
+  <line x1="490" y1="263" x2="514" y2="263" class="line" marker-end="url(#arrow)"/>
+  <text x="536" y="267" text-anchor="middle" class="label" font-weight="600">STOP;</text>
+</svg>

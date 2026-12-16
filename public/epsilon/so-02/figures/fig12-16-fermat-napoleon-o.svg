@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" width="380" height="340">
+  <rect width="380" height="340" fill="#ffffff"/>
+  <circle cx="209.94" cy="152.26" r="82.92" fill="none" stroke="#0284c7" stroke-width="1.05"/>
+  <line x1="176.26" y1="76.49" x2="132.42" y2="181.70" stroke="#2563eb" stroke-width="0.85"/>
+  <line x1="132.42" y1="181.70" x2="290.24" y2="172.94" stroke="#2563eb" stroke-width="0.85"/>
+  <line x1="290.24" y1="172.94" x2="176.26" y2="76.49" stroke="#2563eb" stroke-width="0.85"/>
+  <line x1="132.42" y1="181.70" x2="218.93" y2="314.00" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="290.24" y1="172.94" x2="218.93" y2="314.00" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="290.24" y1="172.94" x2="316.78" y2="26.00" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="176.26" y1="76.49" x2="316.78" y2="26.00" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="176.26" y1="76.49" x2="63.22" y2="91.13" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="132.42" y1="181.70" x2="63.22" y2="91.13" stroke="#dc2626" stroke-width="0.85"/>
+  <line x1="176.26" y1="76.49" x2="218.93" y2="314.00" stroke="#1e293b" stroke-width="0.85"/>
+  <line x1="132.42" y1="181.70" x2="316.78" y2="26.00" stroke="#1e293b" stroke-width="0.85"/>
+  <line x1="290.24" y1="172.94" x2="63.22" y2="91.13" stroke="#1e293b" stroke-width="0.85"/>
+  <line x1="176.26" y1="76.49" x2="213.86" y2="222.88" stroke="#64748b" stroke-width="0.85"/>
+  <line x1="132.42" y1="181.70" x2="261.09" y2="91.81" stroke="#64748b" stroke-width="0.85"/>
+  <line x1="290.24" y1="172.94" x2="123.97" y2="116.44" stroke="#64748b" stroke-width="0.85"/>
+  <line x1="145.42" y1="105.87" x2="251.42" y2="182.08" stroke="#dc2626" stroke-width="1.15"/>
+  <circle cx="176.26" cy="76.49" r="2.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="168.26" y="70.49" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#2563eb" text-anchor="middle">A</text>
+  <circle cx="132.42" cy="181.70" r="2.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="122.42" y="187.70" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#2563eb" text-anchor="middle">B</text>
+  <circle cx="290.24" cy="172.94" r="2.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="300.24" y="178.94" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#2563eb" text-anchor="middle">C</text>
+  <circle cx="218.93" cy="314.00" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="228.93" y="318.00" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">A₀</text>
+  <circle cx="316.78" cy="26.00" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="326.78" y="22.00" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">B₀</text>
+  <circle cx="63.22" cy="91.13" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="53.22" y="87.13" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">C₀</text>
+  <circle cx="186.90" cy="135.70" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="190.90" y="127.70" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">F</text>
+  <circle cx="192.50" cy="139.73" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="198.50" y="133.73" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">Nₐ</text>
+  <circle cx="209.94" cy="152.26" r="2.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="213.94" y="164.26" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#dc2626" text-anchor="middle">O</text>
+</svg>

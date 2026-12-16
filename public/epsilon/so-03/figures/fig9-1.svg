@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="system-ui, -apple-system, sans-serif">
+<rect width="520" height="260" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<circle cx="135" cy="130" r="95" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="385" cy="130" r="95" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="67.82" cy="62.82" r="3" fill="#1e293b"/>
+<text x="53.82" y="54.82" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">n</tspan></text>
+<circle cx="135.00" cy="35.00" r="3" fill="#1e293b"/>
+<text x="135.00" y="23.00" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">1</tspan></text>
+<circle cx="202.18" cy="62.82" r="3" fill="#1e293b"/>
+<text x="216.18" y="54.82" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">2</tspan></text>
+<circle cx="230.00" cy="130.00" r="3" fill="#1e293b"/>
+<circle cx="202.18" cy="197.18" r="3" fill="#1e293b"/>
+<circle cx="135.00" cy="225.00" r="3" fill="#1e293b"/>
+<circle cx="67.82" cy="197.18" r="3" fill="#1e293b"/>
+<circle cx="40.00" cy="130.00" r="3" fill="#1e293b"/>
+<path d="M 68.02,77.67 A 85,85 0 0,1 201.98,77.67" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text x="153" y="82" font-size="12" text-anchor="middle" fill="#1e293b">3 − cung</text>
+<circle cx="317.82" cy="62.82" r="3" fill="#1e293b"/>
+<text x="303.82" y="54.82" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">n</tspan></text>
+<circle cx="385.00" cy="35.00" r="3" fill="#1e293b"/>
+<text x="385.00" y="23.00" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">1</tspan></text>
+<circle cx="452.18" cy="62.82" r="3" fill="#1e293b"/>
+<text x="466.18" y="54.82" font-size="13" text-anchor="middle" fill="#1e293b">a<tspan dy="3" font-size="9">2</tspan></text>
+<circle cx="480.00" cy="130.00" r="3" fill="#1e293b"/>
+<circle cx="452.18" cy="197.18" r="3" fill="#1e293b"/>
+<circle cx="385.00" cy="225.00" r="3" fill="#1e293b"/>
+<circle cx="317.82" cy="197.18" r="3" fill="#1e293b"/>
+<circle cx="290.00" cy="130.00" r="3" fill="#1e293b"/>
+<path d="M 319.89,75.36 A 85,85 0 0,1 468.71,144.76" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M 434.49,71.01 A 77,77 0 0,1 398.37,205.83" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+<text x="375" y="72" font-size="12" fill="#2563eb">X<tspan dy="3" font-size="9">1</tspan></text>
+<text x="433" y="166" font-size="12" fill="#dc2626">X<tspan dy="3" font-size="9">2</tspan></text>
+<text x="395" y="116" font-size="11" text-anchor="middle" fill="#1e293b">cung chung</text>
+<line x1="417" y1="108" x2="453" y2="85" stroke="#1e293b" stroke-width="1" marker-end="url(#arr)"/>
+</svg>

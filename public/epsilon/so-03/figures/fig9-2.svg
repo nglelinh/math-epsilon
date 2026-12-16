@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" font-family="system-ui, -apple-system, sans-serif">
+<rect width="360" height="290" fill="#ffffff"/>
+<circle cx="180" cy="145" r="110" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="180.00" cy="35.00" r="3" fill="#1e293b"/>
+<circle cx="235.00" cy="49.74" r="3" fill="#1e293b"/>
+<circle cx="275.26" cy="90.00" r="3" fill="#1e293b"/>
+<circle cx="290.00" cy="145.00" r="3" fill="#1e293b"/>
+<circle cx="275.26" cy="200.00" r="3" fill="#1e293b"/>
+<circle cx="235.00" cy="240.26" r="3" fill="#1e293b"/>
+<circle cx="180.00" cy="255.00" r="3" fill="#1e293b"/>
+<circle cx="125.00" cy="240.26" r="3" fill="#1e293b"/>
+<circle cx="84.74" cy="200.00" r="3" fill="#1e293b"/>
+<circle cx="70.00" cy="145.00" r="3" fill="#1e293b"/>
+<circle cx="84.74" cy="90.00" r="3" fill="#1e293b"/>
+<circle cx="125.00" cy="49.74" r="3" fill="#1e293b"/>
+<path d="M 109.29,74.29 A 100,100 0 0,1 261.92,202.36" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M 205.88,241.59 A 100,100 0 0,1 98.08,87.64" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="205" y="73" font-size="13" text-anchor="middle" fill="#dc2626">k − cung</text>
+<text x="145" y="217" font-size="13" text-anchor="middle" fill="#2563eb">k − cung</text>
+</svg>

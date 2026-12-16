@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 125" width="620" height="125">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.lbl{font:600 15px system-ui,sans-serif;fill:#1e293b;text-anchor:middle;}.seg{fill:#f8fafc;stroke:#1e293b;stroke-width:1.4;rx:1.5;}</style>
+<text x="50.0" y="24" class="lbl">0</text>
+<rect x="41" y="42" width="18" height="5" class="seg"/>
+<rect x="41" y="90" width="18" height="5" class="seg"/>
+<rect x="38" y="45" width="5" height="20" class="seg"/>
+<rect x="57" y="45" width="5" height="20" class="seg"/>
+<rect x="38" y="69" width="5" height="20" class="seg"/>
+<rect x="57" y="69" width="5" height="20" class="seg"/>
+<text x="108.0" y="24" class="lbl">1</text>
+<rect x="115" y="45" width="5" height="20" class="seg"/>
+<rect x="115" y="69" width="5" height="20" class="seg"/>
+<text x="166.0" y="24" class="lbl">2</text>
+<rect x="157" y="42" width="18" height="5" class="seg"/>
+<rect x="157" y="66" width="18" height="5" class="seg"/>
+<rect x="157" y="90" width="18" height="5" class="seg"/>
+<rect x="173" y="45" width="5" height="20" class="seg"/>
+<rect x="154" y="69" width="5" height="20" class="seg"/>
+<text x="224.0" y="24" class="lbl">3</text>
+<rect x="215" y="42" width="18" height="5" class="seg"/>
+<rect x="215" y="66" width="18" height="5" class="seg"/>
+<rect x="215" y="90" width="18" height="5" class="seg"/>
+<rect x="231" y="45" width="5" height="20" class="seg"/>
+<rect x="231" y="69" width="5" height="20" class="seg"/>
+<text x="282.0" y="24" class="lbl">4</text>
+<rect x="273" y="66" width="18" height="5" class="seg"/>
+<rect x="270" y="45" width="5" height="20" class="seg"/>
+<rect x="289" y="45" width="5" height="20" class="seg"/>
+<rect x="289" y="69" width="5" height="20" class="seg"/>
+<text x="340.0" y="24" class="lbl">5</text>
+<rect x="331" y="42" width="18" height="5" class="seg"/>
+<rect x="331" y="66" width="18" height="5" class="seg"/>
+<rect x="331" y="90" width="18" height="5" class="seg"/>
+<rect x="328" y="45" width="5" height="20" class="seg"/>
+<rect x="347" y="69" width="5" height="20" class="seg"/>
+<text x="398.0" y="24" class="lbl">6</text>
+<rect x="389" y="42" width="18" height="5" class="seg"/>
+<rect x="389" y="66" width="18" height="5" class="seg"/>
+<rect x="389" y="90" width="18" height="5" class="seg"/>
+<rect x="386" y="45" width="5" height="20" class="seg"/>
+<rect x="386" y="69" width="5" height="20" class="seg"/>
+<rect x="405" y="69" width="5" height="20" class="seg"/>
+<text x="456.0" y="24" class="lbl">7</text>
+<rect x="447" y="42" width="18" height="5" class="seg"/>
+<rect x="463" y="45" width="5" height="20" class="seg"/>
+<rect x="463" y="69" width="5" height="20" class="seg"/>
+<text x="514.0" y="24" class="lbl">8</text>
+<rect x="505" y="42" width="18" height="5" class="seg"/>
+<rect x="505" y="66" width="18" height="5" class="seg"/>
+<rect x="505" y="90" width="18" height="5" class="seg"/>
+<rect x="502" y="45" width="5" height="20" class="seg"/>
+<rect x="521" y="45" width="5" height="20" class="seg"/>
+<rect x="502" y="69" width="5" height="20" class="seg"/>
+<rect x="521" y="69" width="5" height="20" class="seg"/>
+<text x="572.0" y="24" class="lbl">9</text>
+<rect x="563" y="42" width="18" height="5" class="seg"/>
+<rect x="563" y="66" width="18" height="5" class="seg"/>
+<rect x="563" y="90" width="18" height="5" class="seg"/>
+<rect x="560" y="45" width="5" height="20" class="seg"/>
+<rect x="579" y="45" width="5" height="20" class="seg"/>
+<rect x="579" y="69" width="5" height="20" class="seg"/>
+</svg>

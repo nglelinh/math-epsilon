@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" font-family="system-ui, sans-serif"><rect width="400" height="150" fill="#fff"/>
+<text x="46.0" y="20" font-size="12" text-anchor="middle" fill="#1e293b">n = 1</text>
+<line x1="30" y1="30" x2="62" y2="30" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="30" y1="30" x2="30" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="30" y1="62" x2="62" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="62" y1="30" x2="62" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+<text x="147.0" y="20" font-size="12" text-anchor="middle" fill="#1e293b">n = 2</text>
+<line x1="115" y1="30" x2="179" y2="30" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="115" y1="30" x2="115" y2="94" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="115" y1="62" x2="179" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="147" y1="30" x2="147" y2="94" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="115" y1="94" x2="179" y2="94" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="179" y1="30" x2="179" y2="94" stroke="#1e293b" stroke-width="1.1"/>
+<text x="288.0" y="20" font-size="12" text-anchor="middle" fill="#1e293b">n = 3</text>
+<line x1="240" y1="30" x2="336" y2="30" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="240" y1="30" x2="240" y2="126" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="240" y1="62" x2="336" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="272" y1="30" x2="272" y2="126" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="240" y1="94" x2="336" y2="94" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="304" y1="30" x2="304" y2="126" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="240" y1="126" x2="336" y2="126" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="336" y1="30" x2="336" y2="126" stroke="#1e293b" stroke-width="1.1"/>
+</svg>

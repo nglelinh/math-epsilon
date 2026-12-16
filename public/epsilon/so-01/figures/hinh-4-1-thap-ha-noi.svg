@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" width="540" height="220">
+  <style>
+    .base { fill: #78350f; rx: 4; ry: 4; }
+    .peg { fill: #92400e; rx: 3; ry: 3; }
+    .disk { stroke: #1e293b; stroke-width: 1.2; rx: 5; ry: 5; }
+    .label { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px; fill: #334155; font-weight: 600; }
+  </style>
+
+  <!-- Base -->
+  <rect x="20" y="175" width="500" height="14" class="base"/>
+
+  <!-- Pegs A, B, C -->
+  <rect x="106" y="45" width="8" height="130" class="peg"/>
+  <rect x="266" y="45" width="8" height="130" class="peg"/>
+  <rect x="426" y="45" width="8" height="130" class="peg"/>
+
+  <!-- Disks on Peg A (5 disks) -->
+  <rect x="40" y="155" width="140" height="18" fill="#ef4444" class="disk"/>
+  <rect x="52" y="135" width="116" height="18" fill="#f97316" class="disk"/>
+  <rect x="64" y="115" width="92" height="18" fill="#eab308" class="disk"/>
+  <rect x="76" y="95" width="68" height="18" fill="#22c55e" class="disk"/>
+  <rect x="88" y="75" width="44" height="18" fill="#3b82f6" class="disk"/>
+
+  <!-- Labels -->
+  <text x="110" y="208" text-anchor="middle" class="label">Cọc A</text>
+  <text x="270" y="208" text-anchor="middle" class="label">Cọc B</text>
+  <text x="430" y="208" text-anchor="middle" class="label">Cọc C</text>
+</svg>

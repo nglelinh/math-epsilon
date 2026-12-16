@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-family="system-ui, sans-serif"><rect width="360" height="220" fill="#fff"/>
+<circle cx="140" cy="110" r="82" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+<circle cx="220" cy="110" r="82" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+<circle cx="180" cy="38.4" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="180" y="43.4" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">1</text>
+<circle cx="180" cy="181.6" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="180" y="186.6" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">3</text>
+<circle cx="106" cy="36" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="106" y="41" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">7</text>
+<circle cx="60" cy="110" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="60" y="115" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">8</text>
+<circle cx="106" cy="184" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="106" y="189" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">9</text>
+<circle cx="145" cy="110" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="145" y="115" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">2</text>
+<circle cx="215" cy="110" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="215" y="115" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">10</text>
+<circle cx="254" cy="36" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="254" y="41" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">6</text>
+<circle cx="300" cy="110" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="300" y="115" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">5</text>
+<circle cx="254" cy="184" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="254" y="189" font-size="14" font-weight="600" text-anchor="middle" fill="#1e293b">4</text>
+</svg>
