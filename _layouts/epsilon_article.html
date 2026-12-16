@@ -1,0 +1,71 @@
+---
+layout: default
+---
+
+{% assign page_issue_key = page.issue_slug | append: "" %}
+{% if site.data.epsilon_issues_by_issue %}
+  {% assign issue_data = site.data.epsilon_issues_by_issue[page_issue_key] %}
+{% else %}
+  {% assign issue_data = site.data.epsilon_issues.issues | where: "slug", page.issue_slug | first %}
+{% endif %}
+{% assign prev_art = nil %}
+{% assign next_art = nil %}
+{% if issue_data and issue_data.articles %}
+  {% for art in issue_data.articles %}
+    {% if art.slug == page.slug %}
+      {% assign idx_prev = forloop.index0 | minus: 1 %}
+      {% assign idx_next = forloop.index0 | plus: 1 %}
+      {% if idx_prev >= 0 %}{% assign prev_art = issue_data.articles[idx_prev] %}{% endif %}
+      {% if idx_next < issue_data.articles.size %}{% assign next_art = issue_data.articles[idx_next] %}{% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<nav class="thtt-breadcrumb">
+  <a href="{{ '/epsilon/' | relative_url }}">Tạp chí Epsilon</a> /
+  <a href="{{ '/epsilon/' | append: page.issue_slug | append: '/' | relative_url }}">{{ issue_data.label | default: page.issue_slug }}</a> /
+  <span>{{ page.section }}</span>
+</nav>
+
+<div class="thtt-article-bar">
+  <div>
+    <h1>{{ page.title }}</h1>
+    <div class="thtt-article-meta">
+      {{ issue_data.label | default: page.issue_slug }} ({{ page.year }})
+      {% if page.pages %} &middot; Trang {{ page.pages }}{% endif %}
+      {% if page.author %} &middot; {{ page.author }}{% endif %}
+    </div>
+  </div>
+  <button id="pi-col-btn" class="thtt-layout-toggle" type="button" onclick="togglePiCols()">Xem 2 cột tạp chí</button>
+</div>
+
+<article id="pi-article-body" class="thtt-body">
+  {{ content }}
+</article>
+
+<nav class="thtt-nav-footer">
+  <div>
+    {% if prev_art %}
+      <a class="thtt-nav-btn" href="{{ prev_art.url | relative_url }}">&larr; {{ prev_art.title | truncate: 42 }}</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/epsilon/' | append: page.issue_slug | append: '/' | relative_url }}">&larr; Mục lục {{ issue_data.label | default: page.issue_slug }}</a>
+    {% endif %}
+  </div>
+  <div>
+    {% if next_art %}
+      <a class="thtt-nav-btn" href="{{ next_art.url | relative_url }}">{{ next_art.title | truncate: 42 }} &rarr;</a>
+    {% else %}
+      <a class="thtt-nav-btn" href="{{ '/epsilon/' | append: page.issue_slug | append: '/' | relative_url }}">Về Mục lục {{ issue_data.label | default: page.issue_slug }} &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+
+<script>
+function togglePiCols() {
+  var el = document.getElementById('pi-article-body');
+  var btn = document.getElementById('pi-col-btn');
+  var isTwo = el.classList.toggle('two-col');
+  btn.classList.toggle('active', isTwo);
+  btn.textContent = isTwo ? 'Xem 1 cột đọc web' : 'Xem 2 cột tạp chí';
+}
+</script>

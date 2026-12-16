@@ -1,0 +1,27 @@
+{% comment %} One Epsilon issue row (with its article list) for the sidebar. {% endcomment %}
+{% assign issue = include.issue %}
+{% assign issue_key = issue.slug | append: "" %}
+{% assign pi_id = "nav-epsilon-" | append: issue_key %}
+{% assign in_issue = include.in_issue %}
+<div class="sidebar-chapter{% if in_issue %} is-current{% endif %}">
+  {% if issue.articles.size > 0 %}
+  <input type="checkbox" class="sidebar-chapter-checkbox" id="{{ pi_id }}"{% if in_issue %} checked{% endif %} aria-controls="lessons-{{ pi_id }}" aria-label="{{ issue.label }}">
+  {% endif %}
+  <div class="sidebar-chapter-head">
+    <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == issue.url %} active{% endif %}" href="{{ issue.url | relative_url }}">
+      <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">{{ issue.label }} ({{ issue.year }})</span></span>
+    </a>
+    {% if issue.articles.size > 0 %}
+    <label class="sidebar-chapter-toggle" for="{{ pi_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
+    {% endif %}
+  </div>
+  {% if issue.articles.size > 0 %}
+  <div class="sidebar-lessons" id="lessons-{{ pi_id }}">
+    {% for art in issue.articles %}
+    <a class="sidebar-nav-item sidebar-lesson{% if page.url == art.url %} active{% endif %}" href="{{ art.url | relative_url }}">
+      <span class="sidebar-lesson-title">{{ art.title | escape }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
