@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="100%" style="max-width:320px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .it{font-style:italic;}</style>
+
+  <path d="M 45 50 C 10 65, 10 120, 130 125 C 250 120, 250 65, 215 50 C 175 65, 85 65, 45 50 Z" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M 45 50 C 85 35, 175 35, 215 50" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="45" y1="50" x2="215" y2="50" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="36" y="42">A</text>
+  <text x="216" y="42">B</text>
+  <text x="125" y="26">b</text>
+  <text x="125" y="80">a</text>
+  <text x="125" y="144">C</text>
+
+</svg>

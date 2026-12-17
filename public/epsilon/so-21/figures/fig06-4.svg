@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <rect width="280" height="140" fill="#ffffff"/>
+  <!-- 4 rows of pipes (circles): r=11, dx=22, dy=19.05 -->
+  <g fill="#f8fafc" stroke="#1e293b" stroke-width="1.4">
+    <!-- Row 1: 5 circles -->
+    <circle cx="96" cy="36" r="11"/><circle cx="118" cy="36" r="11"/><circle cx="140" cy="36" r="11"/><circle cx="162" cy="36" r="11"/><circle cx="184" cy="36" r="11"/>
+    <!-- Row 2: 6 circles -->
+    <circle cx="85" cy="55" r="11"/><circle cx="107" cy="55" r="11"/><circle cx="129" cy="55" r="11"/><circle cx="151" cy="55" r="11"/><circle cx="173" cy="55" r="11"/><circle cx="195" cy="55" r="11"/>
+    <!-- Row 3: 7 circles -->
+    <circle cx="74" cy="74" r="11"/><circle cx="96" cy="74" r="11"/><circle cx="118" cy="74" r="11"/><circle cx="140" cy="74" r="11"/><circle cx="162" cy="74" r="11"/><circle cx="184" cy="74" r="11"/><circle cx="206" cy="74" r="11"/>
+    <!-- Row 4: 8 circles -->
+    <circle cx="63" cy="93" r="11"/><circle cx="85" cy="93" r="11"/><circle cx="107" cy="93" r="11"/><circle cx="129" cy="93" r="11"/><circle cx="151" cy="93" r="11"/><circle cx="173" cy="93" r="11"/><circle cx="195" cy="93" r="11"/><circle cx="217" cy="93" r="11"/>
+  </g>
+</svg>

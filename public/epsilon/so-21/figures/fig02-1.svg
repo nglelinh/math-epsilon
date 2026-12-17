@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420">
+  <rect width="420" height="420" fill="#ffffff"/>
+  <g transform="translate(210,210)">
+    <!-- Grid lines in background (step = 30px, range -6 to 6) -->
+    <g stroke="#c6c2a8" stroke-width="0.8" fill="#f7f6ee">
+      <rect x="-180" y="-180" width="360" height="360"/>
+    </g>
+    <g stroke="#d5d1bc" stroke-width="0.8">
+      <line x1="-150" y1="-180" x2="-150" y2="180"/><line x1="-120" y1="-180" x2="-120" y2="180"/>
+      <line x1="-90" y1="-180" x2="-90" y2="180"/><line x1="-60" y1="-180" x2="-60" y2="180"/>
+      <line x1="-30" y1="-180" x2="-30" y2="180"/><line x1="30" y1="-180" x2="30" y2="180"/>
+      <line x1="60" y1="-180" x2="60" y2="180"/><line x1="90" y1="-180" x2="90" y2="180"/>
+      <line x1="120" y1="-180" x2="120" y2="180"/><line x1="150" y1="-180" x2="150" y2="180"/>
+      <line x1="-180" y1="-150" x2="180" y2="-150"/><line x1="-180" y1="-120" x2="180" y2="-120"/>
+      <line x1="-180" y1="-90" x2="180" y2="-90"/><line x1="-180" y1="-60" x2="180" y2="-60"/>
+      <line x1="-180" y1="-30" x2="180" y2="-30"/><line x1="-180" y1="30" x2="180" y2="30"/>
+      <line x1="-180" y1="60" x2="180" y2="60"/><line x1="-180" y1="90" x2="180" y2="90"/>
+      <line x1="-180" y1="120" x2="180" y2="120"/><line x1="-180" y1="150" x2="180" y2="150"/>
+    </g>
+    <!-- Hatched unit square Q_(1,1) = (0,1)x(0,1) in first quadrant (y is negative in SVG) -->
+    <defs>
+      <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="6" stroke="#1f58d6" stroke-width="1.5"/>
+      </pattern>
+    </defs>
+    <rect x="0" y="-30" width="30" height="30" fill="url(#hatch)" stroke="#1f58d6" stroke-width="1.5"/>
+    <!-- Boundary of union of Q_x for x in N^2 intersect B_R(0), R = 5.4*30 = 162 -->
+    <path d="M 0 -150 L 60 -150 L 60 -120 L 90 -120 L 90 -90 L 120 -90 L 120 -60 L 150 -60 L 150 0"
+          fill="none" stroke="#1f58d6" stroke-width="1.8"/>
+    <!-- Axes -->
+    <line x1="-180" y1="0" x2="180" y2="0" stroke="#111111" stroke-width="2"/>
+    <line x1="0" y1="-180" x2="0" y2="180" stroke="#111111" stroke-width="2"/>
+    <!-- Circle B_R(0) with R = 162 (5.4 units) -->
+    <circle cx="0" cy="0" r="162" fill="none" stroke="#111111" stroke-width="2"/>
+    <!-- Positive integer lattice points inside B_R(0) (x1 >= 1, x2 >= 1, x1^2+x2^2 <= 5.4^2 = 29.16) -->
+    <g fill="#d92b2b">
+      <!-- y=1 (x2=1): x1=1..5 -->
+      <circle cx="30" cy="-30" r="3.5"/><circle cx="60" cy="-30" r="3.5"/><circle cx="90" cy="-30" r="3.5"/><circle cx="120" cy="-30" r="3.5"/><circle cx="150" cy="-30" r="3.5"/>
+      <!-- y=2 (x2=2): x1=1..5 (5^2+2^2=29 <= 29.16) -->
+      <circle cx="30" cy="-60" r="3.5"/><circle cx="60" cy="-60" r="3.5"/><circle cx="90" cy="-60" r="3.5"/><circle cx="120" cy="-60" r="3.5"/><circle cx="150" cy="-60" r="3.5"/>
+      <!-- y=3 (x2=3): x1=1..4 -->
+      <circle cx="30" cy="-90" r="3.5"/><circle cx="60" cy="-90" r="3.5"/><circle cx="90" cy="-90" r="3.5"/><circle cx="120" cy="-90" r="3.5"/>
+      <!-- y=4 (x2=4): x1=1..3 -->
+      <circle cx="30" cy="-120" r="3.5"/><circle cx="60" cy="-120" r="3.5"/><circle cx="90" cy="-120" r="3.5"/>
+      <!-- y=5 (x2=5): x1=1..2 -->
+      <circle cx="30" cy="-150" r="3.5"/><circle cx="60" cy="-150" r="3.5"/>
+    </g>
+  </g>
+</svg>

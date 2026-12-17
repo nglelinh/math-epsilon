@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 320" width="100%" style="max-width:380px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .it{font-style:italic;}</style>
+
+  <circle cx="160" cy="160" r="125" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="180.8,257.8 244.1,221.1 285.0,160.0 243.6,101.5 183.7,64.9 139.2,62.2 46.0,129.5 85.8,234.2" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="180.8" y1="257.8" x2="139.2" y2="62.2" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="160" y1="160" x2="285.0" y2="160.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="160" y1="160" x2="264.3" y2="130.7" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="160" y1="160" x2="243.6" y2="101.5" stroke="#1e293b" stroke-width="1.1"/>
+  <polyline points="180.8,283.3 258.1,273.3 258.1,221.1 285.0,160.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <polyline points="285.0,160.0 285.0,111.5 243.6,65.5 243.6,101.5" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <polyline points="243.6,81.5 183.7,44.9 139.2,36.7 139.2,62.2" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="180.8" y1="257.8" x2="180.8" y2="283.3" stroke="#dc2626" stroke-width="1.4"/>
+  <circle cx="160" cy="160" r="2.2" fill="#1e293b"/>
+  <text x="145" y="164" class="it">O</text>
+  <text x="185.8" y="271.8" class="it">A</text>
+  <text x="165.8" y="297.3" class="it">A'</text>
+  <text x="230.1" y="225.1" class="it">B</text>
+  <text x="291.0" y="164.0" class="it">M</text>
+  <text x="290.0" y="113.5" class="it">M'</text>
+  <text x="229.6" y="111.5" class="it">N</text>
+  <text x="247.6" y="63.5" class="it">N'</text>
+  <text x="187.7" y="60.9" class="it">P</text>
+  <text x="143.2" y="76.2" class="it">Q</text>
+  <text x="143.2" y="50.7" class="it">Q'</text>
+  <text x="73.8" y="246.2" class="it">Z</text>
+  <text x="212" y="138" class="it" font-size="12">h<tspan dy="3" font-size="9">i</tspan></text>
+  <text x="252" y="126" class="it" font-size="12">a<tspan dy="3" font-size="9">i</tspan></text>
+  <text x="268" y="104" class="it" font-size="12">d<tspan dy="3" font-size="9">i</tspan></text>
+
+</svg>

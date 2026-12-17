@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-422.3 -236.7 544.9 434.3" width="100%" style="max-width:560px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-style:italic;font-size:13px;fill:#0f172a;}</style>
+<circle cx="0.00" cy="-0.00" r="72.00" stroke="#1e293b" stroke-width="1.1" fill="none"/>
+<circle cx="-49.07" cy="-22.88" r="55.71" stroke="#1e293b" stroke-width="1.1" fill="none"/>
+<circle cx="29.26" cy="-24.55" r="65.71" stroke="#1e293b" stroke-width="1.1" fill="none"/>
+<circle cx="-205.19" cy="-19.56" r="193.14" stroke="#1e293b" stroke-width="1.1" fill="none"/>
+<line x1="-391.75" y1="30.43" x2="98.56" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-65.25" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="65.25" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-18.63" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-391.75" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-391.75" y1="30.43" x2="-123.57" y2="-194.60" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-391.75" y1="30.43" x2="-123.57" y2="155.48" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-123.57" y2="-194.60" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-123.57" y2="155.48" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="2.17" y1="-44.76" x2="-87.43" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-36.00" y1="-32.32" x2="98.56" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="-87.43" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-18.63" y1="-69.55" x2="98.56" y2="30.43" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="-65.25" y1="30.43" x2="2.17" y2="-44.76" stroke="#1e293b" stroke-width="1.1"/>
+<line x1="65.25" y1="30.43" x2="-36.00" y2="-32.32" stroke="#1e293b" stroke-width="1.1"/>
+<circle cx="-18.63" cy="-69.55" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-14.63" y="-74.55">A</text>
+<circle cx="-65.25" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-77.25" y="27.43">B</text>
+<circle cx="65.25" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="69.25" y="41.43">C</text>
+<circle cx="0.00" cy="-0.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="3.00" y="12.00">O</text>
+<circle cx="-18.63" cy="-21.56" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-30.63" y="-23.56">P</text>
+<circle cx="-18.63" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-16.63" y="43.43">D</text>
+<circle cx="2.17" cy="-44.76" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="6.17" y="-46.76">E</text>
+<circle cx="-36.00" cy="-32.32" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-48.00" y="-34.32">F</text>
+<circle cx="-391.75" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-403.75" y="35.43">L</text>
+<circle cx="-123.57" cy="-194.60" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-127.57" y="-201.60">X</text>
+<circle cx="-123.57" cy="155.48" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-129.57" y="168.48">Y</text>
+<circle cx="-87.43" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="-91.43" y="43.43">N</text>
+<circle cx="98.56" cy="30.43" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.1"/>
+<text x="94.56" y="43.43">M</text>
+</svg>
