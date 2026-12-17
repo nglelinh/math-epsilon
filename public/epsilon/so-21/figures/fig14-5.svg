@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" width="320" height="310">
+  <rect width="320" height="310" fill="#ffffff"/>
+  <circle cx="160" cy="165" r="110" fill="none" stroke="#e67c30" stroke-width="1.8"/>
+  <line x1="50" y1="165" x2="270" y2="165" stroke="#2b4acb" stroke-width="1.2"/>
+  <line x1="160" y1="55" x2="160" y2="275" stroke="#2b4acb" stroke-width="1.2"/>
+  <line x1="60.3" y1="118.5" x2="259.7" y2="211.5" stroke="#2b4acb" stroke-width="1.2"/>
+  <circle cx="160" cy="55" r="4.5" fill="#d93025" stroke="#111" stroke-width="1"/>
+  <circle cx="160" cy="275" r="4.5" fill="#1a47e8" stroke="#111" stroke-width="1"/>
+  <circle cx="50" cy="165" r="4.5" fill="#1a47e8" stroke="#111" stroke-width="1"/>
+  <circle cx="270" cy="165" r="4.5" fill="#1a47e8" stroke="#111" stroke-width="1"/>
+  <circle cx="60.3" cy="118.5" r="4.5" fill="#1a47e8" stroke="#111" stroke-width="1"/>
+  <circle cx="259.7" cy="211.5" r="4.5" fill="#d93025" stroke="#111" stroke-width="1"/>
+  <text x="160" y="43" font-family="serif" font-size="16" fill="#1a47e8" text-anchor="middle">Nhân</text>
+</svg>

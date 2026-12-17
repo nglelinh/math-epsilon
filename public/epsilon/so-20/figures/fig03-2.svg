@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%">
+  <style>
+    .edge { stroke: #999; stroke-width: 1; }
+    .node { fill: #222; }
+  </style>
+  <!-- Sparse Erdos-Renyi random graph G(n, p=0.01) illustration -->
+  <!-- Central connected component -->
+  <line x1="200" y1="95" x2="175" y2="75" class="edge"/>
+  <line x1="200" y1="95" x2="228" y2="82" class="edge"/>
+  <line x1="200" y1="95" x2="195" y2="128" class="edge"/>
+  <line x1="200" y1="95" x2="170" y2="112" class="edge"/>
+  <line x1="175" y1="75" x2="155" y2="55" class="edge"/>
+  <line x1="175" y1="75" x2="190" y2="52" class="edge"/>
+  <line x1="228" y1="82" x2="252" y2="68" class="edge"/>
+  <line x1="228" y1="82" x2="245" y2="108" class="edge"/>
+  <line x1="195" y1="128" x2="215" y2="148" class="edge"/>
+  <line x1="195" y1="128" x2="172" y2="145" class="edge"/>
+  <line x1="170" y1="112" x2="145" y2="125" class="edge"/>
+  <line x1="245" y1="108" x2="265" y2="125" class="edge"/>
+  <line x1="155" y1="55" x2="132" y2="65" class="edge"/>
+  <!-- Small components and isolated vertices -->
+  <line x1="85" y1="60" x2="105" y2="78" class="edge"/>
+  <line x1="105" y1="78" x2="95" y2="102" class="edge"/>
+  <line x1="295" y1="55" x2="315" y2="70" class="edge"/>
+  <line x1="305" y1="125" x2="322" y2="142" class="edge"/>
+  <line x1="115" y1="145" x2="132" y2="158" class="edge"/>
+  <line x1="255" y1="35" x2="275" y2="42" class="edge"/>
+
+  <circle cx="200" cy="95" r="2.5" class="node"/>
+  <circle cx="175" cy="75" r="2.5" class="node"/>
+  <circle cx="228" cy="82" r="2.5" class="node"/>
+  <circle cx="195" cy="128" r="2.5" class="node"/>
+  <circle cx="170" cy="112" r="2.5" class="node"/>
+  <circle cx="155" cy="55" r="2.5" class="node"/>
+  <circle cx="190" cy="52" r="2.5" class="node"/>
+  <circle cx="252" cy="68" r="2.5" class="node"/>
+  <circle cx="245" cy="108" r="2.5" class="node"/>
+  <circle cx="215" cy="148" r="2.5" class="node"/>
+  <circle cx="172" cy="145" r="2.5" class="node"/>
+  <circle cx="145" cy="125" r="2.5" class="node"/>
+  <circle cx="265" cy="125" r="2.5" class="node"/>
+  <circle cx="132" cy="65" r="2.5" class="node"/>
+  <circle cx="85" cy="60" r="2.5" class="node"/>
+  <circle cx="105" cy="78" r="2.5" class="node"/>
+  <circle cx="95" cy="102" r="2.5" class="node"/>
+  <circle cx="295" cy="55" r="2.5" class="node"/>
+  <circle cx="315" cy="70" r="2.5" class="node"/>
+  <circle cx="305" cy="125" r="2.5" class="node"/>
+  <circle cx="322" cy="142" r="2.5" class="node"/>
+  <circle cx="115" cy="145" r="2.5" class="node"/>
+  <circle cx="132" cy="158" r="2.5" class="node"/>
+  <circle cx="255" cy="35" r="2.5" class="node"/>
+  <circle cx="275" cy="42" r="2.5" class="node"/>
+  <!-- Isolated vertices -->
+  <circle cx="52" cy="42" r="2.5" class="node"/>
+  <circle cx="65" cy="135" r="2.5" class="node"/>
+  <circle cx="122" cy="32" r="2.5" class="node"/>
+  <circle cx="222" cy="32" r="2.5" class="node"/>
+  <circle cx="342" cy="95" r="2.5" class="node"/>
+  <circle cx="275" cy="162" r="2.5" class="node"/>
+  <circle cx="155" cy="170" r="2.5" class="node"/>
+  <circle cx="48" cy="92" r="2.5" class="node"/>
+  <circle cx="352" cy="48" r="2.5" class="node"/>
+  <circle cx="335" cy="165" r="2.5" class="node"/>
+</svg>

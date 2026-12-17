@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="100%" style="max-width:280px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .it{font-style:italic;}</style>
+
+  <g transform="rotate(28, 120, 110)">
+    <ellipse cx="120" cy="110" rx="52" ry="85" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    <path d="M 120 25 C 165 55, 165 165, 120 195" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+    <line x1="120" y1="25" x2="120" y2="195" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="7,5"/>
+  </g>
+  <text x="150" y="24">M</text>
+  <text x="200" y="68">B</text>
+  <text x="52" y="114">A</text>
+  <text x="160" y="172">A'</text>
+  <text x="72" y="206">N</text>
+
+</svg>

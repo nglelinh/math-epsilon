@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <rect width="480" height="260" fill="#ffffff"/>
+  <!-- Left diamond: 1, sqrt(2), sqrt(3), sqrt(6) -->
+  <g stroke="#1e293b" stroke-width="1.3" fill="none">
+    <polygon points="105,65 170,130 105,195 40,130"/>
+  </g>
+  <g font-family="serif" font-size="15" fill="#1e293b" text-anchor="middle">
+    <text x="105" y="54">√6</text>
+    <text x="26" y="135">√2</text>
+    <text x="184" y="135">√3</text>
+    <text x="105" y="216">1</text>
+  </g>
+  <!-- Right 3D cube projection: 1, sqrt(2), sqrt(3), sqrt(5), sqrt(6), sqrt(10), sqrt(15), sqrt(30) -->
+  <!-- Coordinates:
+       1 = (325, 210)
+       sqrt(2) = (255, 140)
+       sqrt(5) = (325, 165)
+       sqrt(3) = (395, 140)
+       sqrt(10) = (255, 95)
+       sqrt(6) = (325, 70)
+       sqrt(15) = (395, 95)
+       sqrt(30) = (325, 25)
+  -->
+  <g stroke="#1e293b" stroke-width="1.2" fill="none">
+    <!-- Bottom edges from 1 -->
+    <line x1="325" y1="210" x2="255" y2="140"/>
+    <line x1="325" y1="210" x2="325" y2="165"/>
+    <line x1="325" y1="210" x2="395" y2="140"/>
+    <!-- Middle vertical & diagonal edges -->
+    <line x1="255" y1="140" x2="255" y2="95"/>
+    <line x1="255" y1="140" x2="325" y2="70"/>
+    <line x1="325" y1="165" x2="255" y2="95"/>
+    <line x1="325" y1="165" x2="395" y2="95"/>
+    <line x1="395" y1="140" x2="395" y2="95"/>
+    <line x1="395" y1="140" x2="325" y2="70"/>
+    <!-- Top edges to sqrt(30) -->
+    <line x1="255" y1="95" x2="325" y2="25"/>
+    <line x1="325" y1="70" x2="325" y2="25"/>
+    <line x1="395" y1="95" x2="325" y2="25"/>
+  </g>
+  <g font-family="serif" font-size="14" fill="#1e293b">
+    <text x="325" y="18" text-anchor="middle">√30</text>
+    <text x="247" y="97" text-anchor="end">√10</text>
+    <text x="317" y="68" text-anchor="end">√6</text>
+    <text x="402" y="97" text-anchor="start">√15</text>
+    <text x="247" y="144" text-anchor="end">√2</text>
+    <text x="332" y="168" text-anchor="start">√5</text>
+    <text x="402" y="144" text-anchor="start">√3</text>
+    <text x="325" y="230" text-anchor="middle">1</text>
+  </g>
+</svg>

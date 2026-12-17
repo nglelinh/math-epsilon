@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-105.4 -92.0 207.4 159.0">
+<rect x="-105.4" y="-92.0" width="207.4" height="159.0" fill="#ffffff"/>
+<polygon points="10.00,-70.00 -65.00,45.00 80.00,20.00" fill="none" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="10.00,-70.00 -65.00,45.00 -83.41,-26.66" fill="none" stroke="#2dd4bf" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="80.00,20.00 -65.00,45.00 -22.16,-21.73" fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="80.00,20.00 10.00,-70.00 71.25,-65.06" fill="none" stroke="#2dd4bf" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="10.00" y1="-70.00" x2="-22.16" y2="-21.73" stroke="#15803d" stroke-width="1.3" stroke-dasharray="4,4" stroke-linecap="round"/>
+<line x1="-83.41" y1="-26.66" x2="71.25" y2="-65.06" stroke="#15803d" stroke-width="1.3" stroke-dasharray="4,4" stroke-linecap="round"/>
+<line x1="-6.08" y1="-45.86" x2="-6.08" y2="-45.86" stroke="#1e3a8a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="45.00" y1="-25.00" x2="-27.50" y2="-12.50" stroke="#1e3a8a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="10.00" cy="-70.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="10.00" y="-82.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">A</text>
+<circle cx="-65.00" cy="45.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-75.00" y="51.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">B</text>
+<circle cx="80.00" cy="20.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="90.00" y="24.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">C</text>
+<circle cx="-83.41" cy="-26.66" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-93.41" y="-26.66" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">A'</text>
+<circle cx="-22.16" cy="-21.73" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-22.16" y="-9.73" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">B'</text>
+<circle cx="71.25" cy="-65.06" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="79.25" y="-75.06" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">C'</text>
+<circle cx="-6.08" cy="-45.86" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="1.92" y="-39.86" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">M</text>
+<circle cx="-6.08" cy="-45.86" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-14.08" y="-51.86" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">N</text>
+<circle cx="45.00" cy="-25.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="55.00" y="-29.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">P</text>
+<circle cx="-27.50" cy="-12.50" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-37.50" y="-14.50" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">Q</text>
+</svg>

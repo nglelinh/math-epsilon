@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <rect width="280" height="280" fill="#ffffff"/>
+  <!-- Outer square ABCD: side = 168 (a+b, say b=72, a=96 -> 72+96=168). Top-left D=(56,56), top-right C=(224,56), bottom-right B=(224,224), bottom-left A=(56,224) -->
+  <rect x="56" y="56" width="168" height="168" fill="none" stroke="#111111" stroke-width="1.6"/>
+  <!-- Points: G on DC at x=56+72=128, y=56; F on CB at x=224, y=56+72=128; E on BA at x=224-72=152? Wait: in Fig 4, DG=72, GC=96; CF=72, FB=96; BE=72, EA=96; AH=72, HD=96! Let's check: -->
+  <!-- D=(56,56), G=(128,56) (DG=72, GC=96) -->
+  <!-- C=(224,56), F=(224,128) (CF=72, FB=96) -->
+  <!-- B=(224,224), E=(152,224) (BE=72, EA=96) -->
+  <!-- A=(56,224), H=(56,152) (AH=72, HD=96) -->
+  <!-- Wait: in Fig 4, DG is shorter (a), DH is longer (b), so DG=72, DH=96, AH=72, AE=96, BE=72, BF=96, CF=72, CG=96? Let's check rotated square HEFG: -->
+  <!-- D=(56,56), G=(128,56) [a=72], H=(56,152) [b=96]. -->
+  <!-- Then E on AB: AE=72 -> E=(128,224)? Wait: if AE=72, BE=96, then HE^2 = 72^2+96^2. Actually for HEFG to be a square, either DG=AH=BE=CF=72 (so AE=96, E=(152,224), BF=96, F=(224,128), CG=96, G=(128,56), DH=96, H=(56,152)) -->
+  <!-- Let's check: G=(128,56), F=(224,128), E=(152,224), H=(56,152). -->
+  <!-- Vector GF = (96, 72). Vector FE = (-72, 96). Vector EH = (-96, -72). Vector HG = (72, -96). All perpendicular and length 120! -->
+  <polygon points="128,56 224,128 152,224 56,152" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <!-- Inner lines: H=(56,152) horizontal to J=(152,152)? Wait: in Fig 4, horizontal line from H goes to E's vertical line (x=152, y=152) -> J=(152,152), and vertical line from G=(128,56) goes down to L=(128,152)? Let's check! -->
+  <!-- Vertical line from G=(128,56) down to M=(128,224) (dashed between L=(128,152) and M=(128,224)) -->
+  <line x1="128" y1="56" x2="128" y2="152" stroke="#111111" stroke-width="1.2"/>
+  <line x1="128" y1="152" x2="128" y2="224" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <!-- Vertical line from E=(152,224) up to K=(152,128) -->
+  <line x1="152" y1="224" x2="152" y2="128" stroke="#111111" stroke-width="1.2"/>
+  <!-- Horizontal line from H=(56,152) to J=(152,152) -->
+  <line x1="56" y1="152" x2="152" y2="152" stroke="#111111" stroke-width="1.2"/>
+  <!-- Horizontal line from F=(224,128) to L=(128,128) -->
+  <line x1="224" y1="128" x2="128" y2="128" stroke="#111111" stroke-width="1.2"/>
+  <!-- Labels -->
+  <g font-family="sans-serif" font-size="13" fill="#111111">
+    <text x="42" y="54">D</text>
+    <text x="125" y="48">G</text>
+    <text x="228" y="54">C</text>
+    <text x="230" y="132">F</text>
+    <text x="228" y="232">B</text>
+    <text x="148" y="240">E</text>
+    <text x="122" y="240">M</text>
+    <text x="42" y="232">A</text>
+    <text x="40" y="156">H</text>
+    <text x="116" y="132">L</text>
+    <text x="147" y="122">K</text>
+    <text x="157" y="156">J</text>
+    <text x="120" y="168">I</text>
+    <text x="90" y="48" font-style="italic">a</text>
+    <text x="44" y="106" font-style="italic">b</text>
+    <text x="98" y="108" font-style="italic">c</text>
+  </g>
+</svg>

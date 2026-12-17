@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 242" width="242" height="242">
+  <rect width="242" height="242" fill="#ffffff"/>
+  <rect x="16" y="16" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="46" y="16" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="76" y="16" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="106" y="16" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="136" y="16" width="30" height="30" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="166" y="16" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="196" y="16" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="36" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="16" y="46" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="46" y="46" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="76" y="46" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="106" y="46" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="136" y="46" width="30" height="30" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="166" y="46" width="30" height="30" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="196" y="46" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="66" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="16" y="76" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="46" y="76" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="76" y="76" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="106" y="76" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="136" y="76" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="166" y="76" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="196" y="76" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="96" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="16" y="106" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="46" y="106" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="76" y="106" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="106" y="106" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="136" y="106" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="166" y="106" width="30" height="30" fill="#86efac" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="196" y="106" width="30" height="30" fill="#fca5a5" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="126" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="16" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="46" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="76" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="106" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="136" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="166" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="196" y="136" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="156" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="16" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="46" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="76" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="106" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="136" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="166" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="196" y="166" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="186" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="16" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="31.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="46" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="61.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="76" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="91.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="106" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="121.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="136" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="151.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="166" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="181.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">0</text>
+  <rect x="196" y="196" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="211.0" y="216" font-family="serif" font-size="14" text-anchor="middle" fill="#1e293b">1</text>
+
+</svg>

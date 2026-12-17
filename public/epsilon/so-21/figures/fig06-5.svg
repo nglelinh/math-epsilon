@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210">
+  <rect width="380" height="210" fill="#ffffff"/>
+  <!-- Oblique frustum base: bottom-left (30,175), bottom-right (270,175), back-right (345,105), back-left (105,105) -->
+  <!-- Top face: front-left (155,35), front-right (205,35), back-right (230,20), back-left (180,20) -->
+  <!-- Base outline -->
+  <polygon points="30,175 270,175 345,105 105,105" fill="none" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="30" y1="175" x2="270" y2="175" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="270" y1="175" x2="345" y2="105" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Top face -->
+  <polygon points="155,35 205,35 230,20 180,20" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Slant edges -->
+  <line x1="30" y1="175" x2="155" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="270" y1="175" x2="205" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="345" y1="105" x2="230" y2="20" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="105" y1="105" x2="180" y2="20" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- Projection of top face onto base: -->
+  <!-- P_fl = (155, 145), P_fr = (205, 145), P_br = (230, 130), P_bl = (180, 130) -->
+  <!-- Vertical dashed lines from top vertices to base -->
+  <g stroke="#475569" stroke-width="1.1" stroke-dasharray="4,3">
+    <line x1="155" y1="35" x2="155" y2="145"/>
+    <line x1="205" y1="35" x2="205" y2="145"/>
+    <line x1="230" y1="20" x2="230" y2="130"/>
+    <line x1="180" y1="20" x2="180" y2="130"/>
+    <!-- Grid lines on base dividing into 9 pieces -->
+    <!-- Horizontal lines through P_fl-P_fr (y=145) and P_bl-P_br (y=130) -->
+    <line x1="62" y1="145" x2="302" y2="145"/>
+    <line x1="78" y1="130" x2="318" y2="130"/>
+    <!-- Slant lines parallel to sides through P_fl-P_bl and P_fr-P_br -->
+    <line x1="105" y1="175" x2="225" y2="105"/>
+    <line x1="155" y1="175" x2="275" y2="105"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-size="13" font-style="italic" fill="#111111">
+    <text x="150" y="192">a<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="315" y="148">b<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="180" y="32">a<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="218" y="30">b<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="142" y="95">h</text>
+    <text x="90" y="164">d</text>
+    <text x="195" y="164">a</text>
+    <text x="242" y="164">b</text>
+    <text x="278" y="122">c</text>
+  </g>
+</svg>

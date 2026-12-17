@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 165" width="100%" style="max-width:320px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .it{font-style:italic;}</style>
+
+  <polygon points="85,22 165,32 225,72 195,132 135,148 62,128 38,80" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="38" y1="80" x2="165" y2="32" stroke="#1d4ed8" stroke-width="1.1"/>
+  <circle cx="85" cy="22" r="2.2" fill="#dc2626"/><circle cx="165" cy="32" r="2.2" fill="#dc2626"/><circle cx="225" cy="72" r="2.2" fill="#dc2626"/><circle cx="195" cy="132" r="2.2" fill="#dc2626"/><circle cx="135" cy="148" r="2.2" fill="#dc2626"/><circle cx="62" cy="128" r="2.2" fill="#dc2626"/><circle cx="38" cy="80" r="2.2" fill="#dc2626"/>
+  <text x="78" y="15">X</text>
+  <text x="170" y="26">Y</text>
+  <text x="232" y="76">Z</text>
+  <text x="202" y="144">U</text>
+  <text x="18" y="84">W</text>
+
+</svg>
