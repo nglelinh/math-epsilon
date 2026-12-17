@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <text x="140" y="20" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">3k</text>
+  <text x="20" y="140" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">3k</text>
+  <g transform="translate(40,32)">
+    <!-- Highlighted top row & left col -->
+    <rect x="0" y="0" width="200" height="28" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+    <rect x="0" y="0" width="28" height="200" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+    <rect x="0" y="0" width="28" height="28" fill="#fecaca" stroke="#ef4444" stroke-width="1.5"/>
+    <rect x="0" y="0" width="200" height="200" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="28" y1="0" x2="28" y2="200" stroke="#8b5cf6" stroke-width="1"/>
+    <line x1="56" y1="0" x2="56" y2="200" stroke="#0f172a" stroke-width="0.8"/>
+    <line x1="84" y1="0" x2="84" y2="200" stroke="#0f172a" stroke-width="0.8"/>
+    <line x1="172" y1="0" x2="172" y2="200" stroke="#0f172a" stroke-width="0.8"/>
+    <line x1="0" y1="28" x2="200" y2="28" stroke="#8b5cf6" stroke-width="1"/>
+    <line x1="0" y1="56" x2="200" y2="56" stroke="#0f172a" stroke-width="0.8"/>
+    <line x1="0" y1="84" x2="200" y2="84" stroke="#0f172a" stroke-width="0.8"/>
+    <line x1="0" y1="172" x2="200" y2="172" stroke="#0f172a" stroke-width="0.8"/>
+  </g>
+</svg>

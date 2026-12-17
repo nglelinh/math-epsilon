@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+  <rect width="320" height="185" fill="#ffffff"/>
+  <!-- Semicircle -->
+  <path d="M 40 155 A 120 120 0 0 1 280 155 Z" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <!-- Triangle ABC filled yellow -->
+  <polygon points="40,155 160,35 280,155" fill="#f5eb16" stroke="#111111" stroke-width="1.5"/>
+  <!-- Square DEFG filled green -->
+  <polygon points="120,75 200,75 200,155 120,155" fill="#18e618" stroke="#111111" stroke-width="1.4"/>
+  <!-- Segment EP -->
+  <line x1="200" y1="75" x2="249.44" y2="75.00" stroke="#111111" stroke-width="1.4"/>
+  <!-- Points -->
+  <circle cx="120" cy="75" r="2" fill="#111111"/>
+  <circle cx="200" cy="75" r="2" fill="#111111"/>
+  <circle cx="200" cy="155" r="2" fill="#111111"/>
+  <circle cx="120" cy="155" r="2" fill="#111111"/>
+  <circle cx="249.44" cy="75.00" r="2" fill="#111111"/>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="156" y="27">C</text>
+    <text x="36" y="170">B</text>
+    <text x="115" y="170">G</text>
+    <text x="196" y="170">F</text>
+    <text x="277" y="170">A</text>
+    <text x="106" y="77">D</text>
+    <text x="205" y="71">E</text>
+    <text x="254.4" y="79.0">P</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 155" width="600" height="155">
+  <rect width="600" height="155" fill="#0f172a" rx="6"/>
+  <g font-family="serif" font-size="14" fill="#f8fafc" text-anchor="middle">
+    <!-- Mercury: 1 loop -->
+    <g transform="translate(65, 52)">
+      <path d="M 0 -28 A 28 28 0 1 1 -1 -28" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+      <path d="M -8 -27 C -8 -14, 8 -14, 8 -27" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+      <text x="0" y="55">Mercury</text>
+      <rect x="-26" y="66" width="52" height="20" fill="#ffffff" rx="2"/>
+      <text x="0" y="81" fill="#0f172a" font-size="12" font-weight="bold">0.058</text>
+    </g>
+    <!-- Venus: 5-petal rosette -->
+    <g transform="translate(182, 52)">
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#e2e8f0" stroke-width="1.1"/>
+      <ellipse cx="0" cy="-12" rx="18" ry="18" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-12" rx="18" ry="18" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-12" rx="18" ry="18" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-12" rx="18" ry="18" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-12" rx="18" ry="18" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(288)"/>
+      <text x="0" y="55">Venus</text>
+      <rect x="-26" y="66" width="52" height="20" fill="#ffffff" rx="2"/>
+      <text x="0" y="81" fill="#0f172a" font-size="12" font-weight="bold">0,723</text>
+    </g>
+    <!-- Mars: 8-petal spirograph -->
+    <g transform="translate(300, 52)">
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#e2e8f0" stroke-width="1.1"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(0)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(22.5)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(45)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(67.5)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(90)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(112.5)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(135)"/>
+      <ellipse cx="0" cy="0" rx="30" ry="12" fill="none" stroke="#cbd5e1" stroke-width="0.9" transform="rotate(157.5)"/>
+      <text x="0" y="55">Mars</text>
+      <rect x="-24" y="66" width="48" height="20" fill="#ffffff" rx="2"/>
+      <text x="0" y="81" fill="#0f172a" font-size="12" font-weight="bold">1.52</text>
+    </g>
+    <!-- Jupiter: 11-loop epicycle -->
+    <g transform="translate(418, 52)">
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#e2e8f0" stroke-width="1.1"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(0)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(33)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(66)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(99)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(132)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(165)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(198)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(231)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(264)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(297)"/>
+      <circle cx="0" cy="-26" r="4" fill="none" stroke="#cbd5e1" stroke-width="1" transform="rotate(330)"/>
+      <text x="0" y="55">Jupiter</text>
+      <rect x="-22" y="66" width="44" height="20" fill="#ffffff" rx="2"/>
+      <text x="0" y="81" fill="#0f172a" font-size="12" font-weight="bold">5.2</text>
+    </g>
+    <!-- Saturn: 29-loop epicycle -->
+    <g transform="translate(535, 52)">
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="31" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="2,3"/>
+      <text x="0" y="55">Saturn</text>
+      <rect x="-24" y="66" width="48" height="20" fill="#ffffff" rx="2"/>
+      <text x="0" y="81" fill="#0f172a" font-size="12" font-weight="bold">9.55</text>
+    </g>
+  </g>
+</svg>

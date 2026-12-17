@@ -1994,3 +1994,233 @@ issues:
     title: Bài toán hay - Lời giải đẹp
     pages: 186–191
     url: /epsilon/so-22/bai-toan-hay-loi-giai-dep/
+- slug: so-23
+  issue: '23'
+  year: 2023
+  date_label: Tháng 6/2023
+  label: Số 23
+  title: Tạp chí Epsilon — Số 23 (Tháng 6/2023)
+  pages: '134'
+  cover: /public/epsilon/so-23/photos/cover.webp
+  url: /epsilon/so-23/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: '3'
+    url: /epsilon/so-23/loi-ngo/
+  - slug: 02-gioi-thieu-dac-trung-euler-va-mot-so-ung-dung
+    section: Toán học thường thức
+    title: Giới thiệu đặc trưng Euler và một số ứng dụng
+    pages: 5–26
+    url: /epsilon/so-23/gioi-thieu-dac-trung-euler-va-mot-so-ung-dung/
+  - slug: 03-co-hay-khong-lop-van-hoa-an-truoc-lop-van-hoa-han
+    section: Toán học ứng dụng
+    title: Có hay không lớp văn hóa Ấn trước lớp văn hóa Hán?
+    pages: 27–30
+    url: /epsilon/so-23/co-hay-khong-lop-van-hoa-an-truoc-lop-van-hoa-han/
+  - slug: 04-tiep-can-tong-the-toi-day-ngon-ngu-va-toan
+    section: Toán học thường thức
+    title: Tiếp cận tổng thể tới dạy Ngôn Ngữ và Toán
+    pages: 31–34
+    url: /epsilon/so-23/tiep-can-tong-the-toi-day-ngon-ngu-va-toan/
+  - slug: 05-su-can-thiet-cua-bat-doi-xung
+    section: Toán học thường thức
+    title: Sự cần thiết của bất đối xứng
+    pages: 35–38
+    url: /epsilon/so-23/su-can-thiet-cua-bat-doi-xung/
+  - slug: 06-mot-vai-tinh-chat-hinh-hoc-tren-mot-cau-hinh-ve-ty-so-vang
+    section: Hình học
+    title: Một vài tính chất hình học trên một cấu hình về Tỷ số Vàng
+    pages: 39–44
+    url: /epsilon/so-23/mot-vai-tinh-chat-hinh-hoc-tren-mot-cau-hinh-ve-ty-so-vang/
+  - slug: 07-do-thi-cua-ham-so-da-thuc
+    section: Toán học & Olympic
+    title: Đồ thị của hàm số đa thức
+    pages: 45–57
+    url: /epsilon/so-23/do-thi-cua-ham-so-da-thuc/
+  - slug: 08-bai-toan-xay-dung-da-thuc
+    section: Toán học & Olympic
+    title: Bài toán xây dựng đa thức
+    pages: 58–71
+    url: /epsilon/so-23/bai-toan-xay-dung-da-thuc/
+  - slug: 09-cau-chuyen-ve-dinh-ly-trung-hoa-ve-so-du
+    section: Toán học & Olympic
+    title: Câu chuyện về định lý Trung Hoa về số dư
+    pages: 72–82
+    url: /epsilon/so-23/cau-chuyen-ve-dinh-ly-trung-hoa-ve-so-du/
+  - slug: 10-ve-bai-toan-croatia-tst-2011
+    section: Toán học & Olympic
+    title: Về bài toán Croatia TST 2011
+    pages: 83–89
+    url: /epsilon/so-23/ve-bai-toan-croatia-tst-2011/
+  - slug: 11-mot-so-bo-de-ve-gioi-han-cua-day-so
+    section: Toán học & Olympic
+    title: Một số bổ đề về giới hạn của dãy số
+    pages: 90–113
+    url: /epsilon/so-23/mot-so-bo-de-ve-gioi-han-cua-day-so/
+  - slug: 12-gioi-thieu-tro-choi-thap-ha-noi
+    section: Lịch sử toán học
+    title: Giới thiệu trò chơi tháp Hà Nội
+    pages: 114–134
+    url: /epsilon/so-23/gioi-thieu-tro-choi-thap-ha-noi/
+- slug: so-24
+  issue: '24'
+  year: 2023
+  date_label: Tháng 12/2023
+  label: Số 24
+  title: Tạp chí Epsilon — Số 24 (Tháng 12/2023)
+  pages: '131'
+  cover: /public/epsilon/so-24/photos/cover.webp
+  url: /epsilon/so-24/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: '2'
+    url: /epsilon/so-24/loi-ngo/
+  - slug: 02-dinh-ly-bat-toan-cua-godel
+    section: Chuyên đề Toán học
+    title: Định lý bất toàn của Gödel
+    pages: 4–30
+    url: /epsilon/so-24/dinh-ly-bat-toan-cua-godel/
+  - slug: 03-hirosi-ooguri-cau-hoc-sinh-tim-ban-kinh-trai-dat
+    section: Gương mặt Toán học & Vật lý
+    title: Hirosi Ooguri - Cậu học sinh tìm bán kính Trái Đất
+    pages: 31–34
+    url: /epsilon/so-24/hirosi-ooguri-cau-hoc-sinh-tim-ban-kinh-trai-dat/
+  - slug: 04-gioi-thieu-tro-choi-thap-ha-noi-phan-2
+    section: Chuyên đề Toán học
+    title: Giới thiệu trò chơi Tháp Hà Nội (phần 2)
+    pages: 35–66
+    url: /epsilon/so-24/gioi-thieu-tro-choi-thap-ha-noi-phan-2/
+  - slug: 05-trach-nhiem-tim-hieu-lich-su-dan-toc
+    section: Toán học ứng dụng & Lịch sử
+    title: Trách nhiệm tìm hiểu lịch sử dân tộc
+    pages: 67–73
+    url: /epsilon/so-24/trach-nhiem-tim-hieu-lich-su-dan-toc/
+  - slug: 06-kiem-chung-noi-dung-tren-mang-xa-hoi
+    section: Toán học ứng dụng
+    title: Kiểm chứng nội dung trên mạng xã hội - Một vài bài học từ cuộc chiến Nga - Ukraine
+    pages: 74–89
+    url: /epsilon/so-24/kiem-chung-noi-dung-tren-mang-xa-hoi/
+  - slug: 07-ung-dung-cua-anh-xa-co-trong-thuat-toan-value-iteration
+    section: Chuyên đề Toán học
+    title: Một ứng dụng của ánh xạ co trong chứng minh tính hội tụ của thuật toán Value-Iteration
+    pages: 90–96
+    url: /epsilon/so-24/ung-dung-cua-anh-xa-co-trong-thuat-toan-value-iteration/
+  - slug: 08-ham-dac-trung-cua-tap-hop-va-ung-dung
+    section: Chuyên đề Olympic
+    title: Hàm đặc trưng của tập hợp và ứng dụng
+    pages: 97–107
+    url: /epsilon/so-24/ham-dac-trung-cua-tap-hop-va-ung-dung/
+  - slug: 09-co-so-nho-nhat-cua-ho-k-set
+    section: Chuyên đề Olympic
+    title: Cơ sở nhỏ nhất của họ k-set
+    pages: 108–117
+    url: /epsilon/so-24/co-so-nho-nhat-cua-ho-k-set/
+  - slug: 10-thay-doi-gia-thiet-cua-mot-bai-toan-phuong-trinh-ham
+    section: Chuyên đề Olympic
+    title: Thay đổi giả thiết của một bài toán phương trình hàm
+    pages: 118–126
+    url: /epsilon/so-24/thay-doi-gia-thiet-cua-mot-bai-toan-phuong-trinh-ham/
+  - slug: 11-bai-toan-hay-loi-giai-dep
+    section: Bài toán hay – Lời giải đẹp
+    title: Bài toán hay – Lời giải đẹp
+    pages: 127–131
+    url: /epsilon/so-24/bai-toan-hay-loi-giai-dep/
+- slug: so-25
+  issue: '25'
+  year: 2025
+  date_label: Tháng 2/2025
+  label: Số 25
+  title: Tạp chí Epsilon — Số 25 (Tháng 2/2025)
+  pages: '235'
+  cover: /public/epsilon/so-25/photos/cover.webp
+  url: /epsilon/so-25/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: '3'
+    url: /epsilon/so-25/loi-ngo/
+  - slug: 02-khoa-hoc-tri-thong-minh
+    section: Toán học ứng dụng
+    title: Khoa học Trí thông minh
+    pages: 6–37
+    url: /epsilon/so-25/khoa-hoc-tri-thong-minh/
+  - slug: 03-heisenberg-o-helgoland
+    section: Lịch sử toán học
+    title: Heisenberg ở Helgoland
+    pages: 38–45
+    url: /epsilon/so-25/heisenberg-o-helgoland/
+  - slug: 04-ve-bai-5-vmo-2025
+    section: Toán học & Olympic
+    title: Về bài 5 VMO 2025
+    pages: 46–63
+    url: /epsilon/so-25/ve-bai-5-vmo-2025/
+  - slug: 05-kham-pha-xac-suat-co-dieu-kien-qua-nhung-ung-dung-thuc-tien-va-thu-vi
+    section: Toán học ứng dụng
+    title: Khám phá xác suất có điều kiện qua những ứng dụng thực tiễn và thú vị
+    pages: 64–74
+    url: /epsilon/so-25/kham-pha-xac-suat-co-dieu-kien-qua-nhung-ung-dung-thuc-tien-va-thu-vi/
+  - slug: 06-da-thuc-so-hoc
+    section: Toán học & Olympic
+    title: Đa thức số học
+    pages: 75–88
+    url: /epsilon/so-25/da-thuc-so-hoc/
+  - slug: 07-cuoc-phieu-luu-cua-kien
+    section: Toán học thường thức
+    title: Cuộc phiêu lưu của kiến
+    pages: 89–92
+    url: /epsilon/so-25/cuoc-phieu-luu-cua-kien/
+  - slug: 08-tong-quat-mot-bai-bat-dang-thuc
+    section: Toán học & Olympic
+    title: Tổng quát một bài bất đẳng thức
+    pages: 93–103
+    url: /epsilon/so-25/tong-quat-mot-bai-bat-dang-thuc/
+  - slug: 09-moi-lien-he-ve-su-hoi-tu-giua-day-tong-va-day-tich
+    section: Toán học & Olympic
+    title: Mối liên hệ về sự hội tụ giữa dãy tổng và dãy tích
+    pages: 104–125
+    url: /epsilon/so-25/moi-lien-he-ve-su-hoi-tu-giua-day-tong-va-day-tich/
+  - slug: 10-cac-bai-toan-cua-ba-lan-tai-imo
+    section: Toán học & Olympic
+    title: Các bài toán của Ba Lan tại IMO
+    pages: 126–140
+    url: /epsilon/so-25/cac-bai-toan-cua-ba-lan-tai-imo/
+  - slug: 11-mot-phep-the-dac-biet-trong-giai-toan-phuong-trinh-ham
+    section: Toán học & Olympic
+    title: Một phép thế đặc biệt trong giải toán phương trình hàm
+    pages: 141–158
+    url: /epsilon/so-25/mot-phep-the-dac-biet-trong-giai-toan-phuong-trinh-ham/
+  - slug: 12-phuong-trinh-ham-lien-quan-den-so-hoc
+    section: Toán học & Olympic
+    title: Phương trình hàm liên quan đến số học
+    pages: 159–175
+    url: /epsilon/so-25/phuong-trinh-ham-lien-quan-den-so-hoc/
+  - slug: 13-mot-ung-dung-thu-vi-cua-anh-xa-doi-voi-cac-moi-quan-he-ho-hang
+    section: Toán học thường thức
+    title: Một ứng dụng thú vị của ánh xạ đối với các mối quan hệ họ hàng
+    pages: 176–183
+    url: /epsilon/so-25/mot-ung-dung-thu-vi-cua-anh-xa-doi-voi-cac-moi-quan-he-ho-hang/
+  - slug: 14-tich-boi-ba-va-dinh-ly-fermat-euler-ve-tong-hai-binh-phuong
+    section: Toán học & Olympic
+    title: Tích bội ba và định lý Fermat-Euler về tổng hai bình phương
+    pages: 184–194
+    url: /epsilon/so-25/tich-boi-ba-va-dinh-ly-fermat-euler-ve-tong-hai-binh-phuong/
+  - slug: 15-doi-net-ve-duong-thang-euler-trong-lich-su-hinh-hoc-so-cap-va-trong-mot-so-bai-toan-olympic
+    section: Hình học
+    title: Đôi nét về đường thẳng Euler trong lịch sử hình học sơ cấp và trong một số bài toán Olympic
+    pages: 195–201
+    url: /epsilon/so-25/doi-net-ve-duong-thang-euler-trong-lich-su-hinh-hoc-so-cap-va-trong-mot-so-bai-toan-olympic/
+  - slug: 16-tu-de-thi-sharygin-2018-den-bai-3a-vmo-2025
+    section: Hình học
+    title: Từ đề thi Sharygin 2018 đến bài 3a, VMO 2025
+    pages: 202–217
+    url: /epsilon/so-25/tu-de-thi-sharygin-2018-den-bai-3a-vmo-2025/
+  - slug: 17-nhung-cau-chuyen-toan-hoc
+    section: Toán học thường thức
+    title: Những câu chuyện toán học
+    pages: 218–235
+    url: /epsilon/so-25/nhung-cau-chuyen-toan-hoc/

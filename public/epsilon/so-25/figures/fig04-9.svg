@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200">
+  <rect width="420" height="200" fill="#ffffff"/>
+  <g transform="translate(20,20)">
+    <rect x="28" y="0" width="200" height="26" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+    <rect x="28" y="26" width="200" height="26" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+    <rect x="0" y="0" width="228" height="52" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="28" y1="0" x2="28" y2="52" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="56" y1="0" x2="56" y2="52" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="0" y1="26" x2="228" y2="26" stroke="#0f172a" stroke-width="1.2"/>
+    <circle cx="14" cy="13" r="3.5" fill="#0f172a"/>
+    <circle cx="14" cy="39" r="3.5" fill="#0f172a"/>
+    <rect x="56" y="52" width="28" height="30" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+    <rect x="56" y="82" width="56" height="28" fill="none" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <circle cx="70" cy="96" r="3.5" fill="#0f172a"/>
+    <circle cx="98" cy="96" r="3.5" fill="#0f172a"/>
+    <text x="242" y="18" font-family="serif" font-size="13" fill="#0f172a">3k − 2 ô bị đánh dấu</text>
+    <text x="242" y="44" font-family="serif" font-size="13" fill="#0f172a">3k − 2 ô bị đánh dấu</text>
+    <rect x="242" y="58" width="44" height="20" fill="none" stroke="#ef4444" stroke-width="1"/>
+    <text x="264" y="73" text-anchor="middle" font-family="serif" font-size="12" fill="#ef4444">6k − 4</text>
+    <text x="242" y="98" font-family="serif" font-size="12" fill="#0f172a">(Chọn 2 bi ở hàng còn lại)</text>
+  </g>
+</svg>

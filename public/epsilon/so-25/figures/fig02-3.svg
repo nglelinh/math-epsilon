@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" fill="#ffffff"/>
+  <!-- Left Pyramid: Stable Development -->
+  <polygon points="160,25 122,95 198,95" fill="#4f9a45" stroke="#334155" stroke-width="1"/>
+  <polygon points="122,95 198,95 236,165 84,165" fill="#3b82c4" stroke="#334155" stroke-width="1"/>
+  <polygon points="84,165 236,165 274,235 46,235" fill="#6b3fa0" stroke="#334155" stroke-width="1"/>
+  <!-- Right Inverted Pyramid: Current AI Development -->
+  <polygon points="366,25 594,25 556,95 404,95" fill="#4f9a45" stroke="#334155" stroke-width="1"/>
+  <polygon points="404,95 556,95 518,165 442,165" fill="#3b82c4" stroke="#334155" stroke-width="1"/>
+  <polygon points="442,165 518,165 480,235" fill="#6b3fa0" stroke="#334155" stroke-width="1"/>
+  <!-- Center Labels -->
+  <text x="320" y="65" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#4f9a45">Engineering</text>
+  <text x="320" y="135" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#3b82c4">Technology</text>
+  <text x="320" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#6b3fa0">Science</text>
+  <!-- Base Dashed Line -->
+  <line x1="20" y1="238" x2="620" y2="238" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <!-- Bottom Titles -->
+  <text x="160" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Stable Development</text>
+  <text x="480" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Current AI Development</text>
+</svg>

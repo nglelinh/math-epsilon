@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+<rect width="180" height="180" fill="#ffffff"/>
+<line x1="40" y1="20" x2="148" y2="20" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="40" y1="20" x2="40" y2="128" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="40" y1="56" x2="148" y2="56" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="76" y1="20" x2="76" y2="128" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="40" y1="92" x2="148" y2="92" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="112" y1="20" x2="112" y2="128" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="40" y1="128" x2="148" y2="128" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="148" y1="20" x2="148" y2="128" stroke="#0f172a" stroke-width="1.5"/>
+<text x="58.0" y="146" text-anchor="middle" font-family="serif" font-size="13" fill="#0f172a">1</text>
+<text x="28" y="115.0" text-anchor="end" font-family="serif" font-size="13" fill="#0f172a">1</text>
+<text x="94.0" y="146" text-anchor="middle" font-family="serif" font-size="13" fill="#0f172a">2</text>
+<text x="28" y="79.0" text-anchor="end" font-family="serif" font-size="13" fill="#0f172a">2</text>
+<text x="130.0" y="146" text-anchor="middle" font-family="serif" font-size="13" fill="#0f172a">3</text>
+<text x="28" y="43.0" text-anchor="end" font-family="serif" font-size="13" fill="#0f172a">3</text>
+<circle cx="94.0" cy="38.0" r="4.5" fill="#0f172a"/>
+<circle cx="130.0" cy="38.0" r="4.5" fill="#0f172a"/>
+<circle cx="58.0" cy="74.0" r="4.5" fill="#0f172a"/>
+<circle cx="58.0" cy="110.0" r="4.5" fill="#0f172a"/>
+</svg>
