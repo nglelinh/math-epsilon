@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310">
+<rect width="340" height="310" fill="#ffffff"/>
+<line x1="65" y1="260" x2="273" y2="260" stroke="#111" stroke-width="1.2"/>
+<line x1="65" y1="260" x2="65" y2="52" stroke="#111" stroke-width="1.2"/>
+<line x1="65" y1="208" x2="273" y2="208" stroke="#111" stroke-width="1.2"/>
+<line x1="117" y1="260" x2="117" y2="52" stroke="#111" stroke-width="1.2"/>
+<line x1="65" y1="156" x2="273" y2="156" stroke="#111" stroke-width="1.2"/>
+<line x1="169" y1="260" x2="169" y2="52" stroke="#111" stroke-width="1.2"/>
+<line x1="65" y1="104" x2="273" y2="104" stroke="#111" stroke-width="1.2"/>
+<line x1="221" y1="260" x2="221" y2="52" stroke="#111" stroke-width="1.2"/>
+<line x1="65" y1="52" x2="273" y2="52" stroke="#111" stroke-width="1.2"/>
+<line x1="273" y1="260" x2="273" y2="52" stroke="#111" stroke-width="1.2"/>
+<circle cx="65" cy="260" r="3.2" fill="#111"/>
+<text x="65" y="276" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(0,0)</text>
+<circle cx="117" cy="260" r="3.2" fill="#111"/>
+<text x="117" y="276" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(0,1)</text>
+<circle cx="169" cy="260" r="3.2" fill="#111"/>
+<text x="169" y="276" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(0,2)</text>
+<circle cx="221" cy="260" r="3.2" fill="#111"/>
+<text x="221" y="276" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(0,3)</text>
+<circle cx="273" cy="260" r="3.2" fill="#111"/>
+<text x="273" y="276" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(0,4)</text>
+<circle cx="65" cy="208" r="3.2" fill="#111"/>
+<text x="57" y="212" text-anchor="end" font-family="serif" font-size="10" fill="#111">(1,0)</text>
+<circle cx="117" cy="208" r="3.2" fill="#1d4ed8"/>
+<text x="123" y="221" font-family="serif" font-size="10" fill="#1d4ed8">(1,1)</text>
+<circle cx="169" cy="208" r="3.2" fill="#1d4ed8"/>
+<text x="175" y="221" font-family="serif" font-size="10" fill="#1d4ed8">(1,2)</text>
+<circle cx="221" cy="208" r="3.2" fill="#1d4ed8"/>
+<text x="227" y="221" font-family="serif" font-size="10" fill="#1d4ed8">(1,3)</text>
+<circle cx="273" cy="208" r="3.2" fill="#111"/>
+<text x="281" y="212" text-anchor="start" font-family="serif" font-size="10" fill="#111">(1,4)</text>
+<circle cx="65" cy="156" r="3.2" fill="#111"/>
+<text x="57" y="160" text-anchor="end" font-family="serif" font-size="10" fill="#111">(2,0)</text>
+<circle cx="117" cy="156" r="3.2" fill="#1d4ed8"/>
+<text x="123" y="169" font-family="serif" font-size="10" fill="#1d4ed8">(2,1)</text>
+<circle cx="169" cy="156" r="3.2" fill="#1d4ed8"/>
+<text x="175" y="169" font-family="serif" font-size="10" fill="#1d4ed8">(2,2)</text>
+<circle cx="221" cy="156" r="3.2" fill="#1d4ed8"/>
+<text x="227" y="169" font-family="serif" font-size="10" fill="#1d4ed8">(2,3)</text>
+<circle cx="273" cy="156" r="3.2" fill="#111"/>
+<text x="281" y="160" text-anchor="start" font-family="serif" font-size="10" fill="#111">(2,4)</text>
+<circle cx="65" cy="104" r="3.2" fill="#111"/>
+<text x="57" y="108" text-anchor="end" font-family="serif" font-size="10" fill="#111">(3,0)</text>
+<circle cx="117" cy="104" r="3.2" fill="#1d4ed8"/>
+<text x="123" y="117" font-family="serif" font-size="10" fill="#1d4ed8">(3,1)</text>
+<circle cx="169" cy="104" r="3.2" fill="#1d4ed8"/>
+<text x="175" y="117" font-family="serif" font-size="10" fill="#1d4ed8">(3,2)</text>
+<circle cx="221" cy="104" r="3.2" fill="#1d4ed8"/>
+<text x="227" y="117" font-family="serif" font-size="10" fill="#1d4ed8">(3,3)</text>
+<circle cx="273" cy="104" r="3.2" fill="#111"/>
+<text x="281" y="108" text-anchor="start" font-family="serif" font-size="10" fill="#111">(3,4)</text>
+<circle cx="65" cy="52" r="3.2" fill="#111"/>
+<text x="65" y="43" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(4,0)</text>
+<circle cx="117" cy="52" r="3.2" fill="#111"/>
+<text x="117" y="43" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(4,1)</text>
+<circle cx="169" cy="52" r="3.2" fill="#111"/>
+<text x="169" y="43" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(4,2)</text>
+<circle cx="221" cy="52" r="3.2" fill="#111"/>
+<text x="221" y="43" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(4,3)</text>
+<circle cx="273" cy="52" r="3.2" fill="#111"/>
+<text x="273" y="43" text-anchor="middle" font-family="serif" font-size="10" fill="#111">(4,4)</text>
+</svg>

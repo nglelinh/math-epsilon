@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <rect width="300" height="240" fill="#ffffff"/>
+  <line x1="40.0" y1="200.0" x2="260.0" y2="200.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="60.0" y1="220.0" x2="60.0" y2="30.0" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="260,200 252,196 252,204" fill="#1e293b"/>
+<polygon points="60,30 56,38 64,38" fill="#1e293b"/>
+  <polyline points="45.0,161.1 49.0,163.8 53.0,166.3 57.0,168.7 61.0,171.0 65.0,173.1 69.0,175.1 73.0,177.0 77.0,178.8 81.0,180.4 85.0,181.9 89.0,183.3 93.0,184.5 97.0,185.6 101.0,186.6 105.0,187.5 109.0,188.2 113.0,188.8 117.0,189.3 121.0,189.7 125.0,189.9 129.0,190.0 133.0,190.0 137.0,189.8 141.0,189.5 145.0,189.1 149.0,188.6 153.0,187.9 157.0,187.1 161.0,186.2 165.0,185.1 169.0,183.9 173.0,182.6 177.0,181.2 181.0,179.6 185.0,177.9 189.0,176.1 193.0,174.1 197.0,172.0 201.0,169.8 205.0,167.5 209.0,165.0 213.0,162.4 217.0,159.7 221.0,156.9 225.0,153.9 229.0,150.8 233.0,147.6 237.0,144.2 241.0,140.7 245.0,137.1 249.0,133.4" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="85.0" y1="181.9" x2="225.0" y2="153.9" stroke="#15803d" stroke-width="2.0"/>
+  <line x1="85.0" y1="200.0" x2="85.0" y2="181.9" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="60.0" y1="181.9" x2="85.0" y2="181.9" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="225.0" y1="200.0" x2="225.0" y2="153.9" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="60.0" y1="153.9" x2="225.0" y2="153.9" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <circle cx="85.0" cy="181.9" r="3.5" fill="#1d4ed8"/>
+  <circle cx="225.0" cy="153.9" r="3.5" fill="#1d4ed8"/>
+  <text x="81.0" y="216.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">a</text>
+  <text x="221.0" y="216.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">b</text>
+  <text x="28.0" y="185.9" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">f(a)</text>
+  <text x="28.0" y="157.9" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">f(b)</text>
+
+</svg>

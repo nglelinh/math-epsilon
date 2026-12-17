@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+  <rect width="420" height="320" fill="#ffffff"/>
+  <!-- Origin O = (120, 270) -->
+  <!-- Black axes (x1, x2) -->
+  <line x1="80" y1="270" x2="380" y2="270" stroke="#111" stroke-width="1.3"/>
+  <line x1="120" y1="295" x2="120" y2="30" stroke="#111" stroke-width="1.3"/>
+  <text x="372" y="262" font-family="serif" font-style="italic" font-size="14" fill="#111">x<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="102" y="40" font-family="serif" font-style="italic" font-size="14" fill="#111">x<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="90" y="286" font-family="serif" font-weight="bold" font-size="13" fill="#111">O(0,0)</text>
+
+  <!-- Red rotated axes by theta = 18 deg: x'1 along (cos 18, -sin 18) = (0.951, -0.309), x'2 along (-0.309, -0.951) -->
+  <line x1="120" y1="270" x2="386" y2="183.5" stroke="#b91c1c" stroke-width="1.3"/>
+  <line x1="120" y1="270" x2="43" y2="32.2" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="368" y="205" font-family="serif" font-style="italic" font-size="14" fill="#b91c1c">x'<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="56" y="42" font-family="serif" font-style="italic" font-size="14" fill="#b91c1c">x'<tspan dy="3" font-size="10">2</tspan></text>
+
+  <!-- Angle theta arc at O -->
+  <path d="M 165 270 A 45 45 0 0 0 162.8 256.1" fill="none" stroke="#111" stroke-width="1"/>
+  <text x="172" y="266" font-family="serif" font-style="italic" font-size="13" fill="#111">&#952;</text>
+
+  <!-- Point P = (290, 140), Point Q = (195, 70) -->
+  <!-- Projections of P onto (x1, x2) -->
+  <line x1="290" y1="140" x2="290" y2="270" stroke="#555" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="120" y1="140" x2="290" y2="140" stroke="#555" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <!-- Projections of Q onto (x1, x2) -->
+  <line x1="195" y1="70" x2="195" y2="270" stroke="#555" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="120" y1="70" x2="195" y2="70" stroke="#555" stroke-width="0.9" stroke-dasharray="3,3"/>
+
+  <!-- Projection of P onto rotated (x'1, x'2):
+       P - O = (170, -130).
+       u1 = (0.951, -0.309) => p'1 = 170*0.951 + (-130)*(-0.309) = 161.67 + 40.17 = 201.84 => proj on x'1 = (120+191.95, 270-62.37) = (311.95, 207.63)
+       u2 = (-0.309, -0.951) => p'2 = 170*(-0.309) + (-130)*(-0.951) = -52.53 + 123.63 = 71.10 => proj on x'2 = (120-21.97, 270-67.62) = (98.03, 202.38)
+  -->
+  <line x1="290" y1="140" x2="311.95" y2="207.63" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="290" y1="140" x2="98.03" y2="202.38" stroke="#b91c1c" stroke-width="1"/>
+
+  <!-- Projection of Q=(195,70) onto rotated (x'1, x'2):
+       Q - O = (75, -200).
+       q'1 = 75*0.951 + (-200)*(-0.309) = 71.33 + 61.80 = 133.13 => proj on x'1 = (120+126.6, 270-41.14) = (246.6, 228.86)
+       q'2 = 75*(-0.309) + (-200)*(-0.951) = -23.18 + 190.20 = 167.02 => proj on x'2 = (120-51.6, 270-158.84) = (68.4, 111.16)
+  -->
+  <line x1="195" y1="70" x2="246.6" y2="228.86" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="195" y1="70" x2="68.4" y2="111.16" stroke="#b91c1c" stroke-width="1"/>
+
+  <!-- Segment PQ -->
+  <line x1="195" y1="70" x2="290" y2="140" stroke="#1e40af" stroke-width="1.6"/>
+  <circle cx="290" cy="140" r="3" fill="#111"/>
+  <text x="300" y="136" font-family="serif" font-weight="bold" font-size="13" fill="#111">P(x<tspan dy="2" font-size="9">1</tspan><tspan dy="-2">, x</tspan><tspan dy="2" font-size="9">2</tspan><tspan dy="-2">)</tspan></text>
+  <circle cx="195" cy="70" r="3" fill="#111"/>
+  <text x="204" y="64" font-family="serif" font-weight="bold" font-size="13" fill="#111">Q(y<tspan dy="2" font-size="9">1</tspan><tspan dy="-2">, y</tspan><tspan dy="2" font-size="9">2</tspan><tspan dy="-2">)</tspan></text>
+
+  <!-- Labels for rotated projections -->
+  <text x="176" y="172" font-family="serif" font-style="italic" font-size="12" fill="#b91c1c">x'<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="308" y="174" font-family="serif" font-style="italic" font-size="12" fill="#b91c1c">x'<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="108" y="88" font-family="serif" font-style="italic" font-size="12" fill="#b91c1c">y'<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="228" y="162" font-family="serif" font-style="italic" font-size="12" fill="#b91c1c">y'<tspan dy="2" font-size="9">2</tspan></text>
+</svg>

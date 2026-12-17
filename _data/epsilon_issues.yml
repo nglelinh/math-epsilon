@@ -504,6 +504,111 @@ issues:
     title: Tủ sách toán phổ thông
     pages: 193–200
     url: /epsilon/so-07/tu-sach-toan-pho-thong/
+- slug: so-08
+  issue: '8'
+  year: 2016
+  date_label: Tháng 4/2016
+  label: Số 8
+  title: Tạp chí Epsilon — Số 8 (Tháng 4/2016)
+  pages: '191'
+  cover: /public/epsilon/so-08/photos/cover.webp
+  url: /epsilon/so-08/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ cho Epsilon số 8
+    pages: '3'
+    url: /epsilon/so-08/loi-ngo/
+  - slug: 02-xap-xi-diophantine-tren-rn
+    section: Toán học hiện đại
+    title: Xấp xỉ Diophantine trên R^n - Véc tơ xấp xỉ kém và Trò chơi siêu phẳng tuyệt đối
+    pages: 7–20
+    url: /epsilon/so-08/xap-xi-diophantine-tren-rn/
+  - slug: 03-co-so-grobner-la-gi
+    section: Toán học hiện đại
+    title: Cơ sở Gröbner là gì?
+    pages: 21–24
+    url: /epsilon/so-08/co-so-grobner-la-gi/
+  - slug: 04-tap-tranh-tong-trong-nhom
+    section: Toán học hiện đại
+    title: Tập tránh tổng trong nhóm
+    pages: 25–28
+    url: /epsilon/so-08/tap-tranh-tong-trong-nhom/
+  - slug: 05-toan-hoc-cua-hon-nhan
+    section: Toán học ứng dụng
+    title: Toán học của hôn nhân
+    pages: 29–32
+    url: /epsilon/so-08/toan-hoc-cua-hon-nhan/
+  - slug: 06-ve-hang-so-lien-thong-tren-luoi-to-ong
+    section: Toán học hiện đại
+    title: Về hằng số liên thông trên lưới tổ ong
+    pages: 33–46
+    url: /epsilon/so-08/ve-hang-so-lien-thong-tren-luoi-to-ong/
+  - slug: 07-rong-hep-nho-to-vua-van-ca
+    section: Toán học hiện đại
+    title: Rộng hẹp nhỏ to vừa vặn cả (Giới thiệu Tôpô học)
+    pages: 47–54
+    url: /epsilon/so-08/rong-hep-nho-to-vua-van-ca/
+  - slug: 08-cac-bai-toan-doan-bai
+    section: Toán học giải trí
+    title: Các bài toán đoán bài
+    pages: 55–60
+    url: /epsilon/so-08/cac-bai-toan-doan-bai/
+  - slug: 09-xung-quanh-dinh-ly-brokard
+    section: Hình học
+    title: Xung quanh định lý Brokard
+    pages: 61–74
+    url: /epsilon/so-08/xung-quanh-dinh-ly-brokard/
+  - slug: 10-tu-giac-ngoai-tiep-duong-tron
+    section: Hình học
+    title: Tứ giác ngoại tiếp đường tròn
+    pages: 75–92
+    url: /epsilon/so-08/tu-giac-ngoai-tiep-duong-tron/
+  - slug: 11-mot-so-ung-dung-cua-cuc-va-doi-cuc
+    section: Hình học
+    title: Một số ứng dụng của cực và đối cực
+    pages: 93–118
+    url: /epsilon/so-08/mot-so-ung-dung-cua-cuc-va-doi-cuc/
+  - slug: 12-tinh-chat-hinh-hoc-cua-duong-cong-bac-ba
+    section: Hình học
+    title: Tính chất hình học của đường cong bậc ba
+    pages: 119–124
+    url: /epsilon/so-08/tinh-chat-hinh-hoc-cua-duong-cong-bac-ba/
+  - slug: 13-bieu-dien-so-nguyen-duong-duoi-dang-tong-cac-so-chinh-phuong
+    section: Toán sơ cấp
+    title: Biểu diễn số nguyên dương dưới dạng tổng các số chính phương
+    pages: 125–132
+    url: /epsilon/so-08/bieu-dien-so-nguyen-duong-duoi-dang-tong-cac-so-chinh-phuong/
+  - slug: 14-mot-so-dang-toan-ve-bat-phuong-trinh-ham
+    section: Toán sơ cấp
+    title: Một số dạng toán về bất phương trình hàm
+    pages: 133–150
+    url: /epsilon/so-08/mot-so-dang-toan-ve-bat-phuong-trinh-ham/
+  - slug: 15-bai-toan-hay-loi-giai-dep
+    section: Chuyên mục
+    title: 'Bài toán hay lời giải đẹp: Định lý Fuss về tứ giác lưỡng tâm'
+    pages: 151–154
+    url: /epsilon/so-08/bai-toan-hay-loi-giai-dep/
+  - slug: 16-euclid-va-co-so-cua-hinh-hoc
+    section: Giới thiệu sách
+    title: Euclid và Cơ sở của hình học
+    pages: 155–160
+    url: /epsilon/so-08/euclid-va-co-so-cua-hinh-hoc/
+  - slug: 17-le-van-thiem-con-nguoi-va-su-nghiep
+    section: Lịch sử khoa học
+    title: 'Lê Văn Thiêm: Con người và sự nghiệp'
+    pages: 161–172
+    url: /epsilon/so-08/le-van-thiem-con-nguoi-va-su-nghiep/
+  - slug: 18-cac-van-de-co-dien-va-hien-dai
+    section: Các vấn đề cổ điển và hiện đại
+    title: 'Các vấn đề cổ điển và hiện đại: Đề tốt nghiệp THPT Pháp và bài toán Chia đoạn thẳng'
+    pages: 173–188
+    url: /epsilon/so-08/cac-van-de-co-dien-va-hien-dai/
+  - slug: 19-ve-ky-thi-viet-nam-tst-2016
+    section: Toán sơ cấp
+    title: Về kỳ thi Việt Nam TST 2016 và danh sách đội tuyển Việt Nam
+    pages: 189–191
+    url: /epsilon/so-08/ve-ky-thi-viet-nam-tst-2016/
 - slug: so-09
   issue: '9'
   year: 2016
@@ -854,3 +959,333 @@ issues:
     title: Các vấn đề cổ điển và hiện đại
     pages: 156–171
     url: /epsilon/so-11/cac-van-de-co-dien-va-hien-dai/
+- slug: so-12
+  issue: '12'
+  year: 2016
+  date_label: Tháng 12/2016
+  label: Số 12
+  title: Tạp chí Epsilon — Số 12 (Tháng 12/2016)
+  pages: '154'
+  cover: /public/epsilon/so-12/photos/cover.webp
+  url: /epsilon/so-12/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ cho Epsilon số 12
+    pages: '3'
+    url: /epsilon/so-12/loi-ngo/
+  - slug: 02-toan-hoc-va-phat-hien-anh-gia-mao
+    section: Toán học và đời sống
+    title: Toán học và Phát hiện ảnh giả mạo
+    pages: 5–14
+    url: /epsilon/so-12/toan-hoc-va-phat-hien-anh-gia-mao/
+  - slug: 03-xap-xi-diophantine-dan-cau-noi-den-voi-dong-hoc-thuan-nhat
+    section: Số học
+    title: Xấp xỉ Diophantine - Dàn, cầu nối đến với động học thuần nhất
+    pages: 15–22
+    url: /epsilon/so-12/xap-xi-diophantine-dan-cau-noi-den-voi-dong-hoc-thuan-nhat/
+  - slug: 04-hinh-hoc-va-thoi-gian
+    section: Toán học & Vật lý
+    title: Hình học và Thời gian
+    pages: 23–35
+    url: /epsilon/so-12/hinh-hoc-va-thoi-gian/
+  - slug: 05-chung-minh-cong-thuc-euler-cho-da-dien-bang-vat-ly
+    section: Toán học & Vật lý
+    title: Chứng minh công thức Euler cho đa diện bằng vật lý
+    pages: 36–38
+    url: /epsilon/so-12/chung-minh-cong-thuc-euler-cho-da-dien-bang-vat-ly/
+  - slug: 06-gia-thuyet-kepler-va-bai-toan-xep-cam
+    section: Hình học & Tổ hợp
+    title: Giả thuyết Kepler và bài toán xếp cam
+    pages: 39–46
+    url: /epsilon/so-12/gia-thuyet-kepler-va-bai-toan-xep-cam/
+  - slug: 07-thi-trac-nghiem-gay-nhieu-tranh-cai-o-my
+    section: Giáo dục toán học
+    title: Thi trắc nghiệm gây nhiều tranh cãi ở Mỹ
+    pages: 47–50
+    url: /epsilon/so-12/thi-trac-nghiem-gay-nhieu-tranh-cai-o-my/
+  - slug: 08-bai-toan-chung-minh-trung-diem-va-cac-mo-rong
+    section: Hình học
+    title: Bài toán chứng minh trung điểm và các mở rộng
+    pages: 51–62
+    url: /epsilon/so-12/bai-toan-chung-minh-trung-diem-va-cac-mo-rong/
+  - slug: 09-sang-tao-toan-hoc-bang-phuong-phap-vat-ly-hoc
+    section: Toán học & Vật lý
+    title: Sáng tạo toán học bằng phương pháp vật lý học
+    pages: 63–71
+    url: /epsilon/so-12/sang-tao-toan-hoc-bang-phuong-phap-vat-ly-hoc/
+  - slug: 10-toan-hoc-giai-tri-voi-tu-duy-sang-tao
+    section: Toán học giải trí
+    title: Toán học giải trí với Tư duy sáng tạo
+    pages: 72–77
+    url: /epsilon/so-12/toan-hoc-giai-tri-voi-tu-duy-sang-tao/
+  - slug: 11-su-dung-tong-tich-phan-de-tinh-gioi-han-day-so
+    section: Chuyên đề
+    title: Sử dụng tổng tích phân để tính giới hạn dãy số
+    pages: 78–106
+    url: /epsilon/so-12/su-dung-tong-tich-phan-de-tinh-gioi-han-day-so/
+  - slug: 12-ham-phan-nguyen
+    section: Chuyên đề
+    title: Hàm Phần Nguyên
+    pages: 107–124
+    url: /epsilon/so-12/ham-phan-nguyen/
+  - slug: 13-tu-da-thuc-chebyshev-den-bat-dang-thuc-berstein-markov
+    section: Chuyên đề
+    title: Từ đa thức Chebyshev đến bất đẳng thức Berstein - Markov
+    pages: 125–141
+    url: /epsilon/so-12/tu-da-thuc-chebyshev-den-bat-dang-thuc-berstein-markov/
+  - slug: 14-giai-quyet-cac-bat-dang-thuc-tren-doan-bang-phuong-phap-doi-bien-so
+    section: Chuyên đề
+    title: Giải quyết các bất đẳng thức trên đoạn bằng phương pháp đổi biến số
+    pages: 142–152
+    url: /epsilon/so-12/giai-quyet-cac-bat-dang-thuc-tren-doan-bang-phuong-phap-doi-bien-so/
+  - slug: 15-bai-toan-hay-loi-giai-dep
+    section: Bài toán hay - Lời giải đẹp
+    title: Bài toán hay — Lời giải đẹp
+    pages: 153–154
+    url: /epsilon/so-12/bai-toan-hay-loi-giai-dep/
+- slug: so-13
+  issue: '13'
+  year: 2017
+  date_label: Tháng 2/2017
+  label: Số 13
+  title: Tạp chí Epsilon — Số 13 (Tháng 2/2017)
+  pages: '327'
+  cover: /public/epsilon/so-13/photos/cover.webp
+  url: /epsilon/so-13/
+  articles:
+  - slug: 01-epsilon-mot-chang-duong
+    section: Lời ngỏ
+    title: Epsilon — Một chặng đường
+    pages: 3–7
+    url: /epsilon/so-13/epsilon-mot-chang-duong/
+  - slug: 02-vuot-dinh-kien-bang-lang-ba-vi-bo
+    section: Toán học và Đời sống
+    title: Vượt định kiến bằng Lăng ba vi bộ
+    pages: 10–20
+    url: /epsilon/so-13/vuot-dinh-kien-bang-lang-ba-vi-bo/
+  - slug: 03-quan-niem-cua-kant-ve-khong-gian-va-thoi-gian
+    section: Triết học và Toán học
+    title: Quan niệm của Kant về không gian và thời gian
+    pages: 21–25
+    url: /epsilon/so-13/quan-niem-cua-kant-ve-khong-gian-va-thoi-gian/
+  - slug: 04-toan-hoc-va-phat-hien-anh-gia-mao-phan-ket
+    section: Toán ứng dụng
+    title: Toán học và Phát hiện ảnh giả mạo — Phần kết
+    pages: 26–36
+    url: /epsilon/so-13/toan-hoc-va-phat-hien-anh-gia-mao-phan-ket/
+  - slug: 05-kiem-chung-la-mo-hinh
+    section: Khoa học máy tính
+    title: Kiểm chứng là mô hình
+    pages: 37–42
+    url: /epsilon/so-13/kiem-chung-la-mo-hinh/
+  - slug: 06-cac-phuong-phap-sai-phan-huu-han-cho-phuong-trinh-dao-ham-rieng
+    section: Toán học ứng dụng
+    title: Các phương pháp sai phân hữu hạn cho phương trình đạo hàm riêng (tiếp theo)
+    pages: 43–66
+    url: /epsilon/so-13/cac-phuong-phap-sai-phan-huu-han-cho-phuong-trinh-dao-ham-rieng/
+  - slug: 07-so-sanh-toan-imo-va-toan-nghien-cuu-truong-hop-ly-thuyet-ramsey
+    section: Toán học và Nghiên cứu
+    title: So sánh toán IMO và toán nghiên cứu? Trường hợp lý thuyết Ramsey
+    pages: 67–80
+    url: /epsilon/so-13/so-sanh-toan-imo-va-toan-nghien-cuu-truong-hop-ly-thuyet-ramsey/
+  - slug: 08-nhung-bai-toan-can-tien-phan-ket
+    section: Toán học giải trí
+    title: Những bài toán cân tiền — Phần kết
+    pages: 81–86
+    url: /epsilon/so-13/nhung-bai-toan-can-tien-phan-ket/
+  - slug: 09-vai-net-ve-phuong-trinh-navier-stokes
+    section: Toán học và Vật lý
+    title: Vài nét về phương trình Navier–Stokes
+    pages: 87–96
+    url: /epsilon/so-13/vai-net-ve-phuong-trinh-navier-stokes/
+  - slug: 10-ve-mot-bai-toan-trong-ky-thi-olympic-hinh-hoc-sharygin-nam-2014
+    section: Hình học
+    title: Về một bài toán trong kỳ thi Olympic hình học Sharygin năm 2014
+    pages: 97–122
+    url: /epsilon/so-13/ve-mot-bai-toan-trong-ky-thi-olympic-hinh-hoc-sharygin-nam-2014/
+  - slug: 11-hai-diem-brocard
+    section: Hình học
+    title: Hai điểm Brocard
+    pages: 123–138
+    url: /epsilon/so-13/hai-diem-brocard/
+  - slug: 12-mot-so-ket-qua-ve-dang-cu-trong-tam-giac
+    section: Hình học
+    title: Một số kết quả về đẳng cự trong tam giác
+    pages: 139–153
+    url: /epsilon/so-13/mot-so-ket-qua-ve-dang-cu-trong-tam-giac/
+  - slug: 13-mot-mo-rong-cho-duong-tron-mixtilinear
+    section: Hình học
+    title: Một mở rộng cho đường tròn Mixtilinear
+    pages: 154–157
+    url: /epsilon/so-13/mot-mo-rong-cho-duong-tron-mixtilinear/
+  - slug: 14-song-luu-dong-va-ung-dung-vao-mo-hinh-lan-truyen-dich-benh
+    section: Toán ứng dụng
+    title: Sóng lưu động và ứng dụng vào mô hình lan truyền dịch bệnh
+    pages: 158–181
+    url: /epsilon/so-13/song-luu-dong-va-ung-dung-vao-mo-hinh-lan-truyen-dich-benh/
+  - slug: 15-so-fermat-tinh-chat-va-ung-dung
+    section: Số học
+    title: Số Fermat — Tính chất và ứng dụng
+    pages: 182–197
+    url: /epsilon/so-13/so-fermat-tinh-chat-va-ung-dung/
+  - slug: 16-nhung-bi-an-cua-so-nguyen-to
+    section: Số học
+    title: Những bí ẩn của số nguyên tố
+    pages: 198–204
+    url: /epsilon/so-13/nhung-bi-an-cua-so-nguyen-to/
+  - slug: 17-dinh-ly-van-der-waerden-ve-cap-so-cong-va-mot-so-tong-quat-hoa
+    section: Tổ hợp
+    title: Định lý Van Der Waerden về cấp số cộng và một số tổng quát hóa
+    pages: 205–208
+    url: /epsilon/so-13/dinh-ly-van-der-waerden-ve-cap-so-cong-va-mot-so-tong-quat-hoa/
+  - slug: 18-mot-so-phuong-phap-giai-bai-toan-ton-tai-trong-so-hoc
+    section: Số học
+    title: Một số phương pháp giải bài toán tồn tại trong số học
+    pages: 209–232
+    url: /epsilon/so-13/mot-so-phuong-phap-giai-bai-toan-ton-tai-trong-so-hoc/
+  - slug: 19-su-dung-gioi-han-trong-giai-toan
+    section: Giải tích
+    title: Sử dụng giới hạn trong giải toán
+    pages: 233–249
+    url: /epsilon/so-13/su-dung-gioi-han-trong-giai-toan/
+  - slug: 20-phan-tich-binh-phuong-bang-tam-thuc-bac-hai
+    section: Đại số
+    title: Phân tích bình phương bằng tam thức bậc hai
+    pages: 250–262
+    url: /epsilon/so-13/phan-tich-binh-phuong-bang-tam-thuc-bac-hai/
+  - slug: 21-don-bien-bang-quy-nap
+    section: Đại số
+    title: Dồn biến bằng quy nạp
+    pages: 263–282
+    url: /epsilon/so-13/don-bien-bang-quy-nap/
+  - slug: 22-xay-dung-day-nghiem-trong-phuong-trinh-ham-da-thuc
+    section: Đại số
+    title: Xây dựng dãy nghiệm trong phương trình hàm đa thức
+    pages: 283–287
+    url: /epsilon/so-13/xay-dung-day-nghiem-trong-phuong-trinh-ham-da-thuc/
+  - slug: 23-so-hoan-hao-va-nhung-so-ban-be
+    section: Số học
+    title: Số hoàn hảo và những số bạn bè
+    pages: 288–298
+    url: /epsilon/so-13/so-hoan-hao-va-nhung-so-ban-be/
+  - slug: 24-tuoi-tre-cua-mot-nguoi-phu-nu-doat-huy-chuong-fields
+    section: Nhân vật
+    title: Tuổi trẻ của một người phụ nữ đoạt huy chương Fields
+    pages: 299–303
+    url: /epsilon/so-13/tuoi-tre-cua-mot-nguoi-phu-nu-doat-huy-chuong-fields/
+  - slug: 25-myts-cuoc-thi-tim-kiem-tai-nang-toan-hoc
+    section: Đề thi và Lời giải
+    title: MYTS - Cuộc thi tìm kiếm tài năng toán học
+    pages: 304–315
+    url: /epsilon/so-13/myts-cuoc-thi-tim-kiem-tai-nang-toan-hoc/
+  - slug: 26-ba-lan-va-cac-ky-thi-toan-khu-vuc
+    section: Đề thi và Lời giải
+    title: Ba Lan và các kỳ thi toán khu vực
+    pages: 316–322
+    url: /epsilon/so-13/ba-lan-va-cac-ky-thi-toan-khu-vuc/
+  - slug: 27-bai-toan-hay-loi-giai-dep
+    section: Bài toán hay - Lời giải đẹp
+    title: Bài toán hay - Lời giải đẹp
+    pages: 323–327
+    url: /epsilon/so-13/bai-toan-hay-loi-giai-dep/
+- slug: so-14
+  issue: '14'
+  year: 2018
+  date_label: Tháng 12/2018
+  label: Số 14
+  title: Tạp chí Epsilon — Số 14 (Tháng 12/2018)
+  pages: '240'
+  cover: /public/epsilon/so-14/photos/cover.webp
+  url: /epsilon/so-14/
+  articles:
+  - slug: 01-loi-ngo
+    section: Lời ngỏ
+    title: Lời ngỏ
+    pages: '3'
+    url: /epsilon/so-14/loi-ngo/
+  - slug: 02-so-va-lich-su-phat-trien-loai-nguoi
+    section: Toán học thường thức
+    title: Số và lịch sử phát triển loài người
+    pages: 6–15
+    url: /epsilon/so-14/so-va-lich-su-phat-trien-loai-nguoi/
+  - slug: 03-dinh-ly-khong-diem-to-hop
+    section: Toán học & Olympic
+    title: Định lý không điểm tổ hợp - Combinatorial Nullstellensatz
+    pages: 16–23
+    url: /epsilon/so-14/dinh-ly-khong-diem-to-hop/
+  - slug: 04-toan-hoc-va-ao-thuat
+    section: Toán học giải trí
+    title: Toán học và Ảo thuật
+    pages: 24–28
+    url: /epsilon/so-14/toan-hoc-va-ao-thuat/
+  - slug: 05-the-nao-la-tu-duy-logic-hanh-trinh-tim-kiem-may-bay-mat-tich-mig-21u
+    section: Toán học ứng dụng
+    title: Thế nào là tư duy Logic - Hành trình tìm kiếm máy bay mất tích MiG-21U
+    pages: 29–48
+    url: /epsilon/so-14/the-nao-la-tu-duy-logic-hanh-trinh-tim-kiem-may-bay-mat-tich-mig-21u/
+  - slug: 06-gioi-thieu-bai-toan-toi-uu-hai-lop
+    section: Toán học ứng dụng
+    title: Giới thiệu bài toán tối ưu hai lớp (Bi-level Optimisation Problem)
+    pages: 49–54
+    url: /epsilon/so-14/gioi-thieu-bai-toan-toi-uu-hai-lop/
+  - slug: 07-tinh-chat-phi-archimedean-cua-dinh-gia-p-adic
+    section: Toán học & Olympic
+    title: Tính chất Phi Archimedean của Định giá P-Adic
+    pages: 55–65
+    url: /epsilon/so-14/tinh-chat-phi-archimedean-cua-dinh-gia-p-adic/
+  - slug: 08-phuong-phap-them-bien-trong-giai-phuong-trinh-ham
+    section: Toán học & Olympic
+    title: Phương pháp thêm biến trong giải phương trình hàm
+    pages: 66–78
+    url: /epsilon/so-14/phuong-phap-them-bien-trong-giai-phuong-trinh-ham/
+  - slug: 09-sang-tao-lam-chat
+    section: Toán học & Olympic
+    title: Sáng tạo - Làm chặt
+    pages: 79–92
+    url: /epsilon/so-14/sang-tao-lam-chat/
+  - slug: 10-bay-tru-cot-thong-thai-cua-thong-ke-hoc
+    section: Tủ sách toán phổ thông
+    title: Bảy trụ cột thông thái của thống kê học
+    pages: 93–97
+    url: /epsilon/so-14/bay-tru-cot-thong-thai-cua-thong-ke-hoc/
+  - slug: 11-mot-so-bai-toan-tren-tam-duong-tron-euler
+    section: Hình học
+    title: Một số bài toán trên tâm đường tròn Euler
+    pages: 98–108
+    url: /epsilon/so-14/mot-so-bai-toan-tren-tam-duong-tron-euler/
+  - slug: 12-diem-humpty-dumpty-trong-tam-giac-va-ung-dung
+    section: Hình học
+    title: Điểm Humpty-Dumpty trong tam giác và ứng dụng
+    pages: 109–133
+    url: /epsilon/so-14/diem-humpty-dumpty-trong-tam-giac-va-ung-dung/
+  - slug: 13-mot-so-bo-de-huu-dung-tiep-can-loi-giai-trong-cac-bai-toan-hinh-hoc
+    section: Hình học
+    title: Một số bổ đề hữu dụng tiếp cận lời giải trong các bài toán hình học
+    pages: 134–163
+    url: /epsilon/so-14/mot-so-bo-de-huu-dung-tiep-can-loi-giai-trong-cac-bai-toan-hinh-hoc/
+  - slug: 14-bai-toan-hay-loi-giai-dep
+    section: Bài toán hay - Lời giải đẹp
+    title: Bài toán hay - Lời giải đẹp
+    pages: 164–167
+    url: /epsilon/so-14/bai-toan-hay-loi-giai-dep/
+  - slug: 15-huong-toi-ky-thi-vmo-2018-2019
+    section: Các kỳ thi toán
+    title: Hướng tới kỳ thi VMO 2018-2019
+    pages: 168–213
+    url: /epsilon/so-14/huong-toi-ky-thi-vmo-2018-2019/
+  - slug: 16-truong-dong-toan-hoc-mien-nam-nam-2018-va-nhung-bai-toan-hay
+    section: Các kỳ thi toán
+    title: Trường Đông Toán học miền Nam năm 2018 và những bài toán hay
+    pages: 214–232
+    url: /epsilon/so-14/truong-dong-toan-hoc-mien-nam-nam-2018-va-nhung-bai-toan-hay/
+  - slug: 17-nhung-co-hoi-mo-ra-sau-ngay-hoi-toan-hoc-mo
+    section: Sự kiện
+    title: Những cơ hội mở ra sau Ngày hội Toán học mở
+    pages: 233–238
+    url: /epsilon/so-14/nhung-co-hoi-mo-ra-sau-ngay-hoi-toan-hoc-mo/
+  - slug: 18-epsilon-mod-bm2e-va-tinh-than-tinh-nguyen
+    section: Tâm sự
+    title: Epsilon, MOD, BM2E và tinh thần tình nguyện
+    pages: 239–240
+    url: /epsilon/so-14/epsilon-mod-bm2e-va-tinh-than-tinh-nguyen/

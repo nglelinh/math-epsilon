@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+  <rect width="320" height="280" fill="#ffffff"/>
+  <!-- 3 mutually tangent circles of radius r=56, expanded radius R = r * 2/sqrt(3) = 64.66 -->
+  <!-- Centers: (160, 82), (104, 179), (216, 179) -->
+  <g fill="#fde047" opacity="0.65">
+    <circle cx="160" cy="82" r="64.7"/>
+    <circle cx="104" cy="179" r="64.7"/>
+    <circle cx="216" cy="179" r="64.7"/>
+  </g>
+  <g fill="#ef4444" opacity="0.85">
+    <circle cx="160" cy="82" r="56"/>
+    <circle cx="104" cy="179" r="56"/>
+    <circle cx="216" cy="179" r="56"/>
+  </g>
+  <polygon points="160,82 104,179 216,179" fill="none" stroke="#111" stroke-width="1.3"/>
+</svg>

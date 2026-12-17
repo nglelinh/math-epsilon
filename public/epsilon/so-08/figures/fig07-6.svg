@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; fill: #111; font-weight: bold; }
+    .lbli { font-family: "Times New Roman", serif; font-size: 22px; fill: #111; font-style: italic; }
+  </style>
+  <circle cx="155" cy="120" r="88" fill="none" stroke="#1565c0" stroke-width="2"/>
+  <text x="50" y="100" class="lbli">S</text>
+  <text x="148" y="135" class="lbl" font-size="24">B</text>
+
+  <!-- f(x), x, g(x) -->
+  <line x1="115" y1="68" x2="213" y2="53" stroke="#2e7d32" stroke-width="2" marker-end="url(#arr)"/>
+  <circle cx="115" cy="68" r="3.5" fill="#1565c0"/>
+  <text x="103" y="59" class="lbl" font-size="14">f(x)</text>
+
+  <circle cx="158" cy="61.5" r="3.5" fill="#fff" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="155" y="51" class="lbl" font-size="14">x</text>
+
+  <circle cx="215" cy="53" r="3.5" fill="#1565c0"/>
+  <text x="218" y="48" class="lbl" font-size="14">g(x)</text>
+</svg>

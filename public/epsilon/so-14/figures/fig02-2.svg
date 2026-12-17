@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" width="460" height="240">
+  <rect width="460" height="240" fill="#ffffff"/>
+  <!-- Semicircle centered at O(230, 200), radius R = 170 -->
+  <path d="M 60 200 A 170 170 0 0 1 400 200" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Diameter AB -->
+  <line x1="60" y1="200" x2="400" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Tangent at A up to C (30 deg: AC = 170 / sqrt(3) = 98.15) -->
+  <line x1="60" y1="200" x2="60" y2="101.85" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- OC -->
+  <line x1="230" y1="200" x2="60" y2="101.85" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- F on semicircle at angle 120 deg from +x (60 deg from -x): (230 - 170*cos(60), 200 - 170*sin(60)) = (145, 52.78) wait angle AOC = 30 deg so F is at 150 deg from +x: (230 - 170*cos(30), 200 - 170*sin(30)) = (82.78, 115) -->
+  <!-- Wait: in the diagram angle AOC = 30 deg, so C is at (60, 101.85). F is intersection of OC with semicircle: (82.78, 115) -->
+  <!-- Bisector OD of AOC (15 deg): D on AC at y = 200 - 170*tan(15 deg) = 200 - 45.55 = 154.45 -->
+  <line x1="230" y1="200" x2="60" y2="154.45" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- E on semicircle along OD (15 deg): (230 - 170*cos(15), 200 - 170*sin(15)) = (65.79, 156) -->
+  <!-- Chords BF, BE, AF, AE -->
+  <line x1="400" y1="200" x2="82.78" y2="115" stroke="#475569" stroke-width="1.1"/>
+  <line x1="400" y1="200" x2="65.79" y2="156" stroke="#475569" stroke-width="1.1"/>
+  <line x1="60" y1="200" x2="82.78" y2="115" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="60" y1="200" x2="65.79" y2="156" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Points -->
+  <circle cx="60" cy="200" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="230" cy="200" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="400" cy="200" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="60" cy="101.85" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="60" cy="154.45" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="82.78" cy="115" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="65.79" cy="156" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Labels -->
+  <text x="50" y="214" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <text x="226" y="216" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">O</text>
+  <text x="404" y="214" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <text x="46" y="102" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <text x="44" y="158" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">D</text>
+  <text x="86" y="108" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">F</text>
+  <text x="72" y="152" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">E</text>
+  <text x="64" y="140" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">I</text>
+</svg>

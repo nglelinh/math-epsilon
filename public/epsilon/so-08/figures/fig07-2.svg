@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <g fill="none" stroke="#111" stroke-width="2">
+    <!-- Left to Top (2 edges) -->
+    <path d="M 60,100 Q 90,45 150,30"/>
+    <path d="M 60,100 Q 120,70 150,30"/>
+    <!-- Left to Bottom (2 edges) -->
+    <path d="M 60,100 Q 90,155 150,170"/>
+    <path d="M 60,100 Q 120,130 150,170"/>
+    <!-- Left to Right (1 edge) -->
+    <line x1="60" y1="100" x2="240" y2="100"/>
+    <!-- Top to Right (1 edge) -->
+    <line x1="150" y1="30" x2="240" y2="100"/>
+    <!-- Bottom to Right (1 edge) -->
+    <line x1="150" y1="170" x2="240" y2="100"/>
+  </g>
+  <g fill="#1976d2" stroke="#0d47a1" stroke-width="1.5">
+    <circle cx="60" cy="100" r="6"/>
+    <circle cx="150" cy="30" r="6"/>
+    <circle cx="150" cy="170" r="6"/>
+    <circle cx="240" cy="100" r="6"/>
+  </g>
+</svg>
