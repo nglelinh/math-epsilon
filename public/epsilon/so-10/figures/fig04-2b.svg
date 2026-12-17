@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" font-family="sans-serif" font-size="13">
+<rect x="0" y="0" width="640" height="180" fill="#ffffff"/>
+<path d="M 85 135 C 35 60, 120 20, 120 80 C 120 120, 165 135, 165 80 C 165 20, 80 60, 130 135" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="78" cy="52" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="163" cy="78" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="96" cy="136" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="195" y="138" font-size="20" fill="#222">&#8658;</text>
+<path d="M 235 140 Q 271.0 10 307 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 259 140 Q 295.0 10 331 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 283 140 Q 319.0 10 355 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 307 140 Q 343.0 10 379 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 331 140 Q 367.0 10 403 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 355 140 Q 391.0 10 427 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 379 140 Q 415.0 10 451 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 403 140 Q 439.0 10 475 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 427 140 Q 463.0 10 499 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 451 140 Q 487.0 10 523 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 475 140 Q 511.0 10 547 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 499 140 Q 535.0 10 571 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M 523 140 Q 559.0 10 595 140" fill="none" stroke="#555" stroke-width="1.2"/>
+<circle cx="235" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="235" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="259" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="259" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="283" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="283" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="307" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="307" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="331" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="331" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="355" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="355" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="379" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="379" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="403" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="403" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="427" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="427" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="451" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="451" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="475" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="475" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="499" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="499" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="523" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="523" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="547" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="547" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="571" cy="140" r="3.5" fill="#111" stroke="#111" stroke-width="1.2"/>
+<text x="571" y="160" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="595" cy="140" r="3.5" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="595" y="160" text-anchor="middle" font-weight="bold">3</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" font-family="monospace" font-size="13">
+<rect x="0" y="0" width="560" height="440" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/></marker></defs>
+<path d="M 230.7 52.7 Q 250.0 52.3 269.3 62.3" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="250" y="46" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 318.3 83.6 Q 417.6 207.8 406.7 336.4" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="485" y="205" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 319.3 134.5 Q 311.9 90.5 225.7 60.5" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="360" y="82" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">4</text>
+<path d="M 413.8 190.0 Q 406.7 173.6 381.2 155.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="418" y="175" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 353.5 245.0 Q 360.4 205.0 351.5 165.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="370" y="205" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 351.5 165.0 Q 346.9 207.2 353.5 245.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="340" y="210" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<path d="M 158.0 127.7 Q 161.9 95.0 177.0 67.3" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="155" y="92" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<path d="M 209.0 68.4 Q 212.8 96.4 221.0 126.6" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="210" y="95" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 221.0 126.6 Q 219.5 100.9 209.0 68.4" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="225" y="105" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">2</text>
+<path d="M 271.0 145.0 Q 292.3 138.2 314.0 145.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="292" y="130" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<path d="M 314.0 145.0 Q 292.3 154.0 271.0 145.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="292" y="165" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">1</text>
+<path d="M 151.4 164.0 Q 162.2 198.6 163.6 231.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="168" y="200" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">3</text>
+<path d="M 163.6 231.0 Q 150.5 200.9 151.4 164.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="142" y="205" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<path d="M 205.9 239.7 Q 268.1 196.4 319.1 155.3" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="275" y="195" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">4</text>
+<path d="M 199.2 264.8 Q 203.4 308.1 245.8 340.2" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="180" y="315" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">3</text>
+<path d="M 251.1 338.0 Q 162.2 256.8 158.9 162.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="110" y="265" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">2</text>
+<path d="M 306.0 355.0 Q 345.0 365.4 384.0 355.0" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="345" y="378" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">1</text>
+<path d="M 425.7 335.3 Q 456.1 283.1 439.3 219.7" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="485" y="290" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">3</text>
+<path d="M 398.9 338.8 Q 395.4 312.2 376.1 281.2" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="405" y="315" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<path d="M 330.3 279.5 Q 318.1 312.2 294.7 340.5" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="325" y="315" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">0</text>
+<path d="M 282.8 336.3 Q 300.1 254.5 337.2 163.7" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="288" y="260" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">4</text>
+<path d="M 245.8 340.2 Q 222.3 308.1 199.2 264.8" fill="none" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="222" y="315" text-anchor="middle" fill="#c0392b" font-family="sans-serif" font-weight="bold">5</text>
+<ellipse cx="195" cy="50" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="195" y="55" text-anchor="middle" fill="#111" font-weight="bold">-xxx-</text>
+<ellipse cx="305" cy="65" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="305" y="70" text-anchor="middle" fill="#111" font-weight="bold">--xxx</text>
+<ellipse cx="140" cy="145" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="140" y="150" text-anchor="middle" fill="#111" font-weight="bold">xx--x</text>
+<ellipse cx="235" cy="145" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="235" y="150" text-anchor="middle" fill="#111" font-weight="bold">x--xx</text>
+<ellipse cx="350" cy="145" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="350" y="150" text-anchor="middle" fill="#111" font-weight="bold">x-xx-</text>
+<ellipse cx="445" cy="200" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="445" y="205" text-anchor="middle" fill="#111" font-weight="bold">-x-xx</text>
+<ellipse cx="175" cy="250" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="175" y="255" text-anchor="middle" fill="#111" font-weight="bold">xxx--</text>
+<ellipse cx="355" cy="265" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="355" y="270" text-anchor="middle" fill="#111" font-weight="bold">-xx-x</text>
+<ellipse cx="270" cy="355" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="270" y="360" text-anchor="middle" fill="#111" font-weight="bold">xx-x-</text>
+<ellipse cx="420" cy="355" rx="38" ry="18" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="420" y="360" text-anchor="middle" fill="#111" font-weight="bold">x-x-x</text>
+</svg>

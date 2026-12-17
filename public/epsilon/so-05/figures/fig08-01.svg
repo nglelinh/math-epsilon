@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="serif" font-size="13">
+  <rect width="380" height="260" fill="#ffffff"/>
+  <circle cx="150" cy="145" r="50" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="80.4,157.3 143.2,67.5 215.0,139.3 162.3,214.6" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="143.2" y1="67.5" x2="-158879597033252448.0" y2="226903579815030240.0" stroke="#475569" stroke-width="1.3"/>
+  <line x1="215.0" y1="139.3" x2="-158879597033252448.0" y2="226903579815030240.0" stroke="#475569" stroke-width="1.3"/>
+  <line x1="162.3" y1="214.6" x2="589.5" y2="513.8" stroke="#475569" stroke-width="1.3"/>
+  <line x1="215.0" y1="139.3" x2="589.5" y2="513.8" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="150" cy="145" r="2.5" fill="#2563eb"/>
+  <text x="155" y="141" fill="#2563eb" font-style="italic">O</text>
+  <text x="66.4" y="161.3" font-style="italic">A</text>
+  <text x="133.2" y="60.5" font-style="italic">B</text>
+  <text x="221.0" y="135.3" font-style="italic">C</text>
+  <text x="158.3" y="229.6" font-style="italic">D</text>
+  <text x="-158879597033252448.0" y="226903579815030240.0" fill="#dc2626" font-style="italic">M</text>
+  <text x="595.5" y="517.8" fill="#dc2626" font-style="italic">N</text>
+  <text x="97.0" y="114.3" fill="#2563eb" font-size="11" font-style="italic">K</text>
+  <text x="189.4" y="105.6" fill="#2563eb" font-size="11" font-style="italic">L</text>
+  <text x="196.0" y="183.7" fill="#2563eb" font-size="11" font-style="italic">E</text>
+  <text x="111.3" y="198.0" fill="#2563eb" font-size="11" font-style="italic">F</text>
+</svg>

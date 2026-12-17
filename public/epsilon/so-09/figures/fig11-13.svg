@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="180.00" cy="160.00" r="134.00" stroke="#2563eb" stroke-width="1.2" fill="none"/>
+<polygon points="114.92,42.86 57.66,214.66 302.34,214.66" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polygon points="139.61,214.66 181.50,103.89 85.38,131.51" stroke="#2563eb" stroke-width="1.0" fill="#dbeafe" stroke-linejoin="round"/>
+<line x1="180.00" y1="160.00" x2="119.41" y2="144.38" stroke="#dc2626" stroke-width="1.4"/>
+<circle cx="114.92" cy="42.86" r="2.6" fill="#0f172a"/>
+<text x="106.92" y="34.86" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">A</text>
+<circle cx="57.66" cy="214.66" r="2.6" fill="#0f172a"/>
+<text x="45.66" y="224.66" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">B</text>
+<circle cx="302.34" cy="214.66" r="2.6" fill="#0f172a"/>
+<text x="308.34" y="224.66" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">C</text>
+<circle cx="139.61" cy="214.66" r="2.6" fill="#0f172a"/>
+<text x="135.61" y="228.66" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">D</text>
+<circle cx="181.50" cy="103.89" r="2.6" fill="#0f172a"/>
+<text x="186.50" y="99.89" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">E</text>
+<circle cx="85.38" cy="131.51" r="2.6" fill="#0f172a"/>
+<text x="73.38" y="133.51" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">F</text>
+<circle cx="180.00" cy="160.00" r="2.6" fill="#0f172a"/>
+<text x="184.00" y="154.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">O</text>
+<circle cx="139.61" cy="149.59" r="2.6" fill="#0f172a"/>
+<text x="135.61" y="142.59" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">K</text>
+<circle cx="119.41" cy="144.38" r="2.6" fill="#0f172a"/>
+<text x="107.41" y="140.38" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">H</text>
+</svg>

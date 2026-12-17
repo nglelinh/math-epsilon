@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" font-family="serif" font-size="12">
+  <rect width="460" height="220" fill="#ffffff"/>
+  <line x1="15" y1="180" x2="445" y2="180" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="435" y="195" font-style="italic">l</text>
+  <circle cx="220" cy="95" r="55" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <circle cx="220" cy="95" r="2.5" fill="#2563eb"/>
+  <text x="225" y="91" fill="#2563eb" font-style="italic">O</text>
+  <path d="M 162.4 180 A 199.0 199.0 0 0 1 560.5 180" fill="none" stroke="#334155" stroke-width="1.2"/><path d="M -97.8 180 A 161.3 161.3 0 0 1 224.7 180" fill="none" stroke="#334155" stroke-width="1.2"/><path d="M 155.3 180 A 116.8 116.8 0 0 1 388.8 180" fill="none" stroke="#334155" stroke-width="1.2"/><path d="M 51.2 180 A 116.8 116.8 0 0 1 284.7 180" fill="none" stroke="#334155" stroke-width="1.2"/><path d="M 219.3 180 A 171.2 171.2 0 0 1 561.7 180" fill="none" stroke="#334155" stroke-width="1.2"/><path d="M -120.5 180 A 199.0 199.0 0 0 1 277.6 180" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <path d="M 114.0 180 A 104.5 104.5 0 0 1 323.0 180" fill="none" stroke="#dc2626" stroke-width="1.7"/>
+  <circle cx="220.0" cy="40.0" r="2.8" fill="#1e293b"/><text x="216.0" y="32.0" font-style="italic">A</text><circle cx="265.1" cy="63.5" r="2.8" fill="#1e293b"/><text x="271.1" y="59.5" font-style="italic">C</text><circle cx="268.6" cy="120.8" r="2.8" fill="#1e293b"/><text x="275.6" y="124.8" font-style="italic">F</text><circle cx="221.9" cy="150.0" r="2.8" fill="#1e293b"/><text x="217.9" y="163.0" font-style="italic">D</text><circle cx="171.4" cy="120.8" r="2.8" fill="#1e293b"/><text x="157.4" y="124.8" font-style="italic">B</text><circle cx="174.9" cy="63.5" r="2.8" fill="#1e293b"/><text x="161.9" y="59.5" font-style="italic">E</text>
+  <circle cx="189.6" cy="79.6" r="3.2" fill="#dc2626"/><text x="185.6" y="72.6" fill="#dc2626" font-style="italic">X</text><circle cx="220.0" cy="75.5" r="3.2" fill="#dc2626"/><text x="216.0" y="68.5" fill="#dc2626" font-style="italic">Y</text><circle cx="251.0" cy="80.7" r="3.2" fill="#dc2626"/><text x="247.0" y="73.7" fill="#dc2626" font-style="italic">Z</text>
+  <text x="230" y="212" text-anchor="middle" fill="#334155" font-size="12">Định lý Pascal trong mô hình nửa mặt phẳng Poincaré (X, Y, Z nằm trên nửa đường tròn Pascal)</text>
+</svg>

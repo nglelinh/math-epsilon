@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" font-family="serif" font-size="14">
+  <rect width="420" height="230" fill="#ffffff"/>
+  <line x1="20" y1="190" x2="400" y2="190" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="392" y="206" fill="#1e293b" font-style="italic">x</text>
+  <!-- Circle 1: center O1=(140,190), R1=110 -->
+  <path d="M 30 190 A 110 110 0 0 1 250 190" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="140" cy="190" r="3" fill="#1e293b"/>
+  <text x="135" y="206" fill="#1e293b" font-style="italic">O</text>
+  <!-- Circle 2: center O2=(260,190), R2=110 -->
+  <path d="M 150 190 A 110 110 0 0 1 370 190" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="260" cy="190" r="3" fill="#1e293b"/>
+  <text x="255" y="206" fill="#1e293b" font-style="italic">O'</text>
+  <!-- Intersection C: x=200, y = 190 - sqrt(110^2 - 60^2) = 190 - 92.2 = 97.8 -->
+  <circle cx="200" cy="97.8" r="3.5" fill="#dc2626"/>
+  <text x="196" y="84" fill="#dc2626" font-style="italic">C</text>
+  <!-- Point B on left arc, A on right arc -->
+  <circle cx="85" cy="94.5" r="3" fill="#1e293b"/>
+  <text x="72" y="92" fill="#1e293b" font-style="italic">B</text>
+  <circle cx="315" cy="94.5" r="3" fill="#1e293b"/>
+  <text x="322" y="92" fill="#1e293b" font-style="italic">A</text>
+  <!-- Radii O1-C and O2-C -->
+  <line x1="140" y1="190" x2="200" y2="97.8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="260" y1="190" x2="200" y2="97.8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Tangents at C: perpendicular to O1-C (dir (60,-92.2) -> tang (92.2, 60)) and O2-C (dir (-60,-92.2) -> tang (-92.2, 60)) -->
+  <line x1="125" y1="49" x2="275" y2="146.6" stroke="#dc2626" stroke-width="1.3"/>
+  <line x1="275" y1="49" x2="125" y2="146.6" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="275" y="44" fill="#dc2626" font-style="italic">A'</text>
+  <text x="112" y="44" fill="#dc2626" font-style="italic">B'</text>
+  <text x="210" y="222" text-anchor="middle" fill="#334155" font-size="13">Góc L - ACB tạo bởi hai tiếp tuyến CA', CB'</text>
+</svg>

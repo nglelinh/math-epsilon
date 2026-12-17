@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340">
+  <rect width="420" height="340" fill="#ffffff"/>
+  <circle cx="206.27" cy="223.32" r="129.05" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="173.27" cy="83.28" r="14.82" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="188.00" y1="16.00" x2="53.00" y2="308.50" stroke="#16a34a" stroke-width="1.1"/>
+  <line x1="138.00" y1="14.00" x2="362.00" y2="301.00" stroke="#16a34a" stroke-width="1.1"/>
+  <line x1="40.00" y1="248.00" x2="370.00" y2="262.00" stroke="#16a34a" stroke-width="1.1"/>
+  <line x1="295.41" y1="312.08" x2="118.97" y2="22.69" stroke="#dc2626" stroke-width="1.1"/>
+  <circle cx="148.23" cy="190.37" r="62.31" fill="#fde047" fill-opacity="0.45" stroke="#111" stroke-width="1.1"/>
+  <line x1="293.22" y1="313.23" x2="153.90" y2="4.26" stroke="#dc2626" stroke-width="1.1"/>
+  <circle cx="294.71" cy="218.09" r="40.46" fill="#fde047" fill-opacity="0.45" stroke="#111" stroke-width="1.1"/>
+  <line x1="108.23" y1="185.37" x2="334.71" y2="223.09" stroke="#111" stroke-width="1.1"/>
+  <circle cx="148.23" cy="190.37" r="2.3" fill="#111"/>
+  <text x="144.23" y="182.37" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">O₁</text>
+  <circle cx="294.71" cy="218.09" r="2.3" fill="#111"/>
+  <text x="298.71" y="210.09" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">O₂</text>
+  <circle cx="170.00" cy="55.00" r="2.3" fill="#111"/>
+  <text x="156.00" y="53.00" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">A</text>
+  <circle cx="80.00" cy="250.00" r="2.3" fill="#111"/>
+  <text x="66.00" y="246.00" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">B</text>
+  <circle cx="330.00" cy="260.00" r="2.3" fill="#111"/>
+  <text x="336.00" y="256.00" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">C</text>
+  <circle cx="173.27" cy="83.28" r="2.3" fill="#111"/>
+  <text x="167.27" y="75.28" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">Oₐ</text>
+  <circle cx="285.00" cy="295.00" r="2.3" fill="#111"/>
+  <text x="291.00" y="301.00" font-family="serif" font-style="italic" font-weight="bold" font-size="13" fill="#111">P</text>
+</svg>

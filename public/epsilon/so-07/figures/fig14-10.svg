@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="76.7 28.6 246.5 263.1">
+  <rect x="76.7" y="28.6" width="246.5" height="263.1" fill="#ffffff"/>
+  <circle cx="200.00" cy="160.00" r="110.00" fill="none" stroke="#111" stroke-width="1.1"/>
+  <circle cx="180.90" cy="161.67" r="53.33" fill="none" stroke="#111" stroke-width="1.1"/>
+  <line x1="162.38" y1="56.63" x2="104.74" y2="215.00" stroke="#111" stroke-width="1.0"/>
+  <line x1="104.74" y1="215.00" x2="295.26" y2="215.00" stroke="#111" stroke-width="1.0"/>
+  <line x1="295.26" y1="215.00" x2="162.38" y2="56.63" stroke="#111" stroke-width="1.0"/>
+  <line x1="104.74" y1="215.00" x2="180.90" y2="161.67" stroke="#111" stroke-width="1.0"/>
+  <line x1="295.26" y1="215.00" x2="180.90" y2="161.67" stroke="#111" stroke-width="1.0"/>
+  <line x1="180.90" y1="161.67" x2="180.90" y2="215.00" stroke="#111" stroke-width="1.0"/>
+  <line x1="163.44" y1="263.75" x2="180.90" y2="161.67" stroke="#111" stroke-width="1.0"/>
+  <line x1="200.00" y1="215.00" x2="180.90" y2="188.34" stroke="#111" stroke-width="1.0"/>
+  <line x1="177.22" y1="183.20" x2="104.74" y2="215.00" stroke="#111" stroke-width="1.0"/>
+  <line x1="177.22" y1="183.20" x2="295.26" y2="215.00" stroke="#111" stroke-width="1.0"/>
+  <line x1="104.74" y1="215.00" x2="226.47" y2="196.47" stroke="#111" stroke-width="1.0"/>
+  <line x1="295.26" y1="215.00" x2="153.82" y2="193.46" stroke="#111" stroke-width="1.0"/>
+  <circle cx="162.38" cy="56.63" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="148.38" y="56.63" font-family="serif" font-style="italic" font-size="12" fill="#111">A</text>
+  <circle cx="104.74" cy="215.00" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="90.74" y="225.00" font-family="serif" font-style="italic" font-size="12" fill="#111">B</text>
+  <circle cx="295.26" cy="215.00" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="301.26" y="225.00" font-family="serif" font-style="italic" font-size="12" fill="#111">C</text>
+  <circle cx="200.00" cy="160.00" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="205.00" y="156.00" font-family="serif" font-style="italic" font-size="12" fill="#111">O</text>
+  <circle cx="180.90" cy="161.67" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="170.90" y="155.67" font-family="serif" font-style="italic" font-size="12" fill="#111">I</text>
+  <circle cx="163.44" cy="263.75" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="149.44" y="273.75" font-family="serif" font-style="italic" font-size="12" fill="#111">P</text>
+  <circle cx="180.90" cy="215.00" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="170.90" y="227.00" font-family="serif" font-style="italic" font-size="12" fill="#111">D</text>
+  <circle cx="200.00" cy="215.00" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="196.00" y="227.00" font-family="serif" font-style="italic" font-size="12" fill="#111">M</text>
+  <circle cx="180.90" cy="188.34" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="185.90" y="192.34" font-family="serif" font-style="italic" font-size="12" fill="#111">N</text>
+  <circle cx="177.22" cy="183.20" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="163.22" y="181.20" font-family="serif" font-style="italic" font-size="12" fill="#111">L</text>
+  <circle cx="202.90" cy="171.93" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="207.90" y="167.93" font-family="serif" font-style="italic" font-size="12" fill="#111">Q</text>
+  <circle cx="157.68" cy="177.93" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="143.68" y="179.93" font-family="serif" font-style="italic" font-size="12" fill="#111">R</text>
+  <circle cx="153.82" cy="193.46" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="141.82" y="203.46" font-family="serif" font-style="italic" font-size="12" fill="#111">S</text>
+  <circle cx="226.47" cy="196.47" r="2.2" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="230.47" y="190.47" font-family="serif" font-style="italic" font-size="12" fill="#111">T</text>
+</svg>
