@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="100%" style="max-width:520px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 14px; font-weight: bold; font-style: italic; fill: #111; }
+    .lbl-n { font-family: "Times New Roman", Times, serif; font-size: 14px; font-weight: bold; fill: #111; }
+    .pt { fill: #d62728; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #1b2a6b; stroke-width: 1.5; fill: none; }
+    .ln-thin { stroke: #1b2a6b; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #1b2a6b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #1a7a2b; stroke-width: 1.4; fill: none; }
+    .circ-dash { stroke: #1a7a2b; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .ell-dash { stroke: #8b2e2e; stroke-width: 1.2; stroke-dasharray: 3,3; fill: none; }
+    .axis { stroke: #222; stroke-width: 1; fill: none; }
+  </style>
+  <line x1="30.0" y1="200.0" x2="310.0" y2="200.0" class="axis"/>
+  <line x1="160.0" y1="15.0" x2="160.0" y2="240.0" class="axis"/>
+  <circle cx="160.0" cy="110.0" r="45" class="circ"/>
+  <path d="M 135.2 200.0 A 47.9 47.9 0 0 1 231.1 200.0" class="circ"/>
+  <line x1="160.0" y1="110.0" x2="183.2" y2="200.0" class="ln-thin"/>
+  <circle cx="115.0" cy="200.0" r="3" class="pt"/>
+  <circle cx="205.0" cy="200.0" r="3" class="pt"/>
+  <circle cx="160.0" cy="200.0" r="3" class="pt"/>
+  <circle cx="160.0" cy="110.0" r="3" class="pt"/>
+  <circle cx="135.2" cy="200.0" r="3" class="pt"/>
+  <circle cx="231.1" cy="200.0" r="3" class="pt"/>
+  <circle cx="183.2" cy="200.0" r="3" class="pt"/>
+  <circle cx="171.2" cy="153.6" r="3" class="pt"/>
+  <text x="111.0" y="216.0" class="lbl">A</text>
+  <text x="129.2" y="216.0" class="lbl">M</text>
+  <text x="164.0" y="216.0" class="lbl">O</text>
+  <text x="179.2" y="216.0" class="lbl">K</text>
+  <text x="201.0" y="216.0" class="lbl">B</text>
+  <text x="227.1" y="216.0" class="lbl">N</text>
+  <text x="166.0" y="114.0" class="lbl">I</text>
+  <text x="177.2" y="157.6" class="lbl">P</text>
+</svg>

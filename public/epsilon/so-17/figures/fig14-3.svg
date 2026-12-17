@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" width="480" height="330">
+  <rect width="480" height="330" fill="#ffffff"/>
+  <defs><clipPath id="clip3"><rect width="480" height="330"/></clipPath></defs>
+  <g clip-path="url(#clip3)">
+    <!-- Green circles (A'DP), (B'DP), (C'DP) -->
+    <circle cx="231.4" cy="135.9" r="147.7" fill="none" stroke="#15803d" stroke-width="0.9"/>
+    <circle cx="203.4" cy="161.9" r="117.0" fill="none" stroke="#15803d" stroke-width="0.9"/>
+    <circle cx="170.7" cy="192.1" r="88.9" fill="none" stroke="#15803d" stroke-width="0.9"/>
+    <!-- Main circle (O) -->
+    <circle cx="230.0" cy="175.0" r="110.0" fill="none" stroke="#111827" stroke-width="1.2"/>
+    <!-- Triangle ABC -->
+    <polygon points="188.8,73.0 128.0,216.2 334.6,209.0" fill="none" stroke="#111827" stroke-width="1.4"/>
+    <!-- Orange DP, PA' -->
+    <g stroke="#ea580c" stroke-width="1">
+      <line x1="86.4" y1="164.0" x2="192.4" y2="278.4"/>
+      <line x1="192.4" y1="278.4" x2="260.0" y2="280.8"/>
+    </g>
+    <!-- Purple EF -->
+    <line x1="124.1" y1="204.6" x2="340.0" y2="172.2" stroke="#7e22ce" stroke-width="1"/>
+    <!-- Blue FA', FB', FC' -->
+    <g stroke="#2563eb" stroke-width="0.9">
+      <line x1="340.0" y1="172.2" x2="260.0" y2="280.8"/>
+      <line x1="340.0" y1="172.2" x2="288.8" y2="82.0"/>
+      <line x1="340.0" y1="172.2" x2="143.0" y2="107.7"/>
+      <line x1="340.0" y1="172.2" x2="378.3" y2="120.2"/>
+    </g>
+    <!-- Red line A0 B0 C0 H -->
+    <line x1="102.6" y1="80.8" x2="384.4" y2="294.5" stroke="#dc2626" stroke-width="1"/>
+    <!-- AQ, BQ, CQ -->
+    <g stroke="#374151" stroke-width="0.9">
+      <line x1="188.8" y1="73.0" x2="260.0" y2="280.8"/>
+      <line x1="128.0" y1="216.2" x2="288.8" y2="82.0"/>
+      <line x1="334.6" y1="209.0" x2="143.0" y2="107.7"/>
+    </g>
+    <!-- Line l -->
+    <line x1="51.4" y1="169.2" x2="403.3" y2="116.4" stroke="#111827" stroke-width="1.5"/>
+    <!-- Points -->
+    <g fill="#111827">
+      <circle cx="230.0" cy="175.0" r="2"/>
+      <circle cx="188.8" cy="73.0" r="2.2"/>
+      <circle cx="128.0" cy="216.2" r="2.2"/>
+      <circle cx="334.6" cy="209.0" r="2.2"/>
+      <circle cx="191.4" cy="148.2" r="2.2"/>
+      <circle cx="192.4" cy="278.4" r="2.2"/>
+      <circle cx="213.4" cy="144.9" r="2.2"/>
+      <circle cx="86.4" cy="164.0" r="2.2"/>
+      <circle cx="124.1" cy="204.6" r="2.2"/>
+      <circle cx="340.0" cy="172.2" r="2.2"/>
+      <circle cx="260.0" cy="280.8" r="2"/>
+      <circle cx="288.8" cy="82.0" r="2"/>
+      <circle cx="143.0" cy="107.7" r="2"/>
+      <circle cx="378.3" cy="120.2" r="2"/>
+      <circle cx="315.8" cy="129.6" r="2"/>
+      <circle cx="243.1" cy="140.5" r="2"/>
+      <circle cx="384.4" cy="294.5" r="2"/>
+      <circle cx="254.1" cy="195.7" r="2"/>
+      <circle cx="102.6" cy="80.8" r="2"/>
+    </g>
+    <!-- Labels -->
+    <g font-family="serif" font-style="italic" font-size="12" fill="#111827">
+      <text x="178.8" y="67.0">A</text>
+      <text x="116.0" y="226.2">B</text>
+      <text x="340.6" y="217.0">C</text>
+      <text x="218.0" y="179.0">O</text>
+      <text x="179.4" y="162.2">H</text>
+      <text x="182.4" y="292.4">P</text>
+      <text x="211.4" y="136.9">Q</text>
+      <text x="74.4" y="158.0">D</text>
+      <text x="110.1" y="202.6">E</text>
+      <text x="346.0" y="182.2">F</text>
+      <text x="264.0" y="294.8">A′</text>
+      <text x="294.8" y="80.0">B′</text>
+      <text x="131.0" y="101.7">C′</text>
+      <text x="376.3" y="134.2">A<tspan dy="3" font-size="9">P</tspan></text>
+      <text x="311.8" y="143.6">B<tspan dy="3" font-size="9">P</tspan></text>
+      <text x="241.1" y="154.5">C<tspan dy="3" font-size="9">P</tspan></text>
+      <text x="388.4" y="298.5">A<tspan dy="3" font-size="9">0</tspan></text>
+      <text x="258.1" y="193.7">B<tspan dy="3" font-size="9">0</tspan></text>
+      <text x="90.6" y="76.8">C<tspan dy="3" font-size="9">0</tspan></text>
+      <text x="41.4" y="173.2">ℓ</text>
+    </g>
+  </g>
+</svg>

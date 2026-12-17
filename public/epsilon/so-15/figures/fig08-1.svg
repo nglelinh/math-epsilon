@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <rect width="360" height="360" fill="#ffffff" rx="8"/>
+  <style>
+    .lbl { font-family: serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Circle centered at (180,200), R=100 -->
+  <circle cx="180" cy="200" r="100" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <!-- Diameter AB -->
+  <line x1="80" y1="200" x2="280" y2="200" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Points:
+       O = (180,200)
+       A = (80,200), B = (280,200)
+       D at 150 deg from B? Let's place D at angle 155 deg (upper left): (180 - 90.6, 200 - 42.3) = (89.4, 157.7)
+       D' symmetric across AB: (89.4, 242.3)
+       E at angle 65 deg (upper right): (180 + 42.3, 200 - 90.6) = (222.3, 109.4)
+       E' opposite to E: (137.7, 290.6)
+       C is intersection of E D' with AB:
+       t = (200 - 109.4)/(242.3 - 109.4) = 90.6 / 132.9 = 0.6817
+       Cx = 222.3 + 0.6817*(89.4 - 222.3) = 222.3 - 90.6 = 131.7
+       F is intersection of tangents at D and E:
+       Tangent at D: -0.906(x-180) - 0.423(y-200) = 100 -> 0.906(x-180) + 0.423(y-200) = -100
+       Tangent at E: 0.423(x-180) - 0.906(y-200) = 100
+       Let u=x-180, v=y-200:
+       0.906 u + 0.423 v = -100
+       0.423 u - 0.906 v = 100
+       u = -48.3, v = -133.1 => F = (131.7, 66.9)
+  -->
+  <!-- Tangents FD and FE -->
+  <line x1="131.7" y1="66.9" x2="89.4" y2="157.7" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="131.7" y1="66.9" x2="222.3" y2="109.4" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Chords & segments -->
+  <line x1="89.4" y1="157.7" x2="222.3" y2="109.4" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="89.4" y1="157.7" x2="89.4" y2="242.3" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="89.4" y1="157.7" x2="131.7" y2="200" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="89.4" y1="157.7" x2="180" y2="200" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="89.4" y1="157.7" x2="137.7" y2="290.6" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="222.3" y1="109.4" x2="89.4" y2="242.3" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="222.3" y1="109.4" x2="137.7" y2="290.6" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="180" y1="200" x2="222.3" y2="109.4" stroke="#0f172a" stroke-width="1.5"/>
+
+  <!-- Points -->
+  <circle cx="80" cy="200" r="3" class="pt"/>
+  <circle cx="280" cy="200" r="3" class="pt"/>
+  <circle cx="180" cy="200" r="3" class="pt"/>
+  <circle cx="131.7" cy="200" r="3" class="pt"/>
+  <circle cx="89.4" cy="157.7" r="3" class="pt"/>
+  <circle cx="89.4" cy="242.3" r="3" class="pt"/>
+  <circle cx="222.3" cy="109.4" r="3" class="pt"/>
+  <circle cx="137.7" cy="290.6" r="3" class="pt"/>
+  <circle cx="131.7" cy="66.9" r="3" class="pt"/>
+
+  <!-- Labels -->
+  <text x="64" y="205" class="lbl">A</text>
+  <text x="286" y="205" class="lbl">B</text>
+  <text x="180" y="216" class="lbl">O</text>
+  <text x="132" y="216" class="lbl">C</text>
+  <text x="72" y="155" class="lbl">D</text>
+  <text x="70" y="254" class="lbl">D'</text>
+  <text x="228" y="104" class="lbl">E</text>
+  <text x="130" y="310" class="lbl">E'</text>
+  <text x="128" y="56" class="lbl">F</text>
+</svg>

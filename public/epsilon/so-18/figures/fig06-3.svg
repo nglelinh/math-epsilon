@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340">
+  <rect width="520" height="340" fill="#ffffff"/>
+  <text x="260" y="25" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#444444">Tạo dải Möbius từ các cặp điểm</text>
+  <!-- Closed smooth curve -->
+  <path d="M 190 75 C 190 35, 270 35, 285 75 C 300 105, 365 95, 360 140 C 355 180, 305 160, 275 180 C 245 200, 200 205, 165 185 C 130 165, 130 120, 165 100 C 180 92, 190 85, 190 75 Z"
+        fill="none" stroke="#648fff" stroke-width="2.2"/>
+  <!-- Pair {a, b} -->
+  <circle cx="144" cy="128" r="4" fill="#b84dff"/>
+  <circle cx="222" cy="195" r="4" fill="#b84dff"/>
+  <line x1="144" y1="128" x2="222" y2="195" stroke="#999999" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="132" y="125" font-family="sans-serif" font-size="13" fill="#b84dff">a</text>
+  <text x="218" y="212" font-family="sans-serif" font-size="13" fill="#b84dff">b</text>
+  <!-- Pair {c, d} -->
+  <circle cx="332" cy="100" r="4" fill="#b84dff"/>
+  <circle cx="295" cy="171" r="4" fill="#b84dff"/>
+  <line x1="332" y1="100" x2="295" y2="171" stroke="#999999" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="336" y="92" font-family="sans-serif" font-size="13" fill="#b84dff">c</text>
+  <text x="292" y="188" font-family="sans-serif" font-size="13" fill="#b84dff">d</text>
+  <!-- Unordered pairs badges -->
+  <circle cx="165" cy="235" r="26" fill="#edf2ff"/>
+  <text x="165" y="240" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#648fff">{a, b}</text>
+  <circle cx="355" cy="235" r="26" fill="#edf2ff"/>
+  <text x="355" y="240" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#648fff">{c, d}</text>
+  <text x="260" y="239" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666666">← Cặp không thứ tự →</text>
+  <!-- Möbius strip at bottom -->
+  <path d="M 110 295 C 110 265, 220 265, 260 288 C 300 310, 410 310, 410 282 C 410 258, 300 258, 260 285 C 220 312, 110 312, 110 295 Z"
+        fill="#648fff" fill-opacity="0.35" stroke="#4b7bec" stroke-width="2"/>
+  <circle cx="180" cy="285" r="4" fill="#b84dff" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="330" cy="295" r="4" fill="#b84dff" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="168" y1="262" x2="178" y2="278" stroke="#555555" stroke-width="1.2"/>
+  <line x1="348" y1="262" x2="333" y2="288" stroke="#555555" stroke-width="1.2"/>
+  <text x="260" y="330" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#555555">Khi biểu diễn trong không gian 2D, các cặp điểm này tạo thành một dải Möbius.</text>
+</svg>

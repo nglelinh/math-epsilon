@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220">
+  <rect width="560" height="220" fill="#ffffff" rx="8"/>
+  <style>
+    .lbl { font-family: serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+    .txt { font-family: sans-serif; font-size: 12px; fill: #334155; }
+  </style>
+  <!-- Earth shadow cone ABC -->
+  <polygon points="60,110 470,45 470,175" fill="#e2e8f0" fill-opacity="0.55" stroke="#334155" stroke-width="1.5"/>
+  <!-- Moon path / umbra cone CED -->
+  <line x1="255" y1="79" x2="255" y2="141" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="255" y1="79" x2="435" y2="110" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="255" y1="141" x2="435" y2="110" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Earth -->
+  <circle cx="470" cy="110" r="65" fill="#93c5fd" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Moon -->
+  <circle cx="255" cy="110" r="16" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <text x="50" y="106" class="lbl">A</text>
+  <text x="472" y="38" class="lbl">B</text>
+  <text x="472" y="192" class="lbl">C</text>
+  <text x="248" y="72" class="lbl">F</text>
+  <text x="248" y="158" class="lbl">D</text>
+  <text x="236" y="114" class="lbl">E</text>
+
+  <text x="470" y="114" text-anchor="middle" class="txt">Trái Đất</text>
+  <text x="255" y="176" text-anchor="middle" class="txt">Mặt Trăng</text>
+  <text x="520" y="114" class="txt">← Tia Mặt Trời</text>
+</svg>

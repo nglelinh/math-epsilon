@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 20 260 250" width="100%" style="max-width:460px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; }
+    .pt { fill: #111; }
+    .pt-w { fill: #fff; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #111; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #222; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circ-dash { stroke: #333; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <circle cx="140.0" cy="85.0" r="42.0" class="circ"/>
+  <circle cx="102.5" cy="166.8" r="48.0" class="circ"/>
+  <circle cx="212.3" cy="159.7" r="62.0" class="circ"/>
+  <circle cx="147.6" cy="134.1" r="7.7" class="circ"/>
+  <circle cx="163.8" cy="150.2" r="111.4" class="circ"/>
+</svg>

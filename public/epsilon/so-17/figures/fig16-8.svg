@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" width="340" height="360">
+  <rect width="340" height="360" fill="#ffffff"/>
+  <rect x="155" y="210" width="135" height="120" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <line x1="65" y1="330" x2="155" y2="330" stroke="#111827" stroke-width="1.4"/>
+  <line x1="65" y1="30" x2="65" y2="330" stroke="#111827" stroke-width="1.5"/>
+  <line x1="65" y1="30" x2="290" y2="330" stroke="#111827" stroke-width="1.4"/>
+  <line x1="65" y1="30" x2="215" y2="330" stroke="#111827" stroke-width="1.4"/>
+  <!-- Right angle mark at F -->
+  <polyline points="65,319 76,319 76,330" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <g fill="#111827">
+    <circle cx="290" cy="330" r="2.2"/><circle cx="290" cy="210" r="2.2"/>
+    <circle cx="155" cy="210" r="2.2"/><circle cx="155" cy="330" r="2.2"/>
+    <circle cx="215" cy="330" r="2.2"/><circle cx="65" cy="330" r="2.2"/>
+    <circle cx="65" cy="30" r="2.2"/><circle cx="200" cy="210" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111827">
+    <text x="57" y="24">G</text>
+    <text x="143" y="206">C</text>
+    <text x="196" y="204">H</text>
+    <text x="288" y="204">B</text>
+    <text x="57" y="344">F</text>
+    <text x="151" y="344">D</text>
+    <text x="211" y="344">E</text>
+    <text x="288" y="344">A</text>
+  </g>
+  <g font-family="serif" font-size="13" fill="#111827" text-anchor="middle">
+    <text x="245.0" y="204">6</text>
+    <text x="185.0" y="344">4</text>
+  </g>
+</svg>

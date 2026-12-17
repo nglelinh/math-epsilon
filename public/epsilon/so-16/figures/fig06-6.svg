@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130">
+  <rect width="600" height="130" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <g font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">
+    <text x="65" y="25">P(2, 0) đúng</text>
+    <text x="195" y="25">P(3, 0) đúng</text>
+    <text x="325" y="25">P(k, 0) đúng</text>
+    <text x="470" y="25">P(k + 1, 0) đúng</text>
+    <text x="565" y="25" font-size="18">…</text>
+    <text x="65" y="110">P(2, 1) đúng</text>
+    <text x="195" y="110">P(3, 1) đúng</text>
+    <text x="325" y="110">P(k, 1) đúng</text>
+    <text x="470" y="110">P(k + 1, 1) đúng</text>
+  </g>
+  <g stroke="#0f172a" stroke-width="1.2" marker-end="url(#arr)">
+    <line x1="65" y1="34" x2="65" y2="92"/>
+    <line x1="95" y1="94" x2="165" y2="34"/>
+    <line x1="195" y1="34" x2="195" y2="92"/>
+    <line x1="225" y1="94" x2="295" y2="34"/>
+    <line x1="325" y1="34" x2="325" y2="92"/>
+    <line x1="355" y1="94" x2="430" y2="34"/>
+    <line x1="470" y1="34" x2="470" y2="92"/>
+    <line x1="505" y1="94" x2="550" y2="40"/>
+  </g>
+</svg>

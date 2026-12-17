@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280">
+  <rect width="460" height="280" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="kleinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a29bfe" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#74b9ff" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <!-- Klein bottle outline -->
+  <path d="M 110 250 C 70 250, 75 180, 115 125 C 145 85, 130 25, 175 25 C 215 25, 225 75, 195 110 C 170 138, 125 145, 145 185 C 160 215, 175 235, 155 245 C 135 255, 120 250, 110 250 Z"
+        fill="url(#kleinGrad)" stroke="#6c5ce7" stroke-width="2.5"/>
+  <path d="M 110 250 C 140 250, 190 250, 215 245 C 245 240, 240 185, 200 140 C 175 112, 165 80, 175 55 C 185 35, 155 45, 145 80 C 135 115, 100 155, 110 250"
+        fill="none" stroke="#6c5ce7" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Self-intersection oval -->
+  <ellipse cx="145" cy="145" rx="14" ry="8" transform="rotate(-35 145 145)" fill="#ffffff" fill-opacity="0.6" stroke="#6c5ce7" stroke-width="1.5"/>
+  <!-- Base oval -->
+  <ellipse cx="160" cy="248" rx="52" ry="10" fill="#a29bfe" fill-opacity="0.35" stroke="#6c5ce7" stroke-width="1.8"/>
+  <!-- Labels -->
+  <text x="275" y="95" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6c5ce7">Chai Klein (Klein Bottle)</text>
+  <text x="275" y="120" font-family="sans-serif" font-size="11.5" fill="#444444">• Mặt hai chiều chỉ có một mặt.</text>
+  <text x="275" y="140" font-family="sans-serif" font-size="11.5" fill="#444444">• Trong ℝ³, luôn tự giao nhau.</text>
+  <text x="275" y="160" font-family="sans-serif" font-size="11.5" fill="#444444">• Trong ℝ⁴ thông thường, có thể</text>
+  <text x="285" y="176" font-family="sans-serif" font-size="11.5" fill="#444444">nhúng không tự giao.</text>
+  <text x="275" y="198" font-family="sans-serif" font-size="11.5" fill="#444444">• Trong không gian symplectic ℝ⁴,</text>
+  <text x="285" y="214" font-family="sans-serif" font-size="11.5" fill="#444444">không thể nhúng mà không tự giao.</text>
+</svg>

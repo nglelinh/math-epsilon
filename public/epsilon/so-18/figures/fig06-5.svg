@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280">
+  <rect width="560" height="280" fill="#ffffff"/>
+  <text x="280" y="25" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#444444">Hai dải Möbius chồng lên nhau (Overlapping Möbius Strips)</text>
+  <!-- Axes -->
+  <line x1="60" y1="240" x2="290" y2="240" stroke="#999999" stroke-width="1.5"/>
+  <line x1="60" y1="55" x2="60" y2="240" stroke="#999999" stroke-width="1.5"/>
+  <text x="50" y="252" font-family="sans-serif" font-size="12" fill="#9b59b6">0</text>
+  <text x="296" y="244" font-family="sans-serif" font-size="13" fill="#9b59b6">x</text>
+  <text x="56" y="48" font-family="sans-serif" font-size="13" fill="#9b59b6">y</text>
+  <!-- Original Mobius strip (represented as loop) -->
+  <path d="M 60 240 C 60 140, 120 110, 165 140 C 210 170, 140 230, 60 240 Z"
+        fill="none" stroke="#85b3f7" stroke-width="2.5"/>
+  <!-- Rotated Mobius strip -->
+  <path d="M 60 240 C 120 150, 210 140, 225 180 C 240 220, 150 245, 60 240 Z"
+        fill="none" stroke="#a2c4f9" stroke-width="2.5"/>
+  <!-- Rotation arrow -->
+  <path d="M 105 170 Q 130 190 145 210" fill="none" stroke="#eb4d4b" stroke-width="1.6"/>
+  <polygon points="148,214 140,209 147,204" fill="#eb4d4b"/>
+  <!-- Intersection point -->
+  <circle cx="177" cy="152" r="5" fill="#9b59b6"/>
+  <path d="M 300 105 Q 230 108 184 145" fill="none" stroke="#9b59b6" stroke-width="1.4"/>
+  <polygon points="181,148 185,140 190,145" fill="#9b59b6"/>
+  <text x="310" y="96" font-family="sans-serif" font-size="11.5" fill="#8e44ad">Giao điểm giữa dải Möbius đã xoay</text>
+  <text x="310" y="112" font-family="sans-serif" font-size="11.5" fill="#8e44ad">và dải gốc tương ứng chính xác</text>
+  <text x="310" y="128" font-family="sans-serif" font-size="11.5" fill="#8e44ad">với hai cặp điểm trên đường cong</text>
+  <text x="310" y="144" font-family="sans-serif" font-size="11.5" fill="#8e44ad">tạo thành 4 đỉnh hình chữ nhật.</text>
+</svg>

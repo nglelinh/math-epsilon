@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" width="480" height="430">
+  <rect width="480" height="430" fill="#ffffff"/>
+  <!-- Circumcircles -->
+  <circle cx="149.8" cy="178.3" r="79.8" fill="none" stroke="#3b82f6" stroke-width="1"/>
+  <circle cx="230.0" cy="365.5" r="147.5" fill="none" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,3"/>
+  <circle cx="302.1" cy="153.9" r="105.4" fill="none" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Main circle (O) -->
+  <circle cx="230.0" cy="220.0" r="105.0" fill="none" stroke="#111827" stroke-width="1.2"/>
+  <!-- Triangle ABC -->
+  <polygon points="202.8,118.6 131.3,255.9 328.7,255.9" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <!-- Green auxiliary lines -->
+  <g stroke="#15803d" stroke-width="0.9">
+    <line x1="202.8" y1="118.6" x2="218.8" y2="218.5"/>
+    <line x1="131.3" y1="255.9" x2="327.6" y2="258.7"/>
+    <line x1="328.7" y1="255.9" x2="389.7" y2="95.4"/>
+    <line x1="202.8" y1="118.6" x2="327.6" y2="258.7"/>
+    <line x1="328.7" y1="255.9" x2="327.6" y2="258.7"/>
+  </g>
+  <!-- AQ, BQ, CQ to A', B', C' and PA', PB', PC' -->
+  <g stroke="#374151" stroke-width="0.9">
+    <line x1="202.8" y1="118.6" x2="197.8" y2="319.9"/>
+    <line x1="131.3" y1="255.9" x2="329.6" y2="186.9"/>
+    <line x1="328.7" y1="255.9" x2="125.0" y2="218.1"/>
+    <line x1="239.2" y1="324.6" x2="94.1" y2="308.3"/>
+    <line x1="239.2" y1="324.6" x2="389.7" y2="95.4"/>
+    <line x1="239.2" y1="324.6" x2="166.1" y2="256.4"/>
+  </g>
+  <!-- Line l -->
+  <line x1="59.1" y1="333.5" x2="414.7" y2="77.4" stroke="#111827" stroke-width="1.5"/>
+  <!-- Points -->
+  <g fill="#111827">
+    <circle cx="230.0" cy="220.0" r="2"/>
+    <circle cx="202.8" cy="118.6" r="2.2"/>
+    <circle cx="131.3" cy="255.9" r="2.2"/>
+    <circle cx="328.7" cy="255.9" r="2.2"/>
+    <circle cx="239.2" cy="324.6" r="2.2"/>
+    <circle cx="200.0" cy="232.0" r="2.2"/>
+    <circle cx="197.8" cy="319.9" r="2"/>
+    <circle cx="329.6" cy="186.9" r="2"/>
+    <circle cx="125.0" cy="218.1" r="2"/>
+    <circle cx="94.1" cy="308.3" r="2"/>
+    <circle cx="389.7" cy="95.4" r="2"/>
+    <circle cx="166.1" cy="256.4" r="2"/>
+    <circle cx="218.8" cy="218.5" r="2.2"/>
+    <circle cx="327.6" cy="258.7" r="2"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111827">
+    <text x="190.8" y="112.6">A</text>
+    <text x="117.3" y="265.9">B</text>
+    <text x="334.7" y="263.9">C</text>
+    <text x="235.0" y="232.0">O</text>
+    <text x="235.2" y="340.6">P</text>
+    <text x="186.0" y="228.0">Q</text>
+    <text x="182.8" y="333.9">A′</text>
+    <text x="335.6" y="190.9">B′</text>
+    <text x="109.0" y="216.1">C′</text>
+    <text x="76.1" y="304.3">A<tspan dy="3" font-size="9">P</tspan></text>
+    <text x="371.7" y="89.4">B<tspan dy="3" font-size="9">P</tspan></text>
+    <text x="170.1" y="270.4">C<tspan dy="3" font-size="9">P</tspan></text>
+    <text x="204.8" y="214.5">R</text>
+    <text x="333.6" y="254.7">A<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="49.1" y="345.5">ℓ</text>
+  </g>
+</svg>

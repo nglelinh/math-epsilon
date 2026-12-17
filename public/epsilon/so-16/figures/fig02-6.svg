@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 150">
+  <rect width="660" height="150" fill="#ffffff"/>
+  <!-- 1. Cylinder -->
+  <g transform="translate(15,15)">
+    <rect x="10" y="15" width="60" height="60" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="10" y1="45" x2="70" y2="45" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <path d="M 8 42 L 10 35 L 12 42" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M 68 42 L 70 35 L 72 42" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <!-- Cylinder 3D -->
+    <ellipse cx="125" cy="22" rx="26" ry="9" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 99 22 L 99 68 A 26 9 0 0 0 151 68 L 151 22" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="125" y1="31" x2="125" y2="77" stroke="#475569" stroke-width="1"/>
+    <text x="80" y="110" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">Hình trụ</text>
+  </g>
+  <!-- 2. Torus -->
+  <g transform="translate(205,15)">
+    <rect x="10" y="15" width="60" height="60" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="40" y="11" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">a</text>
+    <text x="40" y="87" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">a</text>
+    <text x="2" y="49" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">b</text>
+    <text x="78" y="49" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">b</text>
+    <ellipse cx="140" cy="45" rx="45" ry="25" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+    <ellipse cx="140" cy="45" rx="16" ry="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="95" y="110" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">Hình xuyến</text>
+  </g>
+  <!-- 3. 2-hole Torus -->
+  <g transform="translate(425,15)">
+    <polygon points="30,15 60,15 78,33 78,60 60,78 30,78 12,60 12,33" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="45" y="11" text-anchor="middle" font-family="serif" font-size="11" fill="#0f172a">a</text>
+    <text x="45" y="89" text-anchor="middle" font-family="serif" font-size="11" fill="#0f172a">b</text>
+    <text x="5" y="48" text-anchor="middle" font-family="serif" font-size="11" fill="#0f172a">c</text>
+    <text x="85" y="48" text-anchor="middle" font-family="serif" font-size="11" fill="#0f172a">d</text>
+    <path d="M 105 45 C 105 22, 145 22, 155 35 C 165 22, 205 22, 205 45 C 205 68, 165 68, 155 55 C 145 68, 105 68, 105 45 Z" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+    <ellipse cx="130" cy="45" rx="10" ry="5" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    <ellipse cx="180" cy="45" rx="10" ry="5" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="115" y="110" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#0f172a">Hình xuyến 2 lỗ</text>
+  </g>
+</svg>
