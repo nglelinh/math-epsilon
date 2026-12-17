@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 20 265 250" width="100%" style="max-width:460px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; }
+    .pt { fill: #111; }
+    .pt-w { fill: #fff; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #111; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #222; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circ-dash { stroke: #333; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <circle cx="130.0" cy="85.0" r="46.0" class="circ"/>
+  <circle cx="113.6" cy="155.1" r="26.0" class="circ"/>
+  <circle cx="191.4" cy="161.4" r="52.0" class="circ"/>
+  <circle cx="139.3" cy="136.1" r="5.9" class="circ"/>
+  <circle cx="176.9" cy="114.3" r="101.3" class="circ"/>
+  <line x1="130.0" y1="85.0" x2="113.6" y2="155.1" class="ln"/>
+  <line x1="113.6" y1="155.1" x2="191.4" y2="161.4" class="ln"/>
+  <line x1="191.4" y1="161.4" x2="130.0" y2="85.0" class="ln"/>
+  <line x1="70.1" y1="176.2" x2="259.1" y2="66.6" class="ln-dash"/>
+  <circle cx="130.0" cy="85.0" r="2.0" class="pt"/>
+  <circle cx="113.6" cy="155.1" r="2.0" class="pt"/>
+  <circle cx="191.4" cy="161.4" r="2.0" class="pt"/>
+  <circle cx="139.6" cy="157.2" r="2.0" class="pt"/>
+  <circle cx="158.8" cy="120.9" r="2.0" class="pt"/>
+  <circle cx="119.5" cy="129.8" r="2.0" class="pt"/>
+  <circle cx="139.3" cy="136.1" r="2.0" class="pt"/>
+  <circle cx="176.9" cy="114.3" r="2.0" class="pt"/>
+  <text x="126.0" y="77.0" class="lbl">A</text>
+  <text x="107.6" y="169.1" class="lbl">B</text>
+  <text x="196.4" y="171.4" class="lbl">C</text>
+  <text x="135.6" y="171.2" class="lbl">D</text>
+  <text x="162.8" y="116.9" class="lbl">E</text>
+  <text x="107.5" y="127.8" class="lbl">F</text>
+  <text x="131.3" y="128.1" class="lbl">Sᵢ</text>
+  <text x="168.9" y="106.3" class="lbl">Sₒ</text>
+</svg>

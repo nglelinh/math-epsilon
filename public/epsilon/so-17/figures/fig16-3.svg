@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200">
+  <rect width="360" height="200" fill="#ffffff"/>
+  <!-- Top two rectangles -->
+  <rect x="45" y="20" width="110" height="60" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <rect x="195" y="20" width="135" height="60" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="100" y="98" font-family="serif" font-size="14" fill="#111827" text-anchor="middle">8cm</text>
+  <text x="262" y="98" font-family="serif" font-size="14" fill="#111827" text-anchor="middle">10cm</text>
+  <!-- Bottom overlapped rectangle: total width = 185, overlap square = 60x60 -->
+  <rect x="87" y="122" width="185" height="60" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <rect x="137" y="122" width="60" height="60" fill="#6b7280" stroke="#111827" stroke-width="1.4"/>
+  <line x1="112" y1="122" x2="112" y2="182" stroke="#111827" stroke-width="1.2"/>
+</svg>

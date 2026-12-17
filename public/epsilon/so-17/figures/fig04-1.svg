@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175">
+  <rect width="420" height="175" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#64748b" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <!-- 3x3 board at x=30, y=35, cell=36 -->
+  <g transform="translate(30,35)">
+    <rect x="0" y="0" width="108" height="108" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <!-- Checkerboard hatch -->
+    <rect x="36" y="0" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="0" y="36" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="72" y="36" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="36" y="72" width="36" height="36" fill="url(#hatch)"/>
+    <!-- Grid lines -->
+    <line x1="36" y1="0" x2="36" y2="108" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="72" y1="0" x2="72" y2="108" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="0" y1="36" x2="108" y2="36" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="0" y1="72" x2="108" y2="72" stroke="#cbd5e1" stroke-width="0.8"/>
+    <!-- Black pawns top row -->
+    <g fill="#0f172a">
+      <circle cx="18" cy="11" r="4.5"/><path d="M10,29 Q18,17 26,29 Z"/>
+      <circle cx="54" cy="11" r="4.5"/><path d="M46,29 Q54,17 62,29 Z"/>
+      <circle cx="90" cy="11" r="4.5"/><path d="M82,29 Q90,17 98,29 Z"/>
+    </g>
+    <!-- White pawns bottom row -->
+    <g fill="#ffffff" stroke="#0f172a" stroke-width="1.4">
+      <circle cx="18" cy="83" r="4.5"/><path d="M10,101 Q18,89 26,101 Z"/>
+      <circle cx="54" cy="83" r="4.5"/><path d="M46,101 Q54,89 62,101 Z"/>
+      <circle cx="90" cy="83" r="4.5"/><path d="M82,101 Q90,89 98,101 Z"/>
+    </g>
+  </g>
+  <!-- 4x4 board at x=210, y=15, cell=36 -->
+  <g transform="translate(210,15)">
+    <rect x="0" y="0" width="144" height="144" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <rect x="36" y="0" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="108" y="0" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="0" y="36" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="72" y="36" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="36" y="72" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="108" y="72" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="0" y="108" width="36" height="36" fill="url(#hatch)"/>
+    <rect x="72" y="108" width="36" height="36" fill="url(#hatch)"/>
+    <line x1="36" y1="0" x2="36" y2="144" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="72" y1="0" x2="72" y2="144" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="108" y1="0" x2="108" y2="144" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="0" y1="36" x2="144" y2="36" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="0" y1="72" x2="144" y2="72" stroke="#cbd5e1" stroke-width="0.8"/>
+    <line x1="0" y1="108" x2="144" y2="108" stroke="#cbd5e1" stroke-width="0.8"/>
+    <!-- Black pawns top row -->
+    <g fill="#0f172a">
+      <circle cx="18" cy="11" r="4.5"/><path d="M10,29 Q18,17 26,29 Z"/>
+      <circle cx="54" cy="11" r="4.5"/><path d="M46,29 Q54,17 62,29 Z"/>
+      <circle cx="90" cy="11" r="4.5"/><path d="M82,29 Q90,17 98,29 Z"/>
+      <circle cx="126" cy="11" r="4.5"/><path d="M118,29 Q126,17 134,29 Z"/>
+    </g>
+    <!-- White pawns bottom row -->
+    <g fill="#ffffff" stroke="#0f172a" stroke-width="1.4">
+      <circle cx="18" cy="119" r="4.5"/><path d="M10,137 Q18,125 26,137 Z"/>
+      <circle cx="54" cy="119" r="4.5"/><path d="M46,137 Q54,125 62,137 Z"/>
+      <circle cx="90" cy="119" r="4.5"/><path d="M82,137 Q90,125 98,137 Z"/>
+      <circle cx="126" cy="119" r="4.5"/><path d="M118,137 Q126,125 134,137 Z"/>
+    </g>
+  </g>
+</svg>

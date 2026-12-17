@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 30 180 180" width="100%" style="max-width:460px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; }
+    .pt { fill: #111; }
+    .pt-w { fill: #fff; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #111; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #222; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circ-dash { stroke: #333; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <circle cx="150.0" cy="120.0" r="80.0" class="circ"/>
+  <circle cx="110.0" cy="120.0" r="40.0" class="circ"/>
+  <circle cx="176.7" cy="84.4" r="35.6" class="circ"/>
+  <circle cx="176.7" cy="155.6" r="35.6" class="circ"/>
+  <text x="88.0" y="52.0" class="lbl">D</text>
+  <text x="106.0" y="124.0" class="lbl">A</text>
+  <text x="172.7" y="88.4" class="lbl">B</text>
+  <text x="172.7" y="159.6" class="lbl">C</text>
+</svg>

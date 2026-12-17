@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360">
+  <rect width="460" height="360" fill="#ffffff" rx="8"/>
+  <style>
+    .lbl { font-family: sans-serif; font-size: 13px; fill: #1e293b; }
+    .math { font-family: serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .bold { font-family: sans-serif; font-size: 15px; font-weight: bold; fill: #1e293b; }
+  </style>
+  <!-- Earth circle -->
+  <circle cx="200" cy="195" r="115" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="200" cy="195" r="3" fill="#1e293b"/>
+  <!-- Sunlight rays (vertical) -->
+  <g stroke="#d97706" stroke-width="1.5">
+    <line x1="185" y1="20" x2="185" y2="82"/>
+    <line x1="255" y1="20" x2="255" y2="95"/>
+    <line x1="278" y1="20" x2="278" y2="70"/>
+  </g>
+  <!-- Arrowheads for sunlight -->
+  <polygon points="185,78 181,68 189,68" fill="#d97706"/>
+  <polygon points="255,91 251,81 259,81" fill="#d97706"/>
+
+  <!-- Syene well (vertical) -->
+  <line x1="185" y1="81" x2="185" y2="112" stroke="#1e293b" stroke-width="2"/>
+  <line x1="185" y1="112" x2="200" y2="195" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Radius to Alexandria & Pole -->
+  <line x1="200" y1="195" x2="262" y2="98" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="262" y1="98" x2="280" y2="70" stroke="#dc2626" stroke-width="3"/>
+  <!-- Shadow ray -->
+  <line x1="280" y1="70" x2="252" y2="114" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <!-- Angle arcs -->
+  <path d="M 271,84 A 18,18 0 0 1 280,88" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M 197,170 A 25,25 0 0 1 214,174" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <text x="175" y="74" text-anchor="end" class="lbl">Syene</text>
+  <text x="288" y="72" class="lbl">Alexandria (cọc)</text>
+  <text x="275" y="102" class="math" fill="#dc2626">a = 7.2°</text>
+  <text x="210" y="164" class="math" fill="#2563eb">b = 7.2°</text>
+  <text x="105" y="55" class="lbl" fill="#b45309">Ánh sáng Mặt Trời</text>
+  <text x="200" y="225" text-anchor="middle" class="bold">TRÁI ĐẤT</text>
+</svg>

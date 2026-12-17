@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480.0 577.6" width="480" height="578">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="170.88" cy="229.50" r="100.64" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <circle cx="236.29" cy="327.76" r="201.29" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <circle cx="255.47" cy="131.25" r="62.79" fill="none" stroke="#059669" stroke-width="1.4"/>
+  <circle cx="301.36" cy="179.27" r="39.17" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="192.68" y1="53.38" x2="75.71" y2="262.25" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="75.71" y1="262.25" x2="426.62" y2="262.25" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="426.62" y1="262.25" x2="192.68" y2="53.38" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="192.68" y1="53.38" x2="192.68" y2="524.26" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="75.71" y1="262.25" x2="192.68" y2="327.76" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="426.62" y1="262.25" x2="192.68" y2="524.26" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="75.71" y1="262.25" x2="248.39" y2="68.86" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="426.62" y1="262.25" x2="288.29" y2="184.79" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="149.08" y1="131.25" x2="279.89" y2="131.25" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="75.71" y1="262.25" x2="338.40" y2="166.52" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="426.62" y1="262.25" x2="338.40" y2="166.52" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="318.27" y1="131.25" x2="288.29" y2="184.79" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="318.27" y1="131.25" x2="248.39" y2="68.86" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="192.68" y1="131.25" x2="317.08" y2="143.39" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="338.40" y1="166.52" x2="292.87" y2="141.03" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="192.68" cy="53.38" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="75.71" cy="262.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="426.62" cy="262.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="192.68" cy="131.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="192.68" cy="327.76" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="192.68" cy="524.26" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="279.89" cy="131.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="149.08" cy="131.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="318.27" cy="131.25" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="264.80" cy="193.34" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="317.08" cy="143.39" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="338.40" cy="166.52" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="288.29" cy="184.79" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="248.39" cy="68.86" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="292.87" cy="141.03" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="192.68" y="35.00" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="57.33" y="266.43" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">B</text>
+  <text x="445.00" y="266.43" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">C</text>
+  <text x="179.31" y="119.55" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">H</text>
+  <text x="206.05" y="334.44" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">P</text>
+  <text x="202.71" y="542.64" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">Q</text>
+  <text x="294.93" y="124.56" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">E</text>
+  <text x="134.04" y="124.56" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">F</text>
+  <text x="306.57" y="144.62" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">K</text>
+  <text x="253.11" y="206.71" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">X</text>
+  <text x="328.78" y="130.03" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">Y</text>
+  <text x="351.76" y="178.22" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">Z</text>
+  <text x="299.98" y="198.15" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">M</text>
+  <text x="252.57" y="53.82" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">N</text>
+  <text x="282.85" y="127.66" font-family="serif" font-style="italic" font-size="14" fill="#1e293b" text-anchor="middle" dominant-baseline="central">T</text>
+</svg>

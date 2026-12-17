@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460">
+  <rect width="560" height="460" fill="#ffffff"/>
+  <text x="280" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#444444">Nhúng đường cong vào không gian 4 chiều (a, b, c, d)</text>
+  <!-- Step 1: Midpoint (a, b) -->
+  <g transform="translate(50, 45)">
+    <line x1="10" y1="100" x2="155" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <line x1="10" y1="10" x2="10" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <path d="M 65 25 C 65 5, 105 5, 110 28 C 115 48, 145 45, 140 70 C 135 90, 105 80, 90 90 C 75 100, 45 98, 35 80 C 25 65, 30 45, 50 38 Z"
+          fill="none" stroke="#648fff" stroke-width="1.8"/>
+    <circle cx="52" cy="40" r="3" fill="#b84dff"/>
+    <circle cx="96" cy="78" r="3" fill="#b84dff"/>
+    <line x1="52" y1="40" x2="96" y2="78" stroke="#aaaaaa" stroke-dasharray="2,2"/>
+    <circle cx="74" cy="59" r="3.5" fill="#e056fd"/>
+    <line x1="74" y1="59" x2="74" y2="100" stroke="#e056fd" stroke-dasharray="2,2"/>
+    <line x1="10" y1="59" x2="74" y2="59" stroke="#e056fd" stroke-dasharray="2,2"/>
+    <text x="74" y="113" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#e056fd">a</text>
+    <text x="2" y="62" text-anchor="end" font-family="sans-serif" font-size="11" fill="#e056fd">b</text>
+    <text x="175" y="42" font-family="sans-serif" font-size="11" fill="#444444">1. Hai tọa độ đầu là tọa độ (a, b) của trung điểm.</text>
+    <text x="220" y="70" font-family="sans-serif" font-size="16" font-weight="bold" fill="#e056fd">(a, b, ...)</text>
+  </g>
+  <!-- Step 2: Distance c -->
+  <g transform="translate(50, 175)">
+    <line x1="10" y1="100" x2="155" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <line x1="10" y1="10" x2="10" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <path d="M 65 25 C 65 5, 105 5, 110 28 C 115 48, 145 45, 140 70 C 135 90, 105 80, 90 90 C 75 100, 45 98, 35 80 C 25 65, 30 45, 50 38 Z"
+          fill="none" stroke="#648fff" stroke-width="1.8"/>
+    <circle cx="52" cy="40" r="3" fill="#b84dff"/>
+    <circle cx="96" cy="78" r="3" fill="#b84dff"/>
+    <line x1="52" y1="40" x2="96" y2="78" stroke="#eb4d4b" stroke-width="2"/>
+    <text x="80" y="52" font-family="sans-serif" font-size="12" font-weight="bold" fill="#eb4d4b">c</text>
+    <text x="175" y="42" font-family="sans-serif" font-size="11" fill="#444444">2. Tọa độ thứ ba là khoảng cách c giữa hai điểm.</text>
+    <text x="220" y="70" font-family="sans-serif" font-size="16" font-weight="bold" fill="#eb4d4b">(a, b, c, ...)</text>
+  </g>
+  <!-- Step 3: Angle d -->
+  <g transform="translate(50, 305)">
+    <line x1="10" y1="100" x2="155" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <line x1="10" y1="10" x2="10" y2="100" stroke="#999999" stroke-width="1.2"/>
+    <path d="M 65 25 C 65 5, 105 5, 110 28 C 115 48, 145 45, 140 70 C 135 90, 105 80, 90 90 C 75 100, 45 98, 35 80 C 25 65, 30 45, 50 38 Z"
+          fill="none" stroke="#648fff" stroke-width="1.8"/>
+    <line x1="35" y1="25" x2="130" y2="108" stroke="#555555" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <path d="M 108 100 A 14 14 0 0 1 118 90" fill="none" stroke="#eb4d4b" stroke-width="2"/>
+    <text x="175" y="42" font-family="sans-serif" font-size="11" fill="#444444">3. Tọa độ thứ tư là góc d tạo với trục x (vd: 130°).</text>
+    <text x="220" y="70" font-family="sans-serif" font-size="16" font-weight="bold" fill="#eb4d4b">(a, b, c, d)</text>
+  </g>
+  <text x="280" y="445" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#555555">Gán 4 tọa độ (a, b, c, d) cho mỗi điểm trên dải Möbius giúp nhúng dải vào không gian 4 chiều.</text>
+</svg>

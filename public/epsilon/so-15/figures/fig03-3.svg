@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420">
+  <rect width="420" height="420" fill="#ffffff" rx="8"/>
+  <style>
+    .lbl { font-family: sans-serif; font-size: 12px; fill: #1e293b; }
+    .math { font-family: serif; font-size: 14px; font-style: italic; fill: #dc2626; font-weight: bold; }
+  </style>
+  <!-- Distant stars arc -->
+  <path d="M 60,70 Q 210,25 360,70" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="95" cy="59" r="3.5" fill="#fbbf24" stroke="#b45309"/>
+  <circle cx="155" cy="48" r="3.5" fill="#fbbf24" stroke="#b45309"/>
+  <circle cx="210" cy="46" r="3.5" fill="#fbbf24" stroke="#b45309"/>
+  <circle cx="265" cy="48" r="3.5" fill="#fbbf24" stroke="#b45309"/>
+  <circle cx="325" cy="59" r="3.5" fill="#fbbf24" stroke="#b45309"/>
+  <text x="210" y="30" text-anchor="middle" class="lbl">Các sao ở xa (nền)</text>
+
+  <!-- Sight lines -->
+  <line x1="150" y1="360" x2="255" y2="50" stroke="#334155" stroke-width="1.5"/>
+  <line x1="270" y1="360" x2="165" y2="50" stroke="#334155" stroke-width="1.5"/>
+  <line x1="210" y1="360" x2="210" y2="46" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Near star -->
+  <circle cx="210" cy="205" r="9" fill="#f97316" stroke="#9a3412" stroke-width="1.5"/>
+  <text x="195" y="210" text-anchor="end" class="lbl">Sao gần</text>
+
+  <!-- Parallax angle p -->
+  <path d="M 210,165 A 40,40 0 0 1 223,167" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="218" y="158" class="math">p</text>
+  <text x="242" y="175" class="lbl">Góc quang sai</text>
+
+  <!-- Earth orbit -->
+  <ellipse cx="210" cy="360" rx="65" ry="18" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="210" cy="360" r="8" fill="#fde047" stroke="#ca8a04"/>
+  <circle cx="150" cy="360" r="5" fill="#3b82f6" stroke="#1d4ed8"/>
+  <circle cx="270" cy="360" r="5" fill="#3b82f6" stroke="#1d4ed8"/>
+  <text x="210" y="398" text-anchor="middle" class="lbl">Chuyển động của Trái Đất quanh Mặt Trời</text>
+</svg>

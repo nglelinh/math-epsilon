@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect width="600" height="220" fill="#ffffff"/>
+  <!-- Table grid -->
+  <line x1="150" y1="15" x2="150" y2="205" stroke="#222222" stroke-width="1.5"/>
+  <line x1="20" y1="45" x2="580" y2="45" stroke="#222222" stroke-width="1.5"/>
+  <!-- Headers -->
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222" text-anchor="middle">
+    <text x="215" y="35">0</text>
+    <text x="345" y="35">1</text>
+    <text x="490" y="35">2</text>
+  </g>
+  <text x="135" y="88" text-anchor="end" font-family="sans-serif" font-size="13" fill="#c0392b">Lỗ (Trous)</text>
+  <text x="135" y="155" text-anchor="end" font-family="sans-serif" font-size="13" fill="#c0392b">Số cuốn quanh</text>
+  <text x="135" y="172" text-anchor="end" font-family="sans-serif" font-size="12" fill="#555555">(Enroulements)</text>
+  <!-- Row 1: Genus 0 (sphere), Genus 1 (torus), Genus 2 (double torus) -->
+  <defs>
+    <radialGradient id="sphereG" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#b8e986"/>
+      <stop offset="100%" stop-color="#417505"/>
+    </radialGradient>
+  </defs>
+  <circle cx="215" cy="85" r="28" fill="url(#sphereG)" stroke="#2d5a00" stroke-width="1"/>
+  <!-- Torus (1 hole) -->
+  <ellipse cx="345" cy="85" rx="48" ry="18" fill="none" stroke="#5a9c18" stroke-width="9"/>
+  <ellipse cx="345" cy="85" rx="48" ry="18" fill="none" stroke="#2d5a00" stroke-width="1"/>
+  <!-- Double torus (2 holes) -->
+  <ellipse cx="458" cy="85" rx="34" ry="15" fill="none" stroke="#5a9c18" stroke-width="8"/>
+  <ellipse cx="522" cy="85" rx="34" ry="15" fill="none" stroke="#5a9c18" stroke-width="8"/>
+  <!-- Row 2: Winding numbers 0, 1, 2 -->
+  <!-- 0: rod outside loop -->
+  <line x1="172" y1="125" x2="172" y2="195" stroke="#2b579a" stroke-width="5"/>
+  <ellipse cx="222" cy="160" rx="35" ry="14" fill="none" stroke="#5a9c18" stroke-width="3.5"/>
+  <!-- 1: rod through 1 loop -->
+  <ellipse cx="345" cy="160" rx="42" ry="15" fill="none" stroke="#5a9c18" stroke-width="3.5"/>
+  <line x1="345" y1="125" x2="345" y2="195" stroke="#2b579a" stroke-width="5"/>
+  <!-- 2: rod through 2 loops -->
+  <path d="M 448 152 C 448 135, 535 135, 535 152 C 535 168, 448 168, 448 182 C 448 198, 535 198, 535 182" fill="none" stroke="#5a9c18" stroke-width="3.5"/>
+  <line x1="490" y1="125" x2="490" y2="195" stroke="#2b579a" stroke-width="5"/>
+</svg>
