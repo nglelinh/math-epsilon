@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 440" width="460" height="440">
+<rect width="460" height="440" fill="#ffffff"/>
+<circle cx="275.00" cy="200.00" r="120.42" fill="none" stroke="#166534" stroke-width="1.2"/>
+<circle cx="275.00" cy="236.00" r="96.52" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+<line x1="204.80" y1="290.00" x2="355.00" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="205.93" y1="101.36" x2="195.00" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="205.93" y1="101.36" x2="355.00" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="195.00" y1="290.00" x2="355.00" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="355.00" y1="290.00" x2="195.00" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="205.93" y1="101.36" x2="385.12" y2="151.29" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="385.12" y1="151.29" x2="275.00" y2="236.00" stroke="#dc2626" stroke-width="1.0"/>
+<line x1="195.16" y1="287.31" x2="397.41" y2="343.67" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="327.98" y1="201.72" x2="195.16" y2="287.31" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="327.98" y1="201.72" x2="397.41" y2="343.67" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="195.16" y1="287.31" x2="271.24" y2="405.38" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="397.41" y1="343.67" x2="271.24" y2="405.38" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="205.93" y1="101.36" x2="345.20" y2="290.00" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="205.93" y1="101.36" x2="275.00" y2="408.52" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="275.00" y1="79.58" x2="275.00" y2="408.52" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="195.00" y1="290.00" x2="275.00" y2="408.52" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="355.00" y1="290.00" x2="275.00" y2="408.52" stroke="#1e3a8a" stroke-width="1.0"/>
+<line x1="204.80" y1="290.00" x2="195.00" y2="290.00" stroke="#94a3b8" stroke-width="0.8"/>
+<circle cx="205.93" cy="101.36" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="195.00" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="355.00" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="195.00" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="355.00" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="204.80" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="385.12" cy="151.29" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="195.16" cy="287.31" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="397.41" cy="343.67" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="327.98" cy="201.72" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="271.24" cy="405.38" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="200.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="236.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="204.80" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="345.20" cy="290.00" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="408.52" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="320.42" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="79.58" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<circle cx="275.00" cy="194.91" r="2.3" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<text x="199.93" y="93.36" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">A</text>
+<text x="285.00" y="83.58" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">V</text>
+<text x="375.12" y="147.29" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">K</text>
+<text x="204.00" y="286.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">D</text>
+<text x="317.98" y="197.72" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">J</text>
+<text x="407.41" y="341.67" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">S</text>
+<text x="347.00" y="302.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">E</text>
+<text x="214.80" y="292.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">I</text>
+<text x="265.00" y="202.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">O</text>
+<text x="185.16" y="293.31" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">R</text>
+<text x="263.24" y="417.38" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">G</text>
+<text x="286.00" y="238.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">O'</text>
+<text x="284.00" y="198.91" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">Q</text>
+<text x="196.80" y="282.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">T</text>
+<text x="187.00" y="304.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">B</text>
+<text x="265.00" y="304.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">M</text>
+<text x="365.00" y="304.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">C</text>
+<text x="265.00" y="332.42" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">U</text>
+<text x="353.20" y="296.00" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">L</text>
+<text x="285.00" y="412.52" font-family="'Times New Roman', Georgia, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">P</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 150" width="510" height="150" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="510" height="150" fill="#ffffff"/>
+  <!-- Case 1 -->
+  <g transform="translate(20,15)">
+    <text x="110" y="12" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Trường hợp 1</text>
+    <polygon points="50,35 165,45 145,105 30,85" fill="#f8fafc" stroke="#2563eb" stroke-width="1.8"/>
+    <line x1="50" y1="35" x2="25" y2="25" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="50" y1="35" x2="65" y2="18" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="165" y1="45" x2="195" y2="30" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="165" y1="45" x2="190" y2="60" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="145" y1="105" x2="175" y2="112" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="30" y1="85" x2="10" y2="95" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="50" y1="35" x2="145" y2="105" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,4"/>
+    <circle cx="50" cy="35" r="3.5" fill="#1e293b"/>
+    <circle cx="145" cy="105" r="3.5" fill="#1e293b"/>
+    <text x="45" y="28" text-anchor="end" font-size="12" font-style="italic" fill="#1e293b">aₙ₊₁</text>
+    <text x="148" y="122" text-anchor="middle" font-size="12" font-style="italic" fill="#1e293b">bₙ₊₁</text>
+    <text x="115" y="65" font-size="13" font-style="italic" fill="#334155">R</text>
+  </g>
+  <!-- Case 2 -->
+  <g transform="translate(270,15)">
+    <text x="110" y="12" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Trường hợp 2</text>
+    <polygon points="95,30 165,45 145,105 30,85 50,42" fill="#f8fafc" stroke="#2563eb" stroke-width="1.8"/>
+    <line x1="95" y1="30" x2="80" y2="18" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="165" y1="45" x2="195" y2="30" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="145" y1="105" x2="175" y2="112" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="30" y1="85" x2="10" y2="95" stroke="#2563eb" stroke-width="1.5"/>
+    <line x1="95" y1="30" x2="95" y2="75" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,4"/>
+    <circle cx="95" cy="30" r="3.5" fill="#1e293b"/>
+    <circle cx="95" cy="75" r="3.5" fill="#dc2626"/>
+    <text x="95" y="22" text-anchor="middle" font-size="12" font-style="italic" fill="#1e293b">aₙ₊₁</text>
+    <text x="86" y="79" text-anchor="end" font-size="12" font-style="italic" fill="#dc2626">bₙ₊₁</text>
+    <text x="128" y="76" font-size="13" font-style="italic" fill="#334155">R</text>
+  </g>
+</svg>

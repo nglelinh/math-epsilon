@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 440" width="460" height="440">
+  <rect width="460" height="440" fill="#ffffff"/>
+  <!-- Tier 4 -->
+  <circle cx="230" cy="220" r="195" fill="#0f172a"/>
+  <text x="230" y="55" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Tier 4</text>
+  <text x="230" y="395" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#facc15">Rest of the World</text>
+  <!-- Tier 3 -->
+  <circle cx="230" cy="220" r="150" fill="#1d4ed8"/>
+  <text x="230" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Tier 3</text>
+  <text x="230" y="340" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fde047">Israel, Singapore,</text>
+  <text x="230" y="356" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fde047">India, S. Korea</text>
+  <!-- Tier 2 -->
+  <circle cx="230" cy="220" r="105" fill="#4f9a45"/>
+  <text x="230" y="136" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Tier 2</text>
+  <text x="230" y="305" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fde047">EU, UK, Japan, Canada</text>
+  <!-- Tier 1: US - China -->
+  <circle cx="230" cy="220" r="62" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+  <text x="230" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">US - China</text>
+  <rect x="192" y="192" width="76" height="46" rx="6" fill="#334155" stroke="#facc15" stroke-width="1.5"/>
+  <text x="230" y="212" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#facc15">Tier 1</text>
+  <text x="230" y="228" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#e2e8f0">AI Superpowers</text>
+</svg>

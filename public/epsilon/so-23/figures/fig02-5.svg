@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 225" width="290" height="225" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="290" height="225" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g transform="translate(40,15)">
+    <!-- Outer polygon -->
+    <polygon points="100,15 165,65 180,105 145,148 75,185 35,135 20,85" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+    <!-- Inner edges -->
+    <line x1="100" y1="15" x2="65" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="65" y1="75" x2="20" y2="85" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="65" y1="75" x2="88" y2="128" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="35" y1="135" x2="88" y2="128" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="88" y1="128" x2="75" y2="185" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="88" y1="128" x2="145" y2="148" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="165" y1="65" x2="88" y2="128" stroke="#1e293b" stroke-width="1.8"/>
+    <!-- Vertices -->
+    <circle cx="100" cy="15" r="3" fill="#dc2626"/>
+    <circle cx="165" cy="65" r="3" fill="#dc2626"/>
+    <circle cx="180" cy="105" r="3" fill="#dc2626"/>
+    <circle cx="145" cy="148" r="3" fill="#dc2626"/>
+    <circle cx="75" cy="185" r="3" fill="#dc2626"/>
+    <circle cx="35" cy="135" r="3" fill="#dc2626"/>
+    <circle cx="20" cy="85" r="3" fill="#dc2626"/>
+    <circle cx="65" cy="75" r="3" fill="#dc2626"/>
+    <circle cx="88" cy="128" r="3" fill="#dc2626"/>
+    <!-- Face centers -->
+    <circle cx="60" cy="62" r="3" fill="#dc2626"/>
+    <circle cx="115" cy="72" r="3" fill="#dc2626"/>
+    <circle cx="52" cy="112" r="3" fill="#dc2626"/>
+    <circle cx="118" cy="132" r="3" fill="#dc2626"/>
+    <circle cx="152" cy="105" r="3" fill="#dc2626"/>
+    <!-- Labels -->
+    <text x="100" y="8" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">+ (U)</text>
+    <text x="75" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">+ (L)</text>
+    <text x="140" y="38" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="178" y="85" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="168" y="132" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="115" y="172" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="48" y="165" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="20" y="114" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <text x="52" y="45" font-size="12" font-weight="700" fill="#1e293b">-</text>
+    <!-- Arrows showing horizontal/counterclockwise movement -->
+    <path d="M 105,60 L 122,60" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+    <path d="M 135,105 L 152,105" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+    <path d="M 62,120 L 78,120" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+    <path d="M 178,66 C 195,70 198,85 182,92" fill="none" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+  </g>
+</svg>

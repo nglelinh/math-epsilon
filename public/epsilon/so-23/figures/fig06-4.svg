@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 295" width="340" height="295">
+  <rect width="340" height="295" fill="#ffffff"/>
+  <!-- Square BCNM filled light green -->
+  <polygon points="60,270 280,270 280,50 60,50" fill="#c2f5b8" stroke="#18b818" stroke-width="1.3"/>
+  <!-- Semicircle (O) filled light gray -->
+  <path d="M 60 270 A 110 110 0 0 1 280 270 Z" fill="#dcdcdc" stroke="#333333" stroke-width="1.1"/>
+  <!-- Lines AB, AC magenta -->
+  <line x1="60" y1="270" x2="170" y2="160" stroke="#e619e6" stroke-width="1.6"/>
+  <line x1="280" y1="270" x2="170" y2="160" stroke="#e619e6" stroke-width="1.6"/>
+  <!-- Lines OM, ON -->
+  <line x1="170" y1="270" x2="60" y2="50" stroke="#888888" stroke-width="0.9"/>
+  <line x1="170" y1="270" x2="280" y2="50" stroke="#888888" stroke-width="0.9"/>
+  <!-- Red segment FD -->
+  <line x1="133.33" y1="196.67" x2="251.99" y2="196.67" stroke="#dd1111" stroke-width="1.5"/>
+  <!-- Dashed line AH -->
+  <line x1="170" y1="160" x2="251.99" y2="86.67" stroke="#777777" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <!-- Points -->
+  <circle cx="60" cy="270" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="280" cy="270" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="60" cy="50" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="280" cy="50" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="170" cy="160" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="170" cy="270" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="133.33" cy="196.67" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="206.67" cy="196.67" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="251.99" cy="196.67" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="231.49" cy="105.00" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="251.99" cy="86.67" r="2.2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="54" y="42">M</text>
+    <text x="277" y="42">N</text>
+    <text x="56" y="285">B</text>
+    <text x="284" y="285">C</text>
+    <text x="165" y="285">O</text>
+    <text x="166" y="152">A</text>
+    <text x="125.3" y="188.7">F</text>
+    <text x="202.7" y="188.7">E</text>
+    <text x="257.0" y="193.7">D</text>
+    <text x="219.5" y="100.0">L</text>
+    <text x="240.0" y="80.7">H</text>
+  </g>
+</svg>
