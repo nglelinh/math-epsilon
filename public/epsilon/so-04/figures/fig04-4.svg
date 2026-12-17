@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="660" height="270" fill="#ffffff"/>
+  <!-- Machine lines -->
+  <text x="15" y="64" font-size="11.5" font-style="italic">M. k-1</text>
+  <line x1="70" y1="60" x2="600" y2="60" stroke="#111827" stroke-width="1.2"/>
+  <polygon points="606,60 598,56 598,64" fill="#111827"/>
+
+  <text x="15" y="144" font-size="11.5" font-style="italic">M. k</text>
+  <line x1="70" y1="140" x2="600" y2="140" stroke="#111827" stroke-width="1.2"/>
+  <polygon points="606,140 598,136 598,144" fill="#111827"/>
+
+  <text x="15" y="224" font-size="11.5" font-style="italic">M. k+1</text>
+  <line x1="70" y1="220" x2="600" y2="220" stroke="#111827" stroke-width="1.2"/>
+  <polygon points="606,220 598,216 598,224" fill="#111827"/>
+
+  <!-- M. k-1 -->
+  <circle cx="95" cy="60" r="2.5" fill="#111827"/>
+  <text x="95" y="75" text-anchor="middle" font-size="11" font-style="italic">δₖ₋₁</text>
+  <line x1="125" y1="60" x2="180" y2="20" stroke="#111827" stroke-width="1"/>
+  <text x="150" y="52" font-size="10.5" font-style="italic">Sᵢ,ₖ₋₁</text>
+  <rect x="180" y="20" width="60" height="40" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+  <text x="210" y="38" text-anchor="middle" font-size="11" font-style="italic">pᵢ,ₖ₋₁</text>
+  <line x1="240" y1="20" x2="290" y2="60" stroke="#111827" stroke-width="1"/>
+  <text x="262" y="50" font-size="10.5" font-style="italic">Rᵢ,ₖ₋₁</text>
+  <circle cx="240" cy="60" r="2.5" fill="#111827"/>
+  <text x="265" y="74" text-anchor="middle" font-size="11" font-style="italic">Cᵢ,ₖ₋₁</text>
+
+  <!-- M. k -->
+  <circle cx="115" cy="140" r="2.5" fill="#111827"/>
+  <text x="115" y="155" text-anchor="middle" font-size="11" font-style="italic">δₖ</text>
+  <line x1="210" y1="140" x2="310" y2="100" stroke="#111827" stroke-width="1"/>
+  <text x="255" y="132" font-size="10.5" font-style="italic">Sᵢ,ₖ</text>
+  <rect x="310" y="100" width="60" height="40" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+  <text x="340" y="118" text-anchor="middle" font-size="11" font-style="italic">pᵢ,ₖ</text>
+  <line x1="370" y1="100" x2="420" y2="140" stroke="#111827" stroke-width="1"/>
+  <text x="392" y="130" font-size="10.5" font-style="italic">Rᵢ,ₖ</text>
+  <circle cx="370" cy="140" r="2.5" fill="#111827"/>
+  <text x="395" y="154" text-anchor="middle" font-size="11" font-style="italic">Cᵢ,ₖ</text>
+
+  <!-- M. k+1 -->
+  <circle cx="255" cy="220" r="2.5" fill="#111827"/>
+  <text x="255" y="235" text-anchor="middle" font-size="11" font-style="italic">δₖ₊₁</text>
+  <line x1="340" y1="220" x2="440" y2="180" stroke="#111827" stroke-width="1"/>
+  <text x="382" y="212" font-size="10.5" font-style="italic">Sᵢ,ₖ₊₁</text>
+  <rect x="440" y="180" width="60" height="40" fill="#ffffff" stroke="#111827" stroke-width="1.1"/>
+  <text x="470" y="198" text-anchor="middle" font-size="11" font-style="italic">pᵢ,ₖ₊₁</text>
+  <line x1="500" y1="180" x2="550" y2="220" stroke="#111827" stroke-width="1"/>
+  <text x="522" y="210" font-size="10.5" font-style="italic">Rᵢ,ₖ₊₁</text>
+  <circle cx="500" cy="220" r="2.5" fill="#111827"/>
+  <text x="525" y="234" text-anchor="middle" font-size="11" font-style="italic">Cᵢ,ₖ₊₁</text>
+
+  <!-- Dashed dependency curves -->
+  <path d="M 115 140 Q 170 110 310 112" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <path d="M 240 60 Q 340 75 420 140" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <path d="M 370 140 Q 430 165 550 220" fill="none" stroke="#16a34a" stroke-width="1.1" stroke-dasharray="4,3"/>
+
+  <!-- Delay annotations -->
+  <text x="275" y="172" text-anchor="middle" font-size="11">delay ∈ [αᵢ,ₖ, βᵢ,ₖ]</text>
+  <text x="415" y="254" text-anchor="middle" font-size="11">delay ∈ [αᵢ,ₖ₊₁, βᵢ,ₖ₊₁]</text>
+</svg>

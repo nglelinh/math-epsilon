@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 285" width="340" height="285">
+  <rect width="340" height="285" fill="white"/>
+  <circle cx="170.0" cy="155.0" r="100.0" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="123.1,66.7 76.0,189.2 264.0,189.2" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="123.1" y1="66.7" x2="170.0" y2="189.2" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="123.1" y1="66.7" x2="170.0" y2="55.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="170.0" y1="55.0" x2="170.0" y2="189.2" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="133.7" y1="109.6" x2="133.7" y2="189.2" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="133.7" y1="109.6" x2="170.0" y2="189.2" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="76.0" y1="189.2" x2="170.0" y2="55.0" stroke="#1e293b" stroke-width="1.1"/>
+  <circle cx="170.0" cy="155.0" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="133.7" cy="109.6" r="2.5" fill="#1e293b"/>
+  <circle cx="148.8" cy="169.8" r="2.5" fill="#1e293b"/>
+  <circle cx="133.7" cy="189.2" r="2.5" fill="#1e293b"/>
+  <circle cx="170.0" cy="189.2" r="2.5" fill="#1e293b"/>
+  <text x="111.1" y="62.7" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">A</text>
+  <text x="62.0" y="197.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">B</text>
+  <text x="270.0" y="197.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">C</text>
+  <text x="174.0" y="49.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">N</text>
+  <text x="120.7" y="109.6" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">P</text>
+  <text x="135.8" y="173.8" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">Q</text>
+  <text x="129.7" y="205.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">H</text>
+  <text x="168.0" y="205.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">M</text>
+  <text x="176.0" y="159.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+</svg>

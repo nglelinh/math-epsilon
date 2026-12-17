@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" width="440" height="310">
+  <rect width="440" height="310" fill="white"/>
+  <polygon points="250.0,55.0 95.0,265.0 355.0,265.0" fill="#fef9c3" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="237.50" cy="193.12" r="72.95" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Altitudes -->
+  <line x1="250.0" y1="55.0" x2="250.0" y2="265.0" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="95.0" y1="265.0" x2="303.0" y2="161.0" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="355.0" y1="265.0" x2="186.7" y2="140.8" stroke="#dc2626" stroke-width="1.4"/>
+  <!-- 9 points + H + vertices -->
+  <circle cx="250.0" cy="55.0" r="3" fill="#1e293b"/>
+  <circle cx="95.0" cy="265.0" r="3" fill="#1e293b"/>
+  <circle cx="355.0" cy="265.0" r="3" fill="#1e293b"/>
+  <circle cx="250.0" cy="187.5" r="3.2" fill="#dc2626"/>
+  <circle cx="250.0" cy="265.0" r="3" fill="#dc2626"/>
+  <circle cx="303.0" cy="161.0" r="3" fill="#dc2626"/>
+  <circle cx="186.7" cy="140.8" r="3" fill="#dc2626"/>
+  <circle cx="225.0" cy="265.0" r="3" fill="#7c3aed"/>
+  <circle cx="302.5" cy="160.0" r="3" fill="#7c3aed"/>
+  <circle cx="172.5" cy="160.0" r="3" fill="#7c3aed"/>
+  <circle cx="250.0" cy="121.2" r="3" fill="#16a34a"/>
+  <circle cx="172.5" cy="226.2" r="3" fill="#16a34a"/>
+  <circle cx="302.5" cy="226.2" r="3" fill="#16a34a"/>
+  <!-- Labels -->
+  <text x="250.0" y="45.0" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#1e293b">A</text>
+  <text x="83.0" y="273.0" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#1e293b">B</text>
+  <text x="367.0" y="273.0" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#1e293b">C</text>
+  <text x="238.0" y="201.5" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">H</text>
+  <text x="250.0" y="281.0" font-family="serif" font-style="italic" font-size="13" text-anchor="middle" fill="#dc2626">H<tspan dy="3" font-size="9">A</tspan></text>
+  <text x="317.0" y="159.0" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">H<tspan dy="3" font-size="9">B</tspan></text>
+  <text x="168.7" y="134.8" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">H<tspan dy="3" font-size="9">C</tspan></text>
+  <text x="225.0" y="281.0" font-family="serif" font-style="italic" font-size="13" text-anchor="middle" fill="#7c3aed">M<tspan dy="3" font-size="9">A</tspan></text>
+  <text x="316.5" y="156.0" font-family="serif" font-style="italic" font-size="13" fill="#7c3aed">M<tspan dy="3" font-size="9">B</tspan></text>
+  <text x="154.5" y="156.0" font-family="serif" font-style="italic" font-size="13" fill="#7c3aed">M<tspan dy="3" font-size="9">C</tspan></text>
+  <text x="235.0" y="125.2" font-family="serif" font-style="italic" font-size="13" fill="#16a34a">E<tspan dy="3" font-size="9">A</tspan></text>
+  <text x="180.5" y="238.2" font-family="serif" font-style="italic" font-size="13" fill="#16a34a">E<tspan dy="3" font-size="9">B</tspan></text>
+  <text x="284.5" y="236.2" font-family="serif" font-style="italic" font-size="13" fill="#16a34a">E<tspan dy="3" font-size="9">C</tspan></text>
+</svg>

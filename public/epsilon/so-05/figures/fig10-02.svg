@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <rect width="360" height="320" fill="white"/>
+  <circle cx="180.0" cy="165.0" r="120.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="144.65" cy="143.24" r="52.82" fill="none" stroke="#475569" stroke-width="1"/>
+  <polygon points="123.7,59.0 64.1,196.1 295.9,196.1" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="123.7" y1="59.0" x2="180.0" y2="285.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="180.0" y1="285.0" x2="69.1" y2="119.2" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="69.1" y1="119.2" x2="103.5" y2="257.5" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="103.5" y1="257.5" x2="180.0" y2="45.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="180.0" y1="285.0" x2="180.0" y2="45.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="151.3" y1="153.2" x2="186.6" y2="206.0" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="123.7" y1="59.0" x2="180.0" y2="45.0" stroke="#1e293b" stroke-width="1.1"/>
+  <circle cx="180.0" cy="165.0" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="144.7" cy="143.2" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="180.0" cy="45.0" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="103.5" cy="257.5" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="180.0" cy="285.0" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="69.1" cy="119.2" r="2.5" fill="white" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="111.7" y="55.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">A</text>
+  <text x="50.1" y="202.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">B</text>
+  <text x="301.9" y="202.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">C</text>
+  <text x="180.0" y="301.0" font-family="serif" font-style="italic" font-size="13" text-anchor="middle" fill="#1e293b">D</text>
+  <text x="180.0" y="37.0" font-family="serif" font-style="italic" font-size="13" text-anchor="middle" fill="#1e293b">K</text>
+  <text x="55.1" y="119.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">N</text>
+  <text x="89.5" y="267.5" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">P</text>
+  <text x="139.3" y="149.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">S</text>
+  <text x="192.6" y="218.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">T</text>
+  <text x="132.7" y="147.2" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">I</text>
+  <text x="186.0" y="169.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+  <text x="184.0" y="210.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">M</text>
+</svg>

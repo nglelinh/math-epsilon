@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="820" height="380" fill="#ffffff"/>
+  <!-- Headers -->
+  <rect x="20" y="15" width="330" height="28" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="185" y="34" text-anchor="middle" font-size="13" font-weight="600" fill="#1e3a8a">Corpus sentences</text>
+
+  <rect x="420" y="15" width="160" height="28" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="500" y="34" text-anchor="middle" font-size="13" font-weight="600" fill="#1e3a8a">Co-occurrence counts</text>
+
+  <rect x="640" y="15" width="150" height="28" rx="4" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="715" y="34" text-anchor="middle" font-size="13" font-weight="600" fill="#1e3a8a">Vector</text>
+
+  <!-- Corpus sentences box -->
+  <g font-size="11.5" fill="#1f2937">
+    <rect x="20" y="55" width="330" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="71">He also found five fish swimming in murky water in an</text>
+    <text x="28" y="86">old <tspan font-weight="700" text-decoration="underline">bathtub</tspan>.</text>
+
+    <rect x="20" y="93" width="330" height="38" fill="#fffbeb" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="109">We do abhor dust and dirt, and stains on the <tspan font-weight="700" text-decoration="underline">bathtub</tspan>,</text>
+    <text x="28" y="124">and any kind of filth.</text>
+
+    <rect x="20" y="131" width="330" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="147">Above At the far end of the garden room a <tspan font-weight="700" text-decoration="underline">bathtub</tspan> has</text>
+    <text x="28" y="162">been planted with herbs for the winter.</text>
+
+    <rect x="20" y="169" width="330" height="50" fill="#fffbeb" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="185">They had been drinking Cisco, a fruity, wine-based fluid</text>
+    <text x="28" y="200">that smells and tastes like a mixture of cough syrup and</text>
+    <text x="28" y="214"><tspan font-weight="700" text-decoration="underline">bathtub</tspan> gin.</text>
+
+    <rect x="20" y="219" width="330" height="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="235">Science finds that a surface tension on the water can</text>
+    <text x="28" y="250">draw the boats together, like toy boats in a <tspan font-weight="700" text-decoration="underline">bathtub</tspan>.</text>
+
+    <rect x="20" y="257" width="330" height="50" fill="#fffbeb" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="273">In fact, the godfather of gloom comes up with a plot that</text>
+    <text x="28" y="288">takes in Windsor Davies (the ghost of sitcoms past), a</text>
+    <text x="28" y="302"><tspan font-weight="700" text-decoration="underline">bathtub</tspan> and a big box of concentrated jelly.</text>
+
+    <rect x="20" y="307" width="330" height="50" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.8"/>
+    <text x="28" y="323">'I'll tell him,' said the Dean from the bathroom above</text>
+    <text x="28" y="338">the sound of bathwater falling from a great height</text>
+    <text x="28" y="352">into the ample Edwardian <tspan font-weight="700" text-decoration="underline">bathtub</tspan>.</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M 368 188 L 395 188 L 395 181 L 408 193 L 395 205 L 395 198 L 368 198 Z" fill="#60a5fa" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- Co-occurrence counts table -->
+  <g font-size="11.5" fill="#1f2937">
+    <rect x="445" y="55" width="110" height="310" fill="#f9fafb" stroke="#9ca3af" stroke-width="1"/>
+    <line x1="515" y1="55" x2="515" y2="365" stroke="#9ca3af" stroke-width="1"/>
+    <!-- Rows -->
+    <text x="453" y="72">the</text><text x="524" y="72">12</text>
+    <line x1="445" y1="78" x2="555" y2="78" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="93">a</text><text x="524" y="93">9</text>
+    <line x1="445" y1="99" x2="555" y2="99" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="114">of</text><text x="524" y="114">7</text>
+    <line x1="445" y1="120" x2="555" y2="120" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="135">and</text><text x="524" y="135">6</text>
+    <line x1="445" y1="141" x2="555" y2="141" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="156">in</text><text x="524" y="156">5</text>
+    <line x1="445" y1="162" x2="555" y2="162" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="177">...</text><text x="524" y="177">...</text>
+    <line x1="445" y1="183" x2="555" y2="183" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="198">like</text><text x="524" y="198">2</text>
+    <line x1="445" y1="204" x2="555" y2="204" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="219">water</text><text x="524" y="219">2</text>
+    <line x1="445" y1="225" x2="555" y2="225" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="240">boat</text><text x="524" y="240">2</text>
+    <line x1="445" y1="246" x2="555" y2="246" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="261">from</text><text x="524" y="261">2</text>
+    <line x1="445" y1="267" x2="555" y2="267" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="282">stain</text><text x="524" y="282">1</text>
+    <line x1="445" y1="288" x2="555" y2="288" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="303">toy</text><text x="524" y="303">1</text>
+    <line x1="445" y1="309" x2="555" y2="309" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="324">godfather</text><text x="524" y="324">1</text>
+    <line x1="445" y1="330" x2="555" y2="330" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="345">Cisco</text><text x="524" y="345">1</text>
+    <line x1="445" y1="351" x2="555" y2="351" stroke="#d1d5db" stroke-width="0.8"/>
+    <text x="453" y="362">...</text><text x="524" y="362">...</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M 580 188 L 607 188 L 607 181 L 620 193 L 607 205 L 607 198 L 580 198 Z" fill="#60a5fa" stroke="#2563eb" stroke-width="1"/>
+
+  <!-- Vector parentheses -->
+  <path d="M 685 58 Q 665 110 665 210 Q 665 310 685 362" fill="none" stroke="#111827" stroke-width="2"/>
+  <path d="M 745 58 Q 765 110 765 210 Q 765 310 745 362" fill="none" stroke="#111827" stroke-width="2"/>
+  <g font-size="14" text-anchor="middle" fill="#111827">
+    <text x="715" y="75">12</text>
+    <text x="715" y="96">9</text>
+    <text x="715" y="117">7</text>
+    <text x="715" y="138">6</text>
+    <text x="715" y="159">5</text>
+    <text x="715" y="180">⋮</text>
+    <text x="715" y="201">2</text>
+    <text x="715" y="222">2</text>
+    <text x="715" y="243">2</text>
+    <text x="715" y="264">2</text>
+    <text x="715" y="285">1</text>
+    <text x="715" y="306">1</text>
+    <text x="715" y="327">1</text>
+    <text x="715" y="348">1</text>
+    <text x="715" y="362">⋮</text>
+  </g>
+</svg>

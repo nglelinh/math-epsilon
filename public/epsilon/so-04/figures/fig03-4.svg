@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="720" height="310" fill="#ffffff"/>
+  <!-- Top bar -->
+  <rect x="0" y="0" width="720" height="58" fill="#f8fafc"/>
+  <text x="18" y="36" font-size="24" font-weight="700">
+    <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan>
+  </text>
+  <rect x="118" y="14" width="480" height="30" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="128" y="34" font-size="13" fill="#111827">"Bún bò Huế là món ăn việt nam"</text>
+  <rect x="602" y="14" width="48" height="30" rx="2" fill="#3b82f6"/>
+  <circle cx="624" cy="27" r="5.5" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  <line x1="628" y1="31" x2="633" y2="36" stroke="#ffffff" stroke-width="1.8"/>
+
+  <!-- Nav tabs -->
+  <text x="118" y="76" font-size="12" font-weight="600" fill="#dc2626">Web</text>
+  <line x1="114" y1="84" x2="148" y2="84" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="168" y="76" font-size="12" fill="#6b7280">Images</text>
+  <text x="228" y="76" font-size="12" fill="#6b7280">Videos</text>
+  <text x="285" y="76" font-size="12" fill="#6b7280">Maps</text>
+  <text x="335" y="76" font-size="12" fill="#6b7280">News</text>
+  <text x="385" y="76" font-size="12" fill="#6b7280">More ▾</text>
+  <text x="445" y="76" font-size="12" fill="#6b7280">Search tools</text>
+  <line x1="0" y1="85" x2="720" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Result count -->
+  <text x="118" y="106" font-size="11.5" fill="#6b7280">1 result (0.51 seconds)</text>
+
+  <!-- Single search result -->
+  <text x="118" y="135" font-size="15.5" fill="#1d4ed8">25 món ngon phải thử tại Sài Gòn - VO MEDIA</text>
+  <text x="118" y="152" font-size="12" fill="#15803d">vomedia.ca/25-mon-ngon-phai-thu-tai-sai-gon/ ▾ <tspan fill="#2563eb">Translate this page</tspan></text>
+  <text x="118" y="169" font-size="12" fill="#4b5563"><tspan fill="#6b7280">Mar 7, 2015 - </tspan><tspan font-weight="600">Bún bò Huế là món ăn Việt Nam</tspan> được biết đến với nhiều gia vị và</text>
+  <text x="118" y="184" font-size="12" fill="#4b5563">hương vị. Nước dùng, mà nếu được thực hiện đúng kỹ thuật, sẽ chứa đầy đủ ...</text>
+
+  <!-- Related searches -->
+  <line x1="118" y1="204" x2="580" y2="204" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="118" y="226" font-size="14" fill="#6b7280">Searches related to "Bún bò Huế là món ăn việt nam"</text>
+  <g font-size="12" fill="#1d4ed8">
+    <text x="118" y="250"><tspan font-weight="600">cách nấu</tspan> món bún bò huế</text>
+    <text x="330" y="250"><tspan font-weight="600">cách làm</tspan> món bún bò huế</text>
+    <text x="118" y="270"><tspan font-weight="600">cách nấu</tspan> món bún bò huế ngon</text>
+    <text x="330" y="270"><tspan font-weight="600">cách làm</tspan> món bún bò huế <tspan font-weight="600">chay</tspan></text>
+    <text x="118" y="290"><tspan font-weight="600">cách nấu</tspan> món bún bò huế ngon <tspan font-weight="600">nhất</tspan></text>
+  </g>
+</svg>
