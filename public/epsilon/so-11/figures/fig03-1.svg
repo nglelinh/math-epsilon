@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 295" width="550" height="295" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="550" height="295" fill="#ffffff"/>
+  <text x="275" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Số phép đối xứng của một số hình phẳng</text>
+  <polygon points="70,78 135,72 95,38" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="100" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <text x="100" y="96" text-anchor="middle" font-size="10.5" fill="#475569">Tam giác thường</text>
+  <polygon points="190,78 240,78 215,32" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="215" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">2</text>
+  <text x="215" y="96" text-anchor="middle" font-size="10.5" fill="#475569">Tam giác cân</text>
+  <polygon points="335.0,30.0 359.2,72.0 310.8,72.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="335" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">6</text>
+  <text x="335" y="96" text-anchor="middle" font-size="10.5" fill="#475569">Tam giác đều</text>
+  <circle cx="455" cy="58" r="27" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="455" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">∞</text>
+  <text x="455" y="96" text-anchor="middle" font-size="10.5" fill="#475569">Hình tròn</text>
+  <polygon points="62,162 128,166 118,124 75,134" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="100" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <text x="100" y="184" text-anchor="middle" font-size="10.5" fill="#475569">Tứ giác thường</text>
+  <polygon points="178,166 252,166 236,126 194,126" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="215" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">2</text>
+  <text x="215" y="184" text-anchor="middle" font-size="10.5" fill="#475569">Hình thang cân</text>
+  <polygon points="295,164 375,164 375,128 295,128" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="335" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">4</text>
+  <text x="335" y="184" text-anchor="middle" font-size="10.5" fill="#475569">Hình chữ nhật</text>
+  <polygon points="428,168 482,168 482,124 428,124" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="455" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">8</text>
+  <text x="455" y="184" text-anchor="middle" font-size="10.5" fill="#475569">Hình vuông</text>
+  <polygon points="72,256 128,256 136,228 100,208 64,228" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="100" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">2</text>
+  <text x="100" y="278" text-anchor="middle" font-size="10.5" fill="#475569">Ngũ giác không đều</text>
+  <polygon points="215.0,208.0 241.6,227.3 231.5,258.7 198.5,258.7 188.4,227.3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="215" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">10</text>
+  <text x="215" y="278" text-anchor="middle" font-size="10.5" fill="#475569">Ngũ giác đều</text>
+  <polygon points="298,248 314,220 356,220 372,248 356,262 314,262" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="335" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">4</text>
+  <text x="335" y="278" text-anchor="middle" font-size="10.5" fill="#475569">Lục giác đối xứng</text>
+  <polygon points="483.0,236.0 469.0,260.2 441.0,260.2 427.0,236.0 441.0,211.8 469.0,211.8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="455" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">12</text>
+  <text x="455" y="278" text-anchor="middle" font-size="10.5" fill="#475569">Lục giác đều</text>
+</svg>

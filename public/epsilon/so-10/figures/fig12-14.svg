@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" font-family="serif" font-size="13">
+<rect x="0" y="0" width="460" height="400" fill="#ffffff"/>
+<line x1="170.2" y1="149.3" x2="424.6" y2="149.3" stroke="#222" stroke-width="1"/>
+<line x1="424.6" y1="149.3" x2="35.4" y2="365.0" stroke="#222" stroke-width="1"/>
+<line x1="35.4" y1="365.0" x2="170.2" y2="149.3" stroke="#222" stroke-width="1"/>
+<line x1="424.6" y1="149.3" x2="274.2" y2="176.0" stroke="#222" stroke-width="1"/>
+<line x1="230.0" y1="257.2" x2="333.1" y2="92.2" stroke="#222" stroke-width="1"/>
+<line x1="170.2" y1="149.3" x2="230.0" y2="257.2" stroke="#222" stroke-width="1"/>
+<line x1="274.2" y1="176.0" x2="81.7" y2="97.4" stroke="#222" stroke-width="1"/>
+<line x1="138.5" y1="200.0" x2="81.7" y2="97.4" stroke="#222" stroke-width="1"/>
+<line x1="241.7" y1="35.0" x2="333.1" y2="200.0" stroke="#222" stroke-width="1"/>
+<line x1="424.6" y1="149.3" x2="81.7" y2="97.4" stroke="#222" stroke-width="1"/>
+<circle cx="241.7" cy="35.0" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="246.7" y="30.0" font-style="italic" fill="#111">A</text>
+<circle cx="170.2" cy="149.3" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="175.2" y="144.3" font-style="italic" fill="#111">B</text>
+<circle cx="424.6" cy="149.3" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="429.6" y="144.3" font-style="italic" fill="#111">C</text>
+<circle cx="81.7" cy="97.4" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="86.7" y="92.4" font-style="italic" fill="#111">D</text>
+<circle cx="35.4" cy="365.0" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="40.4" y="360.0" font-style="italic" fill="#111">E</text>
+<circle cx="333.1" cy="200.0" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="338.1" y="195.0" font-style="italic" fill="#111">K</text>
+<circle cx="230.0" cy="257.2" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="235.0" y="252.2" font-style="italic" fill="#111">M</text>
+<circle cx="333.1" cy="92.2" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="338.1" y="87.2" font-style="italic" fill="#111">N</text>
+<circle cx="281.6" cy="174.7" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="286.6" y="169.7" font-style="italic" fill="#111">P</text>
+<circle cx="274.2" cy="176.0" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="279.2" y="171.0" font-style="italic" fill="#111">Q</text>
+<circle cx="138.5" cy="200.0" r="2.6" fill="#fff" stroke="#111" stroke-width="1"/>
+<text x="143.5" y="195.0" font-style="italic" fill="#111">R</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" width="260" height="420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="194.89,394.00 172.35,266.19 95.47,221.81" stroke="none" stroke-width="1.5" fill="#cffafe" stroke-linejoin="round"/>
+<polygon points="130.00,26.00 65.11,394.00 194.89,394.00" stroke="#1e3a8a" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="65.11" y1="394.00" x2="172.35" y2="266.19" stroke="#dc2626" stroke-width="1.3"/>
+<line x1="194.89" y1="394.00" x2="95.47" y2="221.81" stroke="#dc2626" stroke-width="1.3"/>
+<line x1="194.89" y1="394.00" x2="72.94" y2="349.61" stroke="#16a34a" stroke-width="1.3"/>
+<line x1="172.35" y1="266.19" x2="72.94" y2="349.61" stroke="#16a34a" stroke-width="1.3"/>
+<line x1="95.47" y1="221.81" x2="172.35" y2="266.19" stroke="#16a34a" stroke-width="1.3"/>
+<circle cx="130.00" cy="26.00" r="2.6" fill="#0f172a"/>
+<text x="126.00" y="18.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">A</text>
+<circle cx="65.11" cy="394.00" r="2.6" fill="#0f172a"/>
+<text x="53.11" y="406.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">B</text>
+<circle cx="194.89" cy="394.00" r="2.6" fill="#0f172a"/>
+<text x="199.89" y="406.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">C</text>
+<circle cx="95.47" cy="221.81" r="2.6" fill="#0f172a"/>
+<text x="81.47" y="221.81" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">E</text>
+<circle cx="172.35" cy="266.19" r="2.6" fill="#0f172a"/>
+<text x="177.35" y="270.19" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">D</text>
+<circle cx="72.94" cy="349.61" r="2.6" fill="#0f172a"/>
+<text x="58.94" y="353.61" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">F</text>
+</svg>

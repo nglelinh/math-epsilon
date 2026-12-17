@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 175" font-family="sans-serif" font-size="13">
+<rect x="0" y="0" width="640" height="175" fill="#ffffff"/>
+<path d="M 45 135 Q 117.0 10 189 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 81 135 Q 153.0 10 225 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 117 135 Q 135.0 118 153 135" fill="none" stroke="#16a085" stroke-width="2"/>
+<path d="M 153 135 Q 207.0 35 261 135" fill="none" stroke="#2980b9" stroke-width="2" stroke-dasharray="4,3"/>
+<path d="M 189 135 Q 261.0 10 333 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 225 135 Q 297.0 10 369 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 261 135 Q 279.0 118 297 135" fill="none" stroke="#16a085" stroke-width="2"/>
+<path d="M 297 135 Q 351.0 35 405 135" fill="none" stroke="#2980b9" stroke-width="2" stroke-dasharray="4,3"/>
+<path d="M 333 135 Q 405.0 10 477 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 369 135 Q 441.0 10 513 135" fill="none" stroke="#e74c3c" stroke-width="2"/>
+<path d="M 405 135 Q 423.0 118 441 135" fill="none" stroke="#16a085" stroke-width="2"/>
+<path d="M 441 135 Q 495.0 35 549 135" fill="none" stroke="#2980b9" stroke-width="2" stroke-dasharray="4,3"/>
+<path d="M 549 135 Q 567.0 118 585 135" fill="none" stroke="#16a085" stroke-width="2"/>
+<circle cx="45" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="45" y="159" text-anchor="middle">4</text>
+<circle cx="81" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="81" y="159" text-anchor="middle">4</text>
+<circle cx="117" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="117" y="159" text-anchor="middle">1</text>
+<circle cx="153" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="153" y="159" text-anchor="middle">3</text>
+<circle cx="189" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="189" y="159" text-anchor="middle">4</text>
+<circle cx="225" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="225" y="159" text-anchor="middle">4</text>
+<circle cx="261" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="261" y="159" text-anchor="middle">1</text>
+<circle cx="297" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="297" y="159" text-anchor="middle">3</text>
+<circle cx="333" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="333" y="159" text-anchor="middle">4</text>
+<circle cx="369" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="369" y="159" text-anchor="middle">4</text>
+<circle cx="405" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="405" y="159" text-anchor="middle">1</text>
+<circle cx="441" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="441" y="159" text-anchor="middle">3</text>
+<circle cx="477" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="477" y="159" text-anchor="middle">4</text>
+<circle cx="513" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="513" y="159" text-anchor="middle">4</text>
+<circle cx="549" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="549" y="159" text-anchor="middle">1</text>
+<circle cx="585" cy="135" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="585" y="159" text-anchor="middle">3</text>
+</svg>

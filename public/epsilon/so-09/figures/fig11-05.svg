@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="132.89" cy="184.91" r="106.89" stroke="#2563eb" stroke-width="1.1" fill="none"/>
+<polygon points="112.95,28.19 43.17,269.24 354.00,269.24" stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polygon points="112.95,269.24 198.59,113.83 67.20,186.22" stroke="#475569" stroke-width="1.0" fill="none" stroke-linejoin="round"/>
+<polygon points="132.89,150.02 90.08,227.73 155.77,191.53" stroke="#2563eb" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<line x1="112.95" y1="28.19" x2="112.95" y2="269.24" stroke="#64748b" stroke-width="0.8"/>
+<line x1="43.17" y1="269.24" x2="198.59" y2="113.83" stroke="#64748b" stroke-width="0.8"/>
+<line x1="354.00" y1="269.24" x2="67.20" y2="186.22" stroke="#64748b" stroke-width="0.8"/>
+<line x1="48.57" y1="250.60" x2="233.47" y2="148.72" stroke="#0f172a" stroke-width="1.0"/>
+<line x1="96.70" y1="84.33" x2="198.59" y2="269.24" stroke="#0f172a" stroke-width="1.0"/>
+<line x1="169.09" y1="84.33" x2="67.20" y2="269.24" stroke="#0f172a" stroke-width="1.0"/>
+<circle cx="112.95" cy="28.19" r="2.6" fill="#0f172a"/>
+<text x="104.95" y="20.19" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">A</text>
+<circle cx="43.17" cy="269.24" r="2.6" fill="#0f172a"/>
+<text x="31.17" y="279.24" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">B</text>
+<circle cx="354.00" cy="269.24" r="2.6" fill="#0f172a"/>
+<text x="360.00" y="279.24" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">C</text>
+<circle cx="112.95" cy="269.24" r="2.6" fill="#0f172a"/>
+<text x="108.95" y="283.24" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">A'</text>
+<circle cx="198.59" cy="113.83" r="2.6" fill="#0f172a"/>
+<text x="204.59" y="109.83" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">B'</text>
+<circle cx="67.20" cy="186.22" r="2.6" fill="#0f172a"/>
+<text x="53.20" y="182.22" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">C'</text>
+<circle cx="132.89" cy="150.02" r="2.6" fill="#0f172a"/>
+<text x="128.89" y="144.02" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">D</text>
+<circle cx="90.08" cy="227.73" r="2.6" fill="#0f172a"/>
+<text x="80.08" y="239.73" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">E</text>
+<circle cx="155.77" cy="191.53" r="2.6" fill="#0f172a"/>
+<text x="161.77" y="195.53" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">F</text>
+<circle cx="132.89" cy="184.91" r="2.6" fill="#2563eb"/>
+<text x="124.89" y="196.91" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">S</text>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 210" width="230" height="210">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g font-family="serif" font-size="13" fill="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="40.00" y1="180.00" x2="40.00" y2="30.00" stroke="#111111" stroke-width="1.4"/>
+    <line x1="40.00" y1="30.00" x2="190.00" y2="30.00" stroke="#111111" stroke-width="1.4"/>
+    <line x1="190.00" y1="30.00" x2="190.00" y2="180.00" stroke="#111111" stroke-width="1.4"/>
+    <line x1="190.00" y1="180.00" x2="40.00" y2="180.00" stroke="#111111" stroke-width="1.4"/>
+    <line x1="40.00" y1="180.00" x2="101.83" y2="151.35" stroke="#111111" stroke-width="1.4"/>
+    <line x1="190.00" y1="30.00" x2="101.83" y2="151.35" stroke="#111111" stroke-width="1.4"/>
+    <line x1="190.00" y1="180.00" x2="101.83" y2="151.35" stroke="#111111" stroke-width="1.4"/>
+    <circle cx="40.00" cy="180.00" r="2" fill="#111111"/>
+    <text x="26.00" y="192.00" font-style="italic">A</text>
+    <circle cx="40.00" cy="30.00" r="2" fill="#111111"/>
+    <text x="26.00" y="26.00" font-style="italic">B</text>
+    <circle cx="190.00" cy="30.00" r="2" fill="#111111"/>
+    <text x="196.00" y="26.00" font-style="italic">C</text>
+    <circle cx="190.00" cy="180.00" r="2" fill="#111111"/>
+    <text x="196.00" y="192.00" font-style="italic">D</text>
+    <circle cx="101.83" cy="151.35" r="2" fill="#111111"/>
+    <text x="87.83" y="155.35" font-style="italic">E</text>
+    <text x="164.0" y="172.0" font-size="11">72°</text>
+    <text x="111.8" y="157.4" font-size="11">54°</text>
+
+  </g>
+</svg>
