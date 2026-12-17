@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="100%" style="max-width:420px;display:block;margin:0 auto;">
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .it{font-style:italic;}</style>
+
+  <line x1="20" y1="95" x2="340" y2="95" stroke="#1e293b" stroke-width="1.1"/>
+  <polyline points="60,95 30,68 42,32 100,18 205,22 280,48 310,95" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+  <circle cx="60" cy="95" r="2.2" fill="#dc2626"/>
+  <circle cx="30" cy="68" r="2.2" fill="#dc2626"/>
+  <circle cx="42" cy="32" r="2.2" fill="#dc2626"/>
+  <circle cx="100" cy="18" r="2.2" fill="#dc2626"/>
+  <circle cx="205" cy="22" r="2.2" fill="#dc2626"/>
+  <circle cx="280" cy="48" r="2.2" fill="#dc2626"/>
+  <circle cx="310" cy="95" r="2.2" fill="#dc2626"/>
+  <text x="55" y="114">A</text>
+  <text x="12" y="75">B</text>
+  <text x="25" y="32">C</text>
+  <text x="288" y="45">K</text>
+  <text x="305" y="114">L</text>
+
+</svg>

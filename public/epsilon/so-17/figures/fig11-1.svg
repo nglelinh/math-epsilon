@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <g transform="translate(210,130) rotate(18)">
+    <!-- Rectangle formed by extensions of BC, FE and perpendiculars (a) through A, (d) through D -->
+    <!-- Top line (BC): y = -75, Bottom line (FE): y = 75 -->
+    <!-- Left perp (a): x = -135, Right perp (d): x = 135 -->
+    <line x1="-145" y1="-75" x2="145" y2="-75" stroke="#1e3a8a" stroke-width="1.3"/>
+    <line x1="-145" y1="75" x2="145" y2="75" stroke="#1e3a8a" stroke-width="1.3"/>
+    <line x1="-135" y1="-85" x2="-135" y2="85" stroke="#1e3a8a" stroke-width="1.3"/>
+    <line x1="135" y1="-85" x2="135" y2="85" stroke="#1e3a8a" stroke-width="1.3"/>
+
+    <!-- Hexagon ABCDEF:
+         A(-135, 10), B(-70, -75), C(50, -75),
+         D(135, -10), E(70, 75), F(-50, 75)
+         Check parallel pairs:
+         AB: (65, -85), ED: (65, -85) -> AB || DE
+         BC: (120, 0), FE: (120, 0) -> BC || FE
+         CD: (85, 65), AF: (85, 65) -> CD || FA
+    -->
+    <polygon points="-135,10 -70,-75 50,-75 135,-10 70,75 -50,75"
+             fill="none" stroke="#1e3a8a" stroke-width="1.8"/>
+
+    <!-- Dashed segment BF -->
+    <line x1="-70" y1="-75" x2="-50" y2="75" stroke="#1e3a8a" stroke-width="1.4" stroke-dasharray="5,4"/>
+
+    <!-- Vertices -->
+    <circle cx="-135" cy="10" r="3.5" fill="#b91c1c"/>
+    <circle cx="-70" cy="-75" r="3.5" fill="#b91c1c"/>
+    <circle cx="50" cy="-75" r="3.5" fill="#b91c1c"/>
+    <circle cx="135" cy="-10" r="3.5" fill="#b91c1c"/>
+    <circle cx="70" cy="75" r="3.5" fill="#b91c1c"/>
+    <circle cx="-50" cy="75" r="3.5" fill="#b91c1c"/>
+  </g>
+
+  <!-- Labels in upright orientation -->
+  <!-- Rotated by 18 deg around (210,130):
+       cos 18 = 0.9511, sin 18 = 0.3090
+       A(-135, 10) -> (210 - 128.4 - 3.1, 130 - 41.7 + 9.5) = (78.5, 97.8)
+       B(-70, -75) -> (210 - 66.6 + 23.2, 130 - 21.6 - 71.3) = (166.6, 37.1)
+       C(50, -75)  -> (210 + 47.6 + 23.2, 130 + 15.5 - 71.3) = (280.8, 74.2)
+       D(135, -10) -> (210 + 128.4 + 3.1, 130 + 41.7 - 9.5) = (341.5, 162.2)
+       E(70, 75)   -> (210 + 66.6 - 23.2, 130 + 21.6 + 71.3) = (253.4, 222.9)
+       F(-50, 75)  -> (210 - 47.6 - 23.2, 130 - 15.5 + 71.3) = (139.2, 185.8)
+  -->
+  <text x="64" y="102" font-family="serif" font-size="14" font-style="italic" fill="#111827">A</text>
+  <text x="163" y="25" font-family="serif" font-size="14" font-style="italic" fill="#111827">B</text>
+  <text x="285" y="65" font-family="serif" font-size="14" font-style="italic" fill="#111827">C</text>
+  <text x="350" y="170" font-family="serif" font-size="14" font-style="italic" fill="#111827">D</text>
+  <text x="255" y="242" font-family="serif" font-size="14" font-style="italic" fill="#111827">E</text>
+  <text x="128" y="202" font-family="serif" font-size="14" font-style="italic" fill="#111827">F</text>
+</svg>

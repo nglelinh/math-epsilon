@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <rect width="340" height="210" fill="#ffffff"/>
+  <polygon points="60,175 280,175 60,25" fill="none" stroke="#222222" stroke-width="2"/>
+  <!-- Right angle mark -->
+  <rect x="60" y="157" width="18" height="18" fill="#cccccc" stroke="#222222" stroke-width="1.4"/>
+  <!-- Angle theta arc -->
+  <path d="M 248 175 A 32 32 0 0 1 255 157" fill="none" stroke="#222222" stroke-width="1.5"/>
+  <text x="236" y="166" font-family="serif" font-size="14" font-style="italic" fill="#222222">θ</text>
+  <!-- Side labels -->
+  <text x="45" y="102" font-family="serif" font-size="15" font-style="italic" fill="#222222">z</text>
+  <text x="170" y="196" text-anchor="middle" font-family="serif" font-size="15" fill="#222222">1</text>
+  <text x="180" y="92" font-family="serif" font-size="15" font-style="italic" fill="#222222" transform="rotate(34 180 92)">√(z² + 1)</text>
+</svg>

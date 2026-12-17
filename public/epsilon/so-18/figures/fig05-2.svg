@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="680" height="230">
+  <rect width="680" height="230" fill="#ffffff"/>
+  <!-- Left: Cách điện topo -->
+  <g transform="translate(30, 20)">
+    <line x1="60" y1="20" x2="60" y2="165" stroke="#222222" stroke-width="1.5"/>
+    <line x1="60" y1="165" x2="170" y2="165" stroke="#222222" stroke-width="1.5"/>
+    <path d="M 75 25 Q 115 95 155 25" fill="none" stroke="#993366" stroke-width="2"/>
+    <path d="M 75 160 Q 115 65 155 160 Z" fill="#e6a8c2" fill-opacity="0.7" stroke="#993366" stroke-width="2"/>
+    <!-- Edge state -->
+    <line x1="75" y1="105" x2="155" y2="55" stroke="#222222" stroke-width="2"/>
+    <circle cx="115" cy="80" r="3.5" fill="#d62728"/>
+    <line x1="65" y1="80" x2="165" y2="80" stroke="#1f77b4" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="115" y="45" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#222222">C = -1</text>
+    <text x="115" y="138" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#222222">C = 1</text>
+    <text x="172" y="84" font-family="sans-serif" font-size="10" fill="#1f77b4">Mức Fermi</text>
+    <text x="115" y="185" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1f4e78">CÁCH ĐIỆN TOPO</text>
+  </g>
+  <!-- Middle: Cách điện topo photon -->
+  <g transform="translate(230, 20)">
+    <line x1="50" y1="20" x2="50" y2="165" stroke="#222222" stroke-width="1.5"/>
+    <line x1="50" y1="165" x2="160" y2="165" stroke="#222222" stroke-width="1.5"/>
+    <path d="M 65 25 Q 105 95 145 25" fill="none" stroke="#993366" stroke-width="2"/>
+    <path d="M 65 160 Q 105 65 145 160" fill="none" stroke="#993366" stroke-width="2"/>
+    <!-- Edge state -->
+    <line x1="65" y1="105" x2="145" y2="55" stroke="#222222" stroke-width="2"/>
+    <circle cx="105" cy="80" r="3.5" fill="#d62728"/>
+    <text x="105" y="45" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#222222">C = -1</text>
+    <text x="105" y="138" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#222222">C = 1</text>
+    <text x="155" y="65" font-family="sans-serif" font-size="10" fill="#222222">Trạng thái năng lượng</text>
+    <text x="155" y="77" font-family="sans-serif" font-size="10" fill="#222222">cho phép trên biên</text>
+    <text x="105" y="185" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1f4e78">CÁCH ĐIỆN TOPO PHOTON</text>
+  </g>
+  <!-- Right: Real space correspondence -->
+  <g transform="translate(465, 25)">
+    <text x="95" y="12" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#222222">TƯƠNG TỰ TRONG KHÔNG GIAN THỰC</text>
+    <!-- Green trivial insulator -->
+    <ellipse cx="95" cy="105" rx="85" ry="38" fill="#a1d99b" stroke="#31a354" stroke-width="1.5"/>
+    <!-- Yellow topological insulator -->
+    <path d="M 55 85 L 135 85 L 125 120 L 45 120 Z" fill="#fed976" stroke="#d95f0e" stroke-width="2"/>
+    <text x="92" y="106" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#222222">Cách điện thể tích</text>
+    <!-- Edge conduction arrow -->
+    <path d="M 55 85 L 135 85" stroke="#d62728" stroke-width="2.5"/>
+    <polygon points="135,85 127,81 127,89" fill="#d62728"/>
+    <text x="45" y="65" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#222222">Cách điện topo</text>
+    <text x="145" y="65" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#d62728">Dẫn trên biên</text>
+    <text x="95" y="165" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#222222">Cách điện thông thường (C = 0)</text>
+    <text x="95" y="178" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#222222">bao quanh cách điện topo</text>
+  </g>
+</svg>

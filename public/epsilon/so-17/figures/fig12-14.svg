@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 195" width="280" height="195">
+  <rect width="280" height="195" fill="#ffffff"/>
+  <!-- A=(45,165), B=(235,165), C=(125,45) -->
+  <polygon points="45,165 235,165 125,45" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+  <!-- Line Delta through C=(125,45) with slope ~ -0.5: from (55,80) to (195,10) -->
+  <!-- Wait: in page-145, Delta goes from bottom-left (60,88) through H=(75,80), C=(125,45), K=(175,18) -->
+  <!-- Let's make H=(78,76), C=(132,48), K=(178,24) -->
+  <line x1="55" y1="88" x2="205" y2="10" stroke="#1e3a8a" stroke-width="1.4"/>
+  <line x1="45" y1="165" x2="78" y2="76" stroke="#1e3a8a" stroke-width="1.3"/>
+  <line x1="235" y1="165" x2="78" y2="76" stroke="#1e3a8a" stroke-width="1.3"/>
+  <line x1="235" y1="165" x2="178" y2="24" stroke="#1e3a8a" stroke-width="1.3"/>
+  <line x1="45" y1="165" x2="178" y2="24" stroke="#1e3a8a" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="45" cy="165" r="2.8" fill="#b91c1c"/>
+  <circle cx="235" cy="165" r="2.8" fill="#b91c1c"/>
+  <circle cx="132" cy="48" r="2.8" fill="#b91c1c"/>
+  <circle cx="78" cy="76" r="2.5" fill="#1e3a8a"/>
+  <circle cx="178" cy="24" r="2.5" fill="#1e3a8a"/>
+  <text x="38" y="182" font-family="serif" font-size="14" font-style="italic" fill="#111827">A</text>
+  <text x="235" y="182" font-family="serif" font-size="14" font-style="italic" fill="#111827">B</text>
+  <text x="122" y="38" font-family="serif" font-size="14" font-style="italic" fill="#111827">C</text>
+  <text x="64" y="70" font-family="serif" font-size="14" font-style="italic" fill="#111827">H</text>
+  <text x="172" y="17" font-family="serif" font-size="14" font-style="italic" fill="#111827">K</text>
+</svg>

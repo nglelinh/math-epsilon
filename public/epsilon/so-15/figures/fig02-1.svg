@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340">
+  <rect width="520" height="340" fill="#0f172a" rx="10"/>
+  <!-- Curved spacetime grid -->
+  <g fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.65">
+    <!-- Horizontal-ish grid lines dipping in center -->
+    <path d="M 40,70 Q 260,72 480,70"/>
+    <path d="M 40,100 Q 260,115 480,100"/>
+    <path d="M 40,130 Q 260,185 480,130"/>
+    <path d="M 40,160 Q 170,170 210,230 Q 260,305 310,230 Q 350,170 480,160"/>
+    <path d="M 40,190 Q 170,205 220,255 Q 260,305 300,255 Q 350,205 480,190"/>
+    <path d="M 40,220 Q 260,295 480,220"/>
+    <path d="M 40,250 Q 260,290 480,250"/>
+    <!-- Vertical-ish grid lines curving toward center -->
+    <path d="M 80,60 Q 95,160 80,260"/>
+    <path d="M 130,60 Q 155,165 130,265"/>
+    <path d="M 180,60 Q 210,180 180,275"/>
+    <path d="M 225,60 Q 235,200 230,285"/>
+    <path d="M 260,60 L 260,292"/>
+    <path d="M 295,60 Q 285,200 290,285"/>
+    <path d="M 340,60 Q 310,180 340,275"/>
+    <path d="M 390,60 Q 365,165 390,265"/>
+    <path d="M 440,60 Q 425,160 440,260"/>
+  </g>
+  <!-- Heavy mass sphere -->
+  <defs>
+    <radialGradient id="massGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="260" cy="148" r="46" fill="url(#massGrad)" stroke="#bfdbfe" stroke-width="1.5"/>
+  <!-- Small test particle / marble -->
+  <circle cx="170" cy="158" r="8" fill="#fbbf24" stroke="#fef3c7" stroke-width="1.2"/>
+  <path d="M 180,162 Q 198,172 210,182" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <polygon points="212,184 203,181 208,175" fill="#fbbf24"/>
+  <text x="260" y="320" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#e2e8f0">Không gian 2 chiều bị uốn cong quanh vật nặng</text>
+</svg>

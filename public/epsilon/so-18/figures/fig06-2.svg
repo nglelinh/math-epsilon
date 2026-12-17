@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <rect x="85" y="45" width="250" height="150" fill="none" stroke="#6c9c99" stroke-width="3"/>
+  <line x1="85" y1="45" x2="335" y2="195" stroke="#5b8cff" stroke-width="1.8"/>
+  <line x1="335" y1="45" x2="85" y2="195" stroke="#5b8cff" stroke-width="1.8"/>
+  <!-- Midpoint -->
+  <circle cx="210" cy="120" r="5" fill="#e07a5f"/>
+  <text x="210" y="85" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#e07a5f">Trung điểm</text>
+  <line x1="210" y1="90" x2="210" y2="112" stroke="#555555" stroke-width="1.2"/>
+  <polygon points="210,114 207,108 213,108" fill="#555555"/>
+  <!-- Vertices -->
+  <circle cx="85" cy="45" r="4.5" fill="#a855f7"/>
+  <circle cx="335" cy="45" r="4.5" fill="#a855f7"/>
+  <circle cx="335" cy="195" r="4.5" fill="#a855f7"/>
+  <circle cx="85" cy="195" r="4.5" fill="#a855f7"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#a855f7">
+    <text x="70" y="38">A</text>
+    <text x="342" y="38">B</text>
+    <text x="342" y="212">C</text>
+    <text x="70" y="212">D</text>
+  </g>
+  <text x="210" y="238" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#a855f7">AC = BD</text>
+</svg>

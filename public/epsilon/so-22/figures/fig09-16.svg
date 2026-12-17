@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-149.0 -59.4 306.6 190.9">
+<rect x="-149.0" y="-59.4" width="306.6" height="190.9" fill="#ffffff"/>
+<circle cx="-70.00" cy="0.00" r="55.00" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<polygon points="-19.71,1.33 -19.33,5.97 -18.66,10.36 -17.79,14.49 -16.77,18.39 -15.64,22.07 -14.42,25.54 -13.15,28.83 -11.83,31.96 -10.48,34.93 -9.11,37.77 -7.71,40.48 -6.30,43.09 -4.88,45.60 -3.45,48.03 -2.00,50.38 3.93,59.19 5.46,61.28 7.02,63.35 8.60,65.39 10.22,67.42 11.87,69.43 13.57,71.44 15.31,73.44 17.11,75.45 18.96,77.47 20.89,79.50 22.89,81.55 24.97,83.63 27.15,85.74 29.44,87.88 31.85,90.06 34.40,92.28 37.10,94.56 39.97,96.88 43.04,99.26 46.32,101.70 49.86,104.19 53.67,106.74 57.80,109.32 62.29,111.93 67.18,114.54 72.51,117.11 78.34,119.57 84.70,121.83 91.61,123.75 99.08,125.12 107.02,125.65 115.29,124.92 123.54,122.39 131.21,117.36 137.37,109.03 140.78,96.68 139.94,79.97 133.53,59.38 121.03,36.50 103.23,13.89 82.22,-5.78 60.64,-20.62 40.77,-30.02 -7.06,-29.28 -12.25,-24.54 -15.74,-19.34 -17.93,-13.99 -19.17,-8.69 -19.70,-3.57" fill="none" stroke="#0284c7" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-27.87,-35.35 -65.21,54.79 -117.63,27.50" fill="#dcfce7" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="30.00,-35.00 -65.21,54.79 -6.00,107.50" fill="#dbeafe" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="30.00,-35.00 85.00,55.00 27.79,83.44" fill="#dcfce7" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="-27.87,-35.35 85.00,55.00 133.56,-17.88" fill="#dbeafe" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="-117.63" y1="27.50" x2="27.79" y2="83.44" stroke="#1e3a8a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="-6.00" y1="107.50" x2="133.56" y2="-17.88" stroke="#1e3a8a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="-27.87" cy="-35.35" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-35.87" y="-43.35" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">A</text>
+<circle cx="-65.21" cy="54.79" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-75.21" y="60.79" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">B</text>
+<circle cx="30.00" cy="-35.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="36.00" y="-45.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">C</text>
+<circle cx="85.00" cy="55.00" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="93.00" y="65.00" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">D</text>
+<circle cx="-117.63" cy="27.50" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-127.63" y="33.50" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">A'</text>
+<circle cx="-6.00" cy="107.50" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="-14.00" y="117.50" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">B'</text>
+<circle cx="27.79" cy="83.44" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="33.79" y="93.44" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">C'</text>
+<circle cx="133.56" cy="-17.88" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="143.56" y="-23.88" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">D'</text>
+<circle cx="22.89" cy="81.55" r="2.3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+<text x="14.89" y="89.55" font-family="serif" font-style="italic" font-size="13" fill="#111" text-anchor="middle" dominant-baseline="central">M</text>
+<text x="-98.00" y="-20.00" font-family="serif" font-style="italic" font-size="12" fill="#111" text-anchor="middle" dominant-baseline="central">(O)</text>
+</svg>

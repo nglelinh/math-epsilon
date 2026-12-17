@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220">
+  <rect width="420" height="220" fill="#1e3a5f"/>
+  <!-- Perspective grid -->
+  <g stroke="#38bdf8" stroke-width="0.7" opacity="0.4">
+    <line x1="210" y1="110" x2="0" y2="0"/><line x1="210" y1="110" x2="420" y2="0"/>
+    <line x1="210" y1="110" x2="0" y2="220"/><line x1="210" y1="110" x2="420" y2="220"/>
+    <line x1="210" y1="110" x2="210" y2="0"/><line x1="210" y1="110" x2="210" y2="220"/>
+    <line x1="210" y1="110" x2="0" y2="110"/><line x1="210" y1="110" x2="420" y2="110"/>
+    <rect x="60" y="32" width="300" height="156" fill="none"/>
+    <rect x="120" y="63" width="180" height="94" fill="none"/>
+    <rect x="165" y="86" width="90" height="48" fill="none"/>
+  </g>
+  <!-- Background reflected balls -->
+  <circle cx="150" cy="110" r="8" fill="#eab308" opacity="0.8"/>
+  <circle cx="270" cy="110" r="8" fill="#ef4444" opacity="0.8"/>
+  <circle cx="178" cy="110" r="4" fill="#eab308" opacity="0.6"/>
+  <circle cx="242" cy="110" r="4" fill="#ef4444" opacity="0.6"/>
+  <!-- Three main balls -->
+  <circle cx="80" cy="110" r="28" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+  <circle cx="210" cy="110" r="24" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+  <circle cx="340" cy="110" r="28" fill="#dc2626" stroke="#991b1b" stroke-width="1.5"/>
+</svg>

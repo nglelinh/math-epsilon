@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="540" height="250">
+  <rect width="540" height="250" fill="#ffffff"/>
+  <text x="270" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2b2d83">Phương pháp 4 (6 lần xét nghiệm 1 lượt — Xét nghiệm 9 người)</text>
+  <!-- 9 people on top -->
+  <g transform="translate(150, 48)">
+    <circle cx="15" cy="0" r="7" fill="#ced4da"/><circle cx="45" cy="0" r="7" fill="#ced4da"/>
+    <circle cx="75" cy="0" r="7" fill="#ced4da"/><circle cx="105" cy="0" r="7" fill="#ced4da"/>
+    <circle cx="135" cy="0" r="7" fill="#e74c3c"/>
+    <circle cx="165" cy="0" r="7" fill="#ced4da"/><circle cx="195" cy="0" r="7" fill="#ced4da"/>
+    <circle cx="225" cy="0" r="7" fill="#ced4da"/><circle cx="255" cy="0" r="7" fill="#ced4da"/>
+  </g>
+  <!-- 6 test rows x 9 columns -->
+  <g transform="translate(150, 68)">
+    <rect x="0" y="0" width="270" height="162" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+    <g stroke="#dee2e6" stroke-width="1">
+      <line x1="30" y1="0" x2="30" y2="162"/><line x1="60" y1="0" x2="60" y2="162"/>
+      <line x1="90" y1="0" x2="90" y2="162"/><line x1="120" y1="0" x2="120" y2="162"/>
+      <line x1="150" y1="0" x2="150" y2="162"/><line x1="180" y1="0" x2="180" y2="162"/>
+      <line x1="210" y1="0" x2="210" y2="162"/><line x1="240" y1="0" x2="240" y2="162"/>
+      <line x1="0" y1="27" x2="270" y2="27"/><line x1="0" y1="54" x2="270" y2="54"/>
+      <line x1="0" y1="81" x2="270" y2="81"/><line x1="0" y1="108" x2="270" y2="108"/>
+      <line x1="0" y1="135" x2="270" y2="135"/>
+    </g>
+    <!-- Highlighted positive rows 2 and 6 -->
+    <rect x="0" y="27" width="270" height="27" fill="#fff3e0" fill-opacity="0.6" stroke="#e67e22" stroke-width="1.8"/>
+    <rect x="0" y="135" width="270" height="27" fill="#fff3e0" fill-opacity="0.6" stroke="#e67e22" stroke-width="1.8"/>
+    <!-- Dots in rows -->
+    <circle cx="15" cy="13.5" r="5" fill="#ced4da"/><circle cx="105" cy="13.5" r="5" fill="#ced4da"/><circle cx="195" cy="13.5" r="5" fill="#ced4da"/>
+    <circle cx="15" cy="40.5" r="5" fill="#ced4da"/><circle cx="135" cy="40.5" r="5.5" fill="#e74c3c"/><circle cx="225" cy="40.5" r="5" fill="#ced4da"/>
+    <circle cx="45" cy="67.5" r="5" fill="#ced4da"/><circle cx="105" cy="67.5" r="5" fill="#ced4da"/><circle cx="255" cy="67.5" r="5" fill="#ced4da"/>
+    <circle cx="45" cy="94.5" r="5" fill="#ced4da"/><circle cx="165" cy="94.5" r="5" fill="#ced4da"/><circle cx="195" cy="94.5" r="5" fill="#ced4da"/>
+    <circle cx="75" cy="121.5" r="5" fill="#ced4da"/><circle cx="225" cy="121.5" r="5" fill="#ced4da"/><circle cx="255" cy="121.5" r="5" fill="#ced4da"/>
+    <circle cx="75" cy="148.5" r="5" fill="#ced4da"/><circle cx="135" cy="148.5" r="5.5" fill="#e74c3c"/><circle cx="165" cy="148.5" r="5" fill="#ced4da"/>
+    <!-- Arrows -->
+    <polygon points="-8,40.5 -14,36 -14,45" fill="#e74c3c"/>
+    <polygon points="-8,148.5 -14,144 -14,153" fill="#e74c3c"/>
+    <text x="-20" y="44" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#e67e22">Dương tính</text>
+    <text x="-20" y="152" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#e67e22">Dương tính</text>
+  </g>
+</svg>

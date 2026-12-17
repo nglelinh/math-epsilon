@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" width="460" height="390">
+<rect width="460" height="390" fill="#ffffff"/>
+<clipPath id="c4"><rect width="460" height="390"/></clipPath>
+<g clip-path="url(#c4)">
+<line x1="175.00" y1="45.00" x2="120.00" y2="265.00" stroke="#222222" stroke-width="1.0"/>
+<line x1="120.00" y1="265.00" x2="335.00" y2="265.00" stroke="#222222" stroke-width="1.0"/>
+<line x1="335.00" y1="265.00" x2="175.00" y2="45.00" stroke="#222222" stroke-width="1.0"/>
+<line x1="175.00" y1="45.00" x2="227.50" y2="315.20" stroke="#222222" stroke-width="1.0"/>
+<line x1="227.50" y1="315.20" x2="96.75" y2="225.61" stroke="#222222" stroke-width="1.0"/>
+<line x1="227.50" y1="315.20" x2="358.25" y2="225.61" stroke="#222222" stroke-width="1.0"/>
+<line x1="120.00" y1="265.00" x2="96.75" y2="225.61" stroke="#222222" stroke-width="1.0"/>
+<line x1="335.00" y1="265.00" x2="358.25" y2="225.61" stroke="#222222" stroke-width="1.0"/>
+<line x1="96.75" y1="225.61" x2="358.25" y2="225.61" stroke="#222222" stroke-width="1.0"/>
+<circle cx="227.50" cy="175.00" r="140.20" fill="none" stroke="#222222" stroke-width="1.0"/>
+<circle cx="204.87" cy="198.73" r="66.27" fill="none" stroke="#222222" stroke-width="1.0"/>
+<circle cx="227.50" cy="315.20" r="158.49" fill="none" stroke="#222222" stroke-width="1.0"/>
+<circle cx="218.10" cy="151.73" r="115.10" fill="none" stroke="#222222" stroke-width="1.0"/>
+<circle cx="175.00" cy="45.00" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="165.00" y="41.00" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">A</text>
+<circle cx="120.00" cy="265.00" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="110.00" y="279.00" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">B</text>
+<circle cx="335.00" cy="265.00" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="345.00" y="279.00" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">C</text>
+<circle cx="227.50" cy="175.00" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="217.50" y="169.00" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">O</text>
+<circle cx="204.87" cy="198.73" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="214.87" y="204.73" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">I</text>
+<circle cx="258.46" cy="159.76" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="268.46" y="153.76" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">P</text>
+<circle cx="140.58" cy="182.66" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="130.58" y="176.66" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">Q</text>
+<circle cx="306.35" cy="225.61" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="306.35" y="217.61" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">E</text>
+<circle cx="129.85" cy="225.61" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="121.85" y="239.61" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">F</text>
+<circle cx="358.25" cy="225.61" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="370.25" y="221.61" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">M</text>
+<circle cx="96.75" cy="225.61" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="84.75" y="221.61" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">N</text>
+<circle cx="227.50" cy="315.20" r="2.3" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="227.50" y="331.20" font-family="serif" font-style="italic" font-size="14" fill="#111111" text-anchor="middle">K</text>
+</g>
+</svg>

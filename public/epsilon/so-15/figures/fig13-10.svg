@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 5 205 130" width="100%" style="max-width:460px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; }
+    .pt { fill: #111; }
+    .pt-w { fill: #fff; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #111; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #222; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circ-dash { stroke: #333; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <circle cx="80.0" cy="70.0" r="30.0" class="circ"/>
+  <circle cx="170.0" cy="70.0" r="60.0" class="circ"/>
+  <line x1="80.0" y1="70.0" x2="170.0" y2="70.0" class="ln"/>
+  <circle cx="80.0" cy="70.0" r="2.0" class="pt"/>
+  <circle cx="110.0" cy="70.0" r="2.0" class="pt"/>
+  <circle cx="170.0" cy="70.0" r="2.0" class="pt"/>
+  <text x="72.0" y="84.0" class="lbl">A</text>
+  <text x="90.0" y="65.0" class="lbl">1/2</text>
+  <text x="138.0" y="65.0" class="lbl">1</text>
+  <text x="166.0" y="84.0" class="lbl">B</text>
+</svg>

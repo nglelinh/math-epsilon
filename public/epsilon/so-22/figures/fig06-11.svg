@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" width="520" height="150">
+  <rect width="520" height="150" fill="#ffffff"/>
+  <polygon points="69.0,51.0 133.0,51.0 133.0,115.0 69.0,115.0" fill="#fed7aa" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="35.0,81.0 69.0,81.0 69.0,115.0 35.0,115.0" fill="#fdba74" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="194.0,51.0 258.0,51.0 258.0,115.0 194.0,115.0" fill="#fed7aa" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="160.0,81.0 194.0,81.0 194.0,115.0 160.0,115.0" fill="#fdba74" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="202.6,147.0 258.0,115.0 170.6,91.6" fill="#fb923c" fill-opacity="0.5" stroke="#c2410c" stroke-width="1.2"/>
+  <polygon points="319.0,51.0 383.0,51.0 383.0,115.0 319.0,115.0" fill="#fed7aa" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="285.0,81.0 319.0,81.0 319.0,115.0 285.0,115.0" fill="#fdba74" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="351.0,170.4 383.0,115.0 295.6,138.4" fill="#fb923c" fill-opacity="0.5" stroke="#c2410c" stroke-width="1.2"/>
+  <polygon points="444.0,51.0 508.0,51.0 508.0,115.0 444.0,115.0" fill="#fed7aa" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="410.0,81.0 444.0,81.0 444.0,115.0 410.0,115.0" fill="#fdba74" fill-opacity="0.6" stroke="#9a3412" stroke-width="1.2"/>
+  <polygon points="508.0,179.0 508.0,115.0 444.0,179.0" fill="#fb923c" fill-opacity="0.5" stroke="#c2410c" stroke-width="1.2"/>
+  <text x="260" y="140" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình 11: Chứng minh Thabit Ibn Qurra (a² + b² = c²)</text>
+
+</svg>

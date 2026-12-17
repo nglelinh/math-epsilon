@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 165" width="450" height="165" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="450" height="165" fill="#ffffff"/>
+<g transform="translate(30,25)">
+<polygon points="20,70 55,85 58,125" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 58,125" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="20,70 55,85 58,20" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 58,20" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="20,70 42,50 58,20" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="95,75 85,52 58,20" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.4"/>
+<text x="64" y="20" font-size="12" font-style="italic" fill="#dc2626">O</text>
+<circle cx="58" cy="20" r="2.5" fill="#dc2626"/>
+</g>
+<g transform="translate(170,25)">
+<polygon points="20,70 55,85 58,125" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 58,125" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="20,70 55,85 42,50" fill="#dbeafe" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 85,52" fill="#eff6ff" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 42,50 85,52" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.4"/>
+<g transform="translate(0,-22)">
+<polygon points="20,58 55,70 42,40" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="20,58 55,70 58,15" fill="#fde68a" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="55,70 95,60 58,15" fill="#fef9c3" stroke="#1e293b" stroke-width="1.2"/>
+</g>
+</g>
+<g transform="translate(310,25)">
+<polygon points="20,70 55,85 58,125" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 58,125" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="20,70 55,85 42,50" fill="#dbeafe" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 95,75 85,52" fill="#eff6ff" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="55,85 42,50 85,52" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.4"/>
+</g>
+</svg>

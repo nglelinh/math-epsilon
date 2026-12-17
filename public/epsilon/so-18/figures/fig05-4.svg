@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+  <rect width="600" height="280" fill="#ffffff"/>
+  <!-- Tilted 2D topological insulator slab -->
+  <polygon points="150,80 480,80 540,210 90,210" fill="#3a3d42" stroke="#111111" stroke-width="1.5"/>
+  <!-- Magnetic field arrow B -->
+  <line x1="315" y1="120" x2="315" y2="35" stroke="#8e44ad" stroke-width="6"/>
+  <polygon points="315,22 305,40 325,40" fill="#8e44ad"/>
+  <text x="300" y="38" text-anchor="end" font-family="sans-serif" font-size="11" font-weight="bold" fill="#5b2c6f">Chiều từ trường (B)</text>
+  <!-- Closed bulk cyclotron orbits -->
+  <g fill="none" stroke="#85c1e9" stroke-width="2">
+    <ellipse cx="220" cy="115" rx="22" ry="12"/>
+    <ellipse cx="285" cy="115" rx="22" ry="12"/>
+    <ellipse cx="355" cy="115" rx="22" ry="12"/>
+    <ellipse cx="420" cy="115" rx="22" ry="12"/>
+    <ellipse cx="195" cy="152" rx="25" ry="14"/>
+    <ellipse cx="270" cy="152" rx="25" ry="14"/>
+    <ellipse cx="350" cy="152" rx="25" ry="14"/>
+    <ellipse cx="430" cy="152" rx="25" ry="14"/>
+  </g>
+  <!-- Edge skipping orbits (red) -->
+  <path d="M 110 198 Q 145 170 180 198 Q 215 170 250 198 Q 285 170 320 198 Q 355 170 390 198 Q 425 170 460 198 Q 495 170 520 198"
+        fill="none" stroke="#e74c3c" stroke-width="2.5"/>
+  <!-- Direction of edge current -->
+  <line x1="120" y1="225" x2="210" y2="238" stroke="#e74c3c" stroke-width="3"/>
+  <polygon points="218,239 205,232 204,242" fill="#e74c3c"/>
+  <text x="145" y="255" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#222222">Chiều chuyển động các electron ở biên</text>
+  <!-- Annotations -->
+  <text x="355" y="55" font-family="sans-serif" font-size="11" fill="#222222">Các electron có quỹ đạo kín</text>
+  <text x="355" y="69" font-family="sans-serif" font-size="11" fill="#222222">không đóng góp vào dòng điện</text>
+  <text x="410" y="235" font-family="sans-serif" font-size="11" fill="#222222">Các electron ở biên có quỹ đạo hở</text>
+  <text x="410" y="249" font-family="sans-serif" font-size="11" fill="#222222">và đóng góp vào dòng điện</text>
+</svg>

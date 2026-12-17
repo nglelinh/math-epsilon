@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="560" height="440" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="13" text-anchor="middle" fill="#0f172a">
+    <!-- Bắt đầu -->
+    <ellipse cx="140" cy="30" rx="60" ry="18" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="34" font-weight="600">Bắt đầu</text>
+    <line x1="140" y1="48" x2="140" y2="70" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <!-- Nhập a, b -->
+    <polygon points="95,72 205,72 185,108 75,108" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="94">Nhập a, b</text>
+    <line x1="140" y1="108" x2="140" y2="128" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <!-- a <> 0 -->
+    <polygon points="140,130 205,155 140,180 75,155" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="159">a ≠ 0</text>
+
+    <!-- Đúng branch -->
+    <line x1="140" y1="180" x2="140" y2="210" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="115" y="198" font-size="12">Đúng</text>
+
+    <rect x="85" y="212" width="110" height="36" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="234">x = -b/a</text>
+    <line x1="140" y1="248" x2="140" y2="282" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+
+    <path d="M 85 284 L 195 284 L 195 322 Q 167 315 140 322 Q 113 329 85 322 Z" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="307">In nghiệm x</text>
+
+    <!-- Sai branch to b = 0 -->
+    <polyline points="205,155 315,155 315,182" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="255" y="148" font-size="12">Sai</text>
+
+    <!-- b = 0 -->
+    <polygon points="315,184 375,209 315,234 255,209" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="315" y="213">b = 0</text>
+
+    <!-- Đúng branch from b=0 -->
+    <line x1="315" y1="234" x2="315" y2="282" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="290" y="262" font-size="12">Đúng</text>
+
+    <path d="M 250 284 L 380 284 L 380 322 Q 347 315 315 322 Q 283 329 250 322 Z" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="315" y="302">Phương trình có</text>
+    <text x="315" y="316">vô số nghiệm</text>
+
+    <!-- Sai branch from b=0 -->
+    <polyline points="375,209 470,209 470,282" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+    <text x="422" y="202" font-size="12">Sai</text>
+
+    <path d="M 410 284 L 530 284 L 530 322 Q 500 315 470 322 Q 440 329 410 322 Z" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="470" y="302">Phương trình</text>
+    <text x="470" y="316">vô nghiệm</text>
+
+    <!-- Merge lines to Kết thúc -->
+    <line x1="140" y1="322" x2="140" y2="392" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+    <polyline points="315,322 315,365 140,365" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <polyline points="470,322 470,365 315,365" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+    <!-- Kết thúc -->
+    <ellipse cx="140" cy="412" rx="60" ry="18" fill="#93c5fd" stroke="#64748b" stroke-width="1"/>
+    <text x="140" y="416" font-weight="600">Kết thúc</text>
+  </g>
+</svg>

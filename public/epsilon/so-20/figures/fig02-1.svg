@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="100%">
+  <style>
+    .title { font-family: Georgia, serif; font-size: 16px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; }
+    .hdr { font-family: system-ui, sans-serif; font-size: 13px; font-weight: bold; fill: #222; text-anchor: middle; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; fill: #c62828; text-anchor: middle; }
+    .alg { font-family: Georgia, serif; font-size: 11px; fill: #333; }
+    .wave { fill: none; stroke: #c62828; stroke-width: 2; }
+    .axis { stroke: #333; stroke-width: 1.2; }
+    .node { fill: #222; }
+    .arrow { stroke: #222; stroke-width: 1.6; fill: none; }
+  </style>
+  <defs>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#222"/>
+    </marker>
+  </defs>
+
+  <text x="330" y="24" class="title">Lowest Three Natural Frequencies of a Guitar String</text>
+
+  <!-- 1st Harmonic -->
+  <text x="115" y="54" class="hdr">1st Harmonic</text>
+  <line x1="40" y1="78" x2="190" y2="78" class="axis"/>
+  <path d="M 40 78 Q 115 56 190 78 Q 115 100 40 78" class="wave"/>
+  <circle cx="40" cy="78" r="3" class="node"/>
+  <circle cx="190" cy="78" r="3" class="node"/>
+  <text x="115" y="132" class="lbl">L = (1/2) λ</text>
+  <line x1="115" y1="145" x2="115" y2="215" class="arrow" marker-end="url(#ah)"/>
+  <text x="121" y="185" class="alg">algebra</text>
+  <text x="115" y="244" class="lbl">λ = (2/1) L</text>
+
+  <!-- 2nd Harmonic -->
+  <text x="330" y="54" class="hdr">2nd Harmonic</text>
+  <line x1="255" y1="78" x2="405" y2="78" class="axis"/>
+  <path d="M 255 78 Q 292.5 56 330 78 Q 367.5 100 405 78" class="wave"/>
+  <path d="M 255 78 Q 292.5 100 330 78 Q 367.5 56 405 78" class="wave"/>
+  <circle cx="255" cy="78" r="3" class="node"/>
+  <circle cx="330" cy="78" r="3" class="node"/>
+  <circle cx="405" cy="78" r="3" class="node"/>
+  <text x="330" y="132" class="lbl">L = (2/2) λ</text>
+  <line x1="330" y1="145" x2="330" y2="215" class="arrow" marker-end="url(#ah)"/>
+  <text x="336" y="185" class="alg">algebra</text>
+  <text x="330" y="244" class="lbl">λ = (2/2) L</text>
+
+  <!-- 3rd Harmonic -->
+  <text x="545" y="54" class="hdr">3rd Harmonic</text>
+  <line x1="470" y1="78" x2="620" y2="78" class="axis"/>
+  <path d="M 470 78 Q 495 56 520 78 Q 545 100 570 78 Q 595 56 620 78" class="wave"/>
+  <path d="M 470 78 Q 495 100 520 78 Q 545 56 570 78 Q 595 100 620 78" class="wave"/>
+  <circle cx="470" cy="78" r="3" class="node"/>
+  <circle cx="520" cy="78" r="3" class="node"/>
+  <circle cx="570" cy="78" r="3" class="node"/>
+  <circle cx="620" cy="78" r="3" class="node"/>
+  <text x="545" y="132" class="lbl">L = (3/2) λ</text>
+  <line x1="545" y1="145" x2="545" y2="215" class="arrow" marker-end="url(#ah)"/>
+  <text x="551" y="185" class="alg">algebra</text>
+  <text x="545" y="244" class="lbl">λ = (2/3) L</text>
+</svg>

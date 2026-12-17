@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 25 230 175" width="100%" style="max-width:460px;display:block;margin:auto;">
+  <style>
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 12px; fill: #111; }
+    .pt { fill: #111; }
+    .pt-w { fill: #fff; stroke: #111; stroke-width: 1; }
+    .ln { stroke: #111; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #222; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circ-dash { stroke: #333; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <circle cx="130.9" cy="96.3" r="28.6" class="circ"/>
+  <circle cx="109.8" cy="148.4" r="27.6" class="circ"/>
+  <circle cx="171.1" cy="143.9" r="33.8" class="circ"/>
+  <line x1="120.0" y1="45.0" x2="70.0" y2="175.0" class="ln"/>
+  <line x1="70.0" y1="175.0" x2="255.0" y2="180.0" class="ln"/>
+  <line x1="255.0" y1="180.0" x2="120.0" y2="45.0" class="ln"/>
+  <circle cx="120.0" cy="45.0" r="2.0" class="pt"/>
+  <circle cx="70.0" cy="175.0" r="2.0" class="pt"/>
+  <circle cx="255.0" cy="180.0" r="2.0" class="pt"/>
+  <text x="116.0" y="39.0" class="lbl">A</text>
+  <text x="62.0" y="189.0" class="lbl">B</text>
+  <text x="259.0" y="190.0" class="lbl">C</text>
+  <text x="127.9" y="90.3" class="lbl">α</text>
+  <text x="101.8" y="144.4" class="lbl">β</text>
+  <text x="175.1" y="137.9" class="lbl">γ</text>
+</svg>

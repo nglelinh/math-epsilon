@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <defs>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6baed6" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#9e9ac8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#c51b8a" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="topRim" cx="50%" cy="50%" r="50%">
+      <stop offset="40%" stop-color="#4292c6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c6dbef" stop-opacity="0.85"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="320" fill="#ffffff"/>
+  <!-- Outer rim ellipse (2D cross section of Newton potential) -->
+  <ellipse cx="300" cy="115" rx="235" ry="72" fill="url(#topRim)" stroke="#2171b5" stroke-width="1.5"/>
+  <!-- Potential well funnel -->
+  <path d="M 65 115 C 145 118, 225 145, 255 215 C 275 262, 288 282, 300 282 C 312 282, 325 262, 345 215 C 375 145, 455 118, 535 115"
+        fill="url(#potGrad)" stroke="#1f4e78" stroke-width="1.5"/>
+  <!-- Inner contour ellipses -->
+  <ellipse cx="300" cy="115" rx="185" ry="54" fill="none" stroke="#4292c6" stroke-width="0.9" stroke-opacity="0.7"/>
+  <ellipse cx="300" cy="122" rx="135" ry="38" fill="none" stroke="#4292c6" stroke-width="0.9" stroke-opacity="0.7"/>
+  <ellipse cx="300" cy="142" rx="88" ry="24" fill="none" stroke="#54278f" stroke-width="0.9" stroke-opacity="0.65"/>
+  <ellipse cx="300" cy="182" rx="55" ry="15" fill="none" stroke="#7a0177" stroke-width="0.9" stroke-opacity="0.65"/>
+  <ellipse cx="300" cy="232" rx="33" ry="9" fill="none" stroke="#7a0177" stroke-width="0.9" stroke-opacity="0.65"/>
+  <!-- Radial grid lines -->
+  <path d="M 300 43 C 300 115, 300 210, 300 282" stroke="#3182bd" stroke-width="0.8" stroke-opacity="0.5" fill="none"/>
+  <path d="M 135 64 C 195 95, 255 155, 285 276" stroke="#3182bd" stroke-width="0.8" stroke-opacity="0.5" fill="none"/>
+  <path d="M 465 64 C 405 95, 345 155, 315 276" stroke="#3182bd" stroke-width="0.8" stroke-opacity="0.5" fill="none"/>
+  <path d="M 135 166 C 195 148, 255 175, 285 278" stroke="#3182bd" stroke-width="0.8" stroke-opacity="0.5" fill="none"/>
+  <path d="M 465 166 C 405 148, 345 175, 315 278" stroke="#3182bd" stroke-width="0.8" stroke-opacity="0.5" fill="none"/>
+  <!-- Label -->
+  <text x="300" y="305" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Lát cắt 2 chiều của thế năng Newton V(x) với Ω là quả cầu trong ℝ³</text>
+</svg>

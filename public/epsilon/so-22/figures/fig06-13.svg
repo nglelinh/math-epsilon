@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 142" width="520" height="142">
+  <rect width="520" height="142" fill="#ffffff"/>
+  <polygon points="35.0,75.0 55.0,55.0 75.0,75.0 55.0,95.0" fill="#f87171" fill-opacity="0.7" stroke="#991b1b" stroke-width="1.2"/>
+  <polygon points="75.0,75.0 110.0,40.0 145.0,75.0 110.0,110.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1e40af" stroke-width="1.2"/>
+  <polygon points="205.0,75.0 225.0,55.0 245.0,75.0 225.0,95.0" fill="#f87171" fill-opacity="0.7" stroke="#991b1b" stroke-width="1.2"/>
+  <polygon points="245.0,75.0 280.0,40.0 315.0,75.0 280.0,110.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1e40af" stroke-width="1.2"/>
+  <polygon points="375.0,75.0 395.0,55.0 415.0,75.0 395.0,95.0" fill="#f87171" fill-opacity="0.7" stroke="#991b1b" stroke-width="1.2"/>
+  <polygon points="415.0,75.0 450.0,40.0 485.0,75.0 450.0,110.0" fill="#60a5fa" fill-opacity="0.7" stroke="#1e40af" stroke-width="1.2"/>
+  <text x="260" y="132" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hình 13 (4.3a, 4.3b, 4.3c)</text>
+
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <g transform="translate(50,20)">
+    <!-- Outer cube -->
+    <polygon points="110,10 210,55 210,155 110,195 10,155 10,55" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+    <!-- Inner mirror reflections -->
+    <polygon points="110,30 180,62 180,140 110,170 40,140 40,62" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+    <polygon points="110,50 155,72 155,125 110,145 65,125 65,72" fill="#020617" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="10" y1="55" x2="110" y2="100" stroke="#475569" stroke-width="1.5"/>
+    <line x1="210" y1="55" x2="110" y2="100" stroke="#475569" stroke-width="1.5"/>
+    <line x1="110" y1="195" x2="110" y2="100" stroke="#475569" stroke-width="1.5"/>
+    <!-- Glowing points -->
+    <circle cx="95" cy="95" r="4" fill="#facc15"/>
+    <circle cx="130" cy="85" r="4" fill="#38bdf8"/>
+    <circle cx="112" cy="115" r="4" fill="#f87171"/>
+    <circle cx="75" cy="82" r="2.5" fill="#facc15" opacity="0.7"/>
+    <circle cx="148" cy="105" r="2.5" fill="#38bdf8" opacity="0.7"/>
+    <circle cx="110" cy="65" r="2" fill="#f87171" opacity="0.6"/>
+  </g>
+</svg>

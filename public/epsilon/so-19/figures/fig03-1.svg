@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#0f172a" rx="8"/>
+  <!-- Legend Left -->
+  <text x="24" y="34" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">Fermion (Hạt vật chất)</text>
+  <circle cx="32" cy="54" r="6" fill="#0ea5e9"/>
+  <text x="46" y="59" fill="#e2e8f0" font-family="sans-serif" font-size="12">Quark</text>
+  <circle cx="32" cy="76" r="6" fill="#0284c7"/>
+  <text x="46" y="81" fill="#e2e8f0" font-family="sans-serif" font-size="12">Lepton</text>
+  <!-- Legend Right -->
+  <text x="616" y="34" text-anchor="end" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">Boson (Hạt trao đổi)</text>
+  <circle cx="608" cy="54" r="6" fill="#881337"/>
+  <text x="594" y="59" text-anchor="end" fill="#e2e8f0" font-family="sans-serif" font-size="12">Boson tương tác</text>
+  <circle cx="608" cy="76" r="6" fill="#52525b"/>
+  <text x="594" y="81" text-anchor="end" fill="#e2e8f0" font-family="sans-serif" font-size="12">Boson Higgs</text>
+
+  <!-- Outer Ring (12 sectors of 30 deg each, center 320, 225, R_out=175, R_mid=105, R_in=42) -->
+  <!-- Quarks (top 6 sectors: -180 to 0 deg, i.e., u, c, t, d, s, b) -->
+  <!-- Sector helper: angle 0 is right (3 o'clock), -90 is top (12 o'clock) -->
+  <!-- Using 12 sectors starting at -90: -->
+  <!-- Top-left 3: t (-120 to -90), c (-150 to -120), u (-180 to -150) -->
+  <!-- Top-right 3: d (-90 to -60), s (-60 to -30), b (-30 to 0) -->
+  <!-- Bottom-right 3: nu_e (0 to 30), nu_mu (30 to 60), nu_tau (60 to 90) -->
+  <!-- Bottom-left 3: e (90 to 120), mu (120 to 150), tau (150 to 180) -->
+  <g stroke="#0f172a" stroke-width="2">
+    <!-- Quarks (cyan #0ea5e9) -->
+    <path d="M 320,225 L 267.5,134.1 A 105,105 0 0,1 320,120 L 320,50 A 175,175 0 0,0 232.5,73.4 Z" fill="#0ea5e9"/>
+    <path d="M 320,225 L 229.1,172.5 A 105,105 0 0,1 267.5,134.1 L 232.5,73.4 A 175,175 0 0,0 168.4,137.5 Z" fill="#0ea5e9"/>
+    <path d="M 320,225 L 215,225 A 105,105 0 0,1 229.1,172.5 L 168.4,137.5 A 175,175 0 0,0 145,225 Z" fill="#0ea5e9"/>
+    <path d="M 320,225 L 320,120 A 105,105 0 0,1 372.5,134.1 L 407.5,73.4 A 175,175 0 0,0 320,50 Z" fill="#0ea5e9"/>
+    <path d="M 320,225 L 372.5,134.1 A 105,105 0 0,1 410.9,172.5 L 471.6,137.5 A 175,175 0 0,0 407.5,73.4 Z" fill="#0ea5e9"/>
+    <path d="M 320,225 L 410.9,172.5 A 105,105 0 0,1 425,225 L 495,225 A 175,175 0 0,0 471.6,137.5 Z" fill="#0ea5e9"/>
+
+    <!-- Leptons (blue #0284c7) -->
+    <path d="M 320,225 L 425,225 A 105,105 0 0,1 410.9,277.5 L 471.6,312.5 A 175,175 0 0,0 495,225 Z" fill="#0284c7"/>
+    <path d="M 320,225 L 410.9,277.5 A 105,105 0 0,1 372.5,315.9 L 407.5,376.6 A 175,175 0 0,0 471.6,312.5 Z" fill="#0284c7"/>
+    <path d="M 320,225 L 372.5,315.9 A 105,105 0 0,1 320,330 L 320,400 A 175,175 0 0,0 407.5,376.6 Z" fill="#0284c7"/>
+    <path d="M 320,225 L 320,330 A 105,105 0 0,1 267.5,315.9 L 232.5,376.6 A 175,175 0 0,0 320,400 Z" fill="#0284c7"/>
+    <path d="M 320,225 L 267.5,315.9 A 105,105 0 0,1 229.1,277.5 L 168.4,312.5 A 175,175 0 0,0 232.5,376.6 Z" fill="#0284c7"/>
+    <path d="M 320,225 L 229.1,277.5 A 105,105 0 0,1 215,225 L 145,225 A 175,175 0 0,0 168.4,312.5 Z" fill="#0284c7"/>
+
+    <!-- Inner Bosons (4 quadrants of ring R=42 to R=105) -->
+    <!-- Top-left: gamma (Photon) -->
+    <path d="M 320,225 L 215,225 A 105,105 0 0,1 320,120 Z" fill="#881337"/>
+    <!-- Top-right: g (Gluon) -->
+    <path d="M 320,225 L 320,120 A 105,105 0 0,1 425,225 Z" fill="#881337"/>
+    <!-- Bottom-right: Z -->
+    <path d="M 320,225 L 425,225 A 105,105 0 0,1 320,330 Z" fill="#881337"/>
+    <!-- Bottom-left: W -->
+    <path d="M 320,225 L 320,330 A 105,105 0 0,1 215,225 Z" fill="#881337"/>
+
+    <!-- Center Higgs -->
+    <circle cx="320" cy="225" r="40" fill="#52525b"/>
+  </g>
+
+  <!-- Labels -->
+  <g fill="#ffffff" font-family="sans-serif" text-anchor="middle">
+    <!-- Outer ring labels (radius ~140) -->
+    <!-- t: -105 deg -->
+    <text x="284" y="86" font-size="22" font-weight="bold">t</text>
+    <text x="284" y="102" font-size="9">Top Quark</text>
+    <!-- c: -135 deg -->
+    <text x="221" y="122" font-size="22" font-weight="bold">c</text>
+    <text x="221" y="138" font-size="9">Charm Quark</text>
+    <!-- u: -165 deg -->
+    <text x="184" y="185" font-size="22" font-weight="bold">u</text>
+    <text x="184" y="201" font-size="9">Up Quark</text>
+
+    <!-- d: -75 deg -->
+    <text x="356" y="86" font-size="22" font-weight="bold">d</text>
+    <text x="356" y="102" font-size="9">Down Quark</text>
+    <!-- s: -45 deg -->
+    <text x="419" y="122" font-size="22" font-weight="bold">s</text>
+    <text x="419" y="138" font-size="9">Strange Quark</text>
+    <!-- b: -15 deg -->
+    <text x="456" y="185" font-size="22" font-weight="bold">b</text>
+    <text x="456" y="201" font-size="9">Bottom Quark</text>
+
+    <!-- nu_e: 15 deg -->
+    <text x="456" y="258" font-size="20" font-weight="bold">ν<tspan dy="4" font-size="13">e</tspan></text>
+    <text x="456" y="276" font-size="8.5">Electron-Neutrino</text>
+    <!-- nu_mu: 45 deg -->
+    <text x="419" y="320" font-size="20" font-weight="bold">ν<tspan dy="4" font-size="13">μ</tspan></text>
+    <text x="419" y="338" font-size="8.5">Muon-Neutrino</text>
+    <!-- nu_tau: 75 deg -->
+    <text x="356" y="356" font-size="20" font-weight="bold">ν<tspan dy="4" font-size="13">τ</tspan></text>
+    <text x="356" y="374" font-size="8.5">Tau-Neutrino</text>
+
+    <!-- e: 105 deg -->
+    <text x="284" y="358" font-size="22" font-weight="bold">e</text>
+    <text x="284" y="374" font-size="9">Electron</text>
+    <!-- mu: 135 deg -->
+    <text x="221" y="322" font-size="22" font-weight="bold">μ</text>
+    <text x="221" y="338" font-size="9">Muon</text>
+    <!-- tau: 165 deg -->
+    <text x="184" y="258" font-size="22" font-weight="bold">τ</text>
+    <text x="184" y="274" font-size="9">Tau</text>
+
+    <!-- Inner Bosons -->
+    <text x="272" y="176" font-size="22" font-weight="bold">γ</text>
+    <text x="272" y="192" font-size="10">Photon</text>
+
+    <text x="368" y="176" font-size="22" font-weight="bold">g</text>
+    <text x="368" y="192" font-size="10">Gluon</text>
+
+    <text x="368" y="274" font-size="22" font-weight="bold">Z</text>
+    <text x="368" y="290" font-size="10">Z-Boson</text>
+
+    <text x="272" y="274" font-size="22" font-weight="bold">W</text>
+    <text x="272" y="290" font-size="10">W-Boson</text>
+
+    <!-- Higgs -->
+    <text x="320" y="226" font-size="24" font-weight="bold">H</text>
+    <text x="320" y="242" font-size="9.5">Higgs-Boson</text>
+  </g>
+</svg>

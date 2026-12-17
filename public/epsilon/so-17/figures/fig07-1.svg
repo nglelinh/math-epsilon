@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170">
+  <rect width="420" height="170" fill="#ffffff"/>
+  <defs>
+    <marker id="arrR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <!-- Pair 1 oval -->
+  <ellipse cx="105" cy="85" rx="85" ry="65" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <!-- Pair 2 oval -->
+  <ellipse cx="315" cy="85" rx="85" ry="65" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <!-- Boy 1 (B1) -->
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <circle cx="70" cy="52" r="14" fill="#ffffff"/>
+    <line x1="70" y1="66" x2="70" y2="108"/>
+    <line x1="52" y1="82" x2="88" y2="82"/>
+    <line x1="70" y1="108" x2="56" y2="132"/>
+    <line x1="70" y1="108" x2="84" y2="132"/>
+  </g>
+  <text x="70" y="57" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">B₁</text>
+  <!-- Girl 1 (G1) -->
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <circle cx="135" cy="52" r="14" fill="#ffffff"/>
+    <line x1="135" y1="66" x2="135" y2="86"/>
+    <polygon points="135,86 116,118 154,118" fill="#ffffff"/>
+    <line x1="118" y1="80" x2="152" y2="80"/>
+    <line x1="126" y1="118" x2="126" y2="134"/>
+    <line x1="144" y1="118" x2="144" y2="134"/>
+  </g>
+  <text x="135" y="57" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">G₁</text>
+  <!-- Boy 2 (B2) -->
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <circle cx="285" cy="52" r="14" fill="#ffffff"/>
+    <line x1="285" y1="66" x2="285" y2="108"/>
+    <line x1="267" y1="82" x2="303" y2="82"/>
+    <line x1="285" y1="108" x2="271" y2="132"/>
+    <line x1="285" y1="108" x2="299" y2="132"/>
+  </g>
+  <text x="285" y="57" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">B₂</text>
+  <!-- Girl 2 (G2) -->
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <circle cx="350" cy="52" r="14" fill="#ffffff"/>
+    <line x1="350" y1="66" x2="350" y2="86"/>
+    <polygon points="350,86 331,118 369,118" fill="#ffffff"/>
+    <line x1="333" y1="80" x2="367" y2="80"/>
+    <line x1="341" y1="118" x2="341" y2="134"/>
+    <line x1="359" y1="118" x2="359" y2="134"/>
+  </g>
+  <text x="350" y="57" text-anchor="middle" font-family="serif" font-size="12" fill="#0f172a">G₂</text>
+  <!-- Cross arrows indicating mutual preference -->
+  <path d="M 155,56 Q 210,44 265,56" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <path d="M 265,98 Q 210,110 155,98" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#arrG)"/>
+</svg>

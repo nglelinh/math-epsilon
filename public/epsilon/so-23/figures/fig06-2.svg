@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 305" width="320" height="305">
+  <rect width="320" height="305" fill="#ffffff"/>
+  <!-- Outer dashed square -->
+  <rect x="50" y="55" width="220" height="220" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,5"/>
+  <!-- Dashed diagonals from O to top corners -->
+  <line x1="160" y1="275" x2="50" y2="55" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,5"/>
+  <line x1="160" y1="275" x2="270" y2="55" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,5"/>
+  <!-- Semicircle -->
+  <path d="M 50 275 A 110 110 0 0 1 270 275 Z" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <!-- Triangle ABC filled yellow -->
+  <polygon points="50,275 160,165 270,275" fill="#f5eb16" stroke="#111111" stroke-width="1.5"/>
+  <!-- Square DEFG filled green -->
+  <polygon points="123.33,201.67 196.67,201.67 196.67,275.00 123.33,275.00" fill="#18e618" stroke="#111111" stroke-width="1.4"/>
+  <!-- Line QP -->
+  <line x1="78.01" y1="201.67" x2="241.99" y2="201.67" stroke="#111111" stroke-width="1.4"/>
+  <!-- Dashed lines OD, OE -->
+  <line x1="160" y1="275" x2="123.33" y2="201.67" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="160" y1="275" x2="196.67" y2="201.67" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Points -->
+  <circle cx="160" cy="275" r="2" fill="#111111"/>
+  <circle cx="123.33" cy="201.67" r="2" fill="#111111"/>
+  <circle cx="196.67" cy="201.67" r="2" fill="#111111"/>
+  <circle cx="196.67" cy="275.00" r="2" fill="#111111"/>
+  <circle cx="123.33" cy="275.00" r="2" fill="#111111"/>
+  <circle cx="241.99" cy="201.67" r="2" fill="#111111"/>
+  <circle cx="78.01" cy="201.67" r="2" fill="#111111"/>
+  <!-- Labels -->
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111111">
+    <text x="156" y="157">C</text>
+    <text x="46" y="290">B</text>
+    <text x="118.3" y="290">G</text>
+    <text x="155" y="290">O</text>
+    <text x="192.7" y="290">F</text>
+    <text x="267" y="290">A</text>
+    <text x="64.0" y="204.7">Q</text>
+    <text x="109.3" y="204.7">D</text>
+    <text x="201.7" y="197.7">E</text>
+    <text x="247.0" y="205.7">P</text>
+  </g>
+</svg>

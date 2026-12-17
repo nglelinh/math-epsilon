@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#15803d"/>
+  <g stroke="#ffffff" stroke-width="2" fill="none">
+    <!-- Outer boundary -->
+    <rect x="30" y="25" width="540" height="310"/>
+    <!-- Halfway line & center circle -->
+    <line x1="300" y1="25" x2="300" y2="335"/>
+    <circle cx="300" cy="180" r="46"/>
+    <circle cx="300" cy="180" r="2.5" fill="#ffffff"/>
+    <!-- Left penalty area & goal area -->
+    <rect x="30" y="82" width="84" height="196"/>
+    <rect x="30" y="135" width="28" height="90"/>
+    <circle cx="86" cy="180" r="2.5" fill="#ffffff"/>
+    <path d="M 114 143 A 46 46 0 0 1 114 217"/>
+    <rect x="20" y="160" width="10" height="40"/>
+    <!-- Right penalty area & goal area -->
+    <rect x="486" y="82" width="84" height="196"/>
+    <rect x="542" y="135" width="28" height="90"/>
+    <circle cx="514" cy="180" r="2.5" fill="#ffffff"/>
+    <path d="M 486 143 A 46 46 0 0 0 486 217"/>
+    <rect x="570" y="160" width="10" height="40"/>
+    <!-- Corner arcs -->
+    <path d="M 30 33 A 8 8 0 0 0 38 25"/>
+    <path d="M 562 25 A 8 8 0 0 0 570 33"/>
+    <path d="M 38 335 A 8 8 0 0 0 30 327"/>
+    <path d="M 570 327 A 8 8 0 0 0 562 335"/>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#f8fafc" font-weight="bold">
+    <text x="300" y="17" text-anchor="middle">Đường biên dọc 90–120m (chuẩn 105m)</text>
+    <text x="16" y="180" text-anchor="middle" transform="rotate(-90 16 180)">Đường biên ngang 45–90m (chuẩn 68m)</text>
+    <text x="72" y="75" text-anchor="middle">16,5m</text>
+    <text x="45" y="128" text-anchor="middle">5,5m</text>
+    <text x="86" y="196" text-anchor="middle">11m</text>
+    <text x="300" y="165" text-anchor="middle">Vòng tròn giữa sân R = 9,15m</text>
+    <text x="530" y="75" text-anchor="middle">Vùng cấm địa</text>
+  </g>
+</svg>
