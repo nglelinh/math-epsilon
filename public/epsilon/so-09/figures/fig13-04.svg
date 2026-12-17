@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 420" width="280" height="420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="232.74,388.72 134.76,219.00 134.76,306.50" stroke="none" stroke-width="1.5" fill="#f0abfc" stroke-linejoin="round"/>
+<polygon points="232.74,388.72 210.53,262.75 134.76,219.00" stroke="none" stroke-width="1.5" fill="#fef08a" stroke-linejoin="round"/>
+<circle cx="134.76" cy="306.50" r="87.50" stroke="#dc2626" stroke-width="1.1" fill="none" stroke-dasharray="4,3"/>
+<polygon points="168.79,26.00 104.83,388.72 232.74,388.72" stroke="#1e3a8a" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="104.83" y1="388.72" x2="210.53" y2="262.75" stroke="#dc2626" stroke-width="1.3"/>
+<line x1="232.74" y1="388.72" x2="134.76" y2="219.00" stroke="#dc2626" stroke-width="1.3"/>
+<line x1="134.76" y1="219.00" x2="134.76" y2="306.50" stroke="#16a34a" stroke-width="1.2"/>
+<line x1="134.76" y1="306.50" x2="232.74" y2="388.72" stroke="#16a34a" stroke-width="1.2"/>
+<line x1="134.76" y1="219.00" x2="210.53" y2="262.75" stroke="#16a34a" stroke-width="1.2"/>
+<circle cx="168.79" cy="26.00" r="2.6" fill="#0f172a"/>
+<text x="164.79" y="18.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">A</text>
+<circle cx="104.83" cy="388.72" r="2.6" fill="#0f172a"/>
+<text x="92.83" y="400.72" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">B</text>
+<circle cx="232.74" cy="388.72" r="2.6" fill="#0f172a"/>
+<text x="237.74" y="400.72" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">C</text>
+<circle cx="134.76" cy="219.00" r="2.6" fill="#0f172a"/>
+<text x="120.76" y="219.00" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">E</text>
+<circle cx="210.53" cy="262.75" r="2.6" fill="#0f172a"/>
+<text x="215.53" y="266.75" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">D</text>
+<circle cx="134.76" cy="306.50" r="2.6" fill="#0f172a"/>
+<text x="122.76" y="314.50" font-family="serif" font-style="italic" font-size="12" fill="#0f172a">O</text>
+</svg>
