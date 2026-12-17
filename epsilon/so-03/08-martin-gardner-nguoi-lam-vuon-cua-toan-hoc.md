@@ -132,18 +132,18 @@ Trái với những dự đoán cảm tính thông thường (theo nguyên lý D
 
 Một nghịch lý nổi tiếng khác được Gardner giới thiệu vào tháng 7 năm 1974 mà ngày nay chúng ta vẫn gọi là “Nghịch lý Newcomb”, bắt nguồn từ nhà toán học William Newcomb. Bài toán này như sau:
 
-Giả sử bạn tham gia một trò chơi và trước mặt bạn có hai chiếc hộp được đậy kín. Hộp 1 chắc chắn có chứa $$1.000$$\$, hộp thứ 2 có thể trống, hoặc chứa $$1.000.000$$\$. Bạn được phép chọn hoặc cả hai hộp hoặc chỉ chọn hộp thứ 2. Luật chơi còn cho biết thêm là người dẫn trò sẽ dự đoán trước đó xem bạn sẽ chọn phương án nào: nếu họ đoán bạn chọn cả 2 hộp thì sẽ để trống hộp thứ 2, và nếu họ đoán bạn chọn phương án chỉ chọn hộp thứ 2, họ sẽ đặt vào đó $$1.000.000$$\$. Nếu họ đoán bạn chọn ngẫu nhiên giữa hai phương án, họ cũng để hộp 2 trống. Và quan trọng hơn, người dẫn trò luôn đoán đúng ý định của bạn!
+Giả sử bạn tham gia một trò chơi và trước mặt bạn có hai chiếc hộp được đậy kín. Hộp 1 chắc chắn có chứa $$1.000\,\mathdollar$$, hộp thứ 2 có thể trống, hoặc chứa $$1.000.000\,\mathdollar$$. Bạn được phép chọn hoặc cả hai hộp hoặc chỉ chọn hộp thứ 2. Luật chơi còn cho biết thêm là người dẫn trò sẽ dự đoán trước đó xem bạn sẽ chọn phương án nào: nếu họ đoán bạn chọn cả 2 hộp thì sẽ để trống hộp thứ 2, và nếu họ đoán bạn chọn phương án chỉ chọn hộp thứ 2, họ sẽ đặt vào đó $$1.000.000\,\mathdollar$$. Nếu họ đoán bạn chọn ngẫu nhiên giữa hai phương án, họ cũng để hộp 2 trống. Và quan trọng hơn, người dẫn trò luôn đoán đúng ý định của bạn!
 
 *Các trường hợp có thể có cho nghịch lý Newcomb:*
 
 | Trường hợp | Dự đoán | Lựa chọn | Số tiền nhận được |
 | :---: | :---: | :---: | :---: |
-| TH1 | Cả 2 hộp | Cả 2 hộp | $$1.000$$\$ |
-| TH2 | Cả 2 hộp | Chỉ mở hộp 2 | $$0$$\$ |
-| TH3 | Chỉ mở hộp 2 | Cả 2 hộp | $$1.001.000$$\$ |
-| TH4 | Chỉ mở hộp 2 | Chỉ mở hộp 2 | $$1.000.000$$\$ |
+| TH1 | Cả 2 hộp | Cả 2 hộp | $$1.000\,\mathdollar$$ |
+| TH2 | Cả 2 hộp | Chỉ mở hộp 2 | $$0\,\mathdollar$$ |
+| TH3 | Chỉ mở hộp 2 | Cả 2 hộp | $$1.001.000\,\mathdollar$$ |
+| TH4 | Chỉ mở hộp 2 | Chỉ mở hộp 2 | $$1.000.000\,\mathdollar$$ |
 
-Bài toán được gọi là nghịch lý vì có hai cách suy luận trái nhau mà cả 2 đều có vẻ rất hợp lý. Lập luận thứ nhất cho rằng, bất kể chiến thuật của người dẫn trò ra sao, lấy cả 2 hộp luôn có lợi hơn. Điều này xảy ra vì nếu người dẫn trò đoán bạn chọn cả 2 hộp (TH1 và TH2) thì tối đa bạn cũng chỉ lấy được $$1.000$$\$ (ứng với TH1) và trong tình huống người dẫn trò đoán bạn chọn hộp 2 (TH3 và TH4) thì khi chọn cả 2 hộp (ứng với TH3) bạn được $$1.001.000$$\$. Lập luận thứ hai cho rằng, chỉ chọn hộp 2 mới là phương án đúng đắn, vì người dẫn trò luôn đoán đúng ý định của bạn, nên chỉ có TH1 và TH4 xảy ra, do vậy chọn phương án chỉ mở hộp 2 sẽ có lợi hơn với phần thưởng $$1.000.000$$\$.
+Bài toán được gọi là nghịch lý vì có hai cách suy luận trái nhau mà cả 2 đều có vẻ rất hợp lý. Lập luận thứ nhất cho rằng, bất kể chiến thuật của người dẫn trò ra sao, lấy cả 2 hộp luôn có lợi hơn. Điều này xảy ra vì nếu người dẫn trò đoán bạn chọn cả 2 hộp (TH1 và TH2) thì tối đa bạn cũng chỉ lấy được $$1.000\,\mathdollar$$ (ứng với TH1) và trong tình huống người dẫn trò đoán bạn chọn hộp 2 (TH3 và TH4) thì khi chọn cả 2 hộp (ứng với TH3) bạn được $$1.001.000\,\mathdollar$$. Lập luận thứ hai cho rằng, chỉ chọn hộp 2 mới là phương án đúng đắn, vì người dẫn trò luôn đoán đúng ý định của bạn, nên chỉ có TH1 và TH4 xảy ra, do vậy chọn phương án chỉ mở hộp 2 sẽ có lợi hơn với phần thưởng $$1.000.000\,\mathdollar$$.
 
 ### 3.4. Bài toán tô màu
 
@@ -169,7 +169,7 @@ Mandelbrot sống không xa Gardner khi bài này được viết, và trong th�
 
 Tháng 8 năm 1977, Martin Gardner cho đăng bài “Một cách mã hóa mới sẽ mất hàng triệu năm để giải mã”. Bài viết này đã giới thiệu phương pháp mã hóa RSA, một phương pháp mã hóa công khai mới mà trước đây không ai tin rằng có thể thực hiện được. Khi nhận được bài viết từ 3 tác giả Ron Rivest, Adi Shamir và Leonard Adleman, Gardner đã rất thích thú và có ấn tượng sâu sắc. Ông đã phá vỡ nguyên tắc thông thường của mình, chuẩn bị bài đăng từ trước đó nhiều tháng mà ngay lập tức xuất bản bài viết về phương pháp RSA.
 
-Để chứng tỏ khả năng của RSA, các tác giả đã gửi cho Gardner một thông điệp $$E$$ đã được mã hóa gồm 128 ký tự, cùng với khóa công khai $$s = 9007$$ và trao giải thưởng $$100$$\$ cho ai giải mã được thông điệp gốc của $$E$$.
+Để chứng tỏ khả năng của RSA, các tác giả đã gửi cho Gardner một thông điệp $$E$$ đã được mã hóa gồm 128 ký tự, cùng với khóa công khai $$s = 9007$$ và trao giải thưởng $$100\,\mathdollar$$ cho ai giải mã được thông điệp gốc của $$E$$.
 
 Mật mã RSA đã trở thành một tiêu chuẩn công nghiệp và các biến thể của nó vẫn đang được sử dụng cho đến ngày hôm nay. Trong thời gian gần đây các câu hỏi về độ an toàn của nó đã được xem xét lại. Và dù cho bài viết này của Gardner mang tính chất đột phá, nhưng tiêu đề của nó đã không hoàn toàn chính xác. Thông điệp trong thách thức đã được giải mã thành công vào khoảng tháng 4 năm 1994, chỉ 17 năm sau khi bài toán được đăng thay vì hàng triệu năm.
 
