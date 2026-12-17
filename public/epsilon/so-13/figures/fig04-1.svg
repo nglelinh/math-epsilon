@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260">
+  <rect width="680" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <!-- Camera housing -->
+  <rect x="135" y="18" width="525" height="225" rx="16" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="642" y="230" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ea580c">Máy ảnh số</text>
+  <!-- Top row -->
+  <rect x="20" y="34" width="90" height="58" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="65" y="67" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e3a8a">Thế giới thật</text>
+  <line x1="112" y1="63" x2="148" y2="63" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="155" y="34" width="90" height="58" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="200" y="67" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#111827">Ống kính</text>
+  <line x1="247" y1="63" x2="277" y2="63" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="284" y="34" width="96" height="58" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="332" y="59" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#111827">Các bộ lọc</text>
+  <text x="332" y="74" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#111827">quang học</text>
+  <line x1="382" y1="63" x2="412" y2="63" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="419" y="34" width="96" height="58" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="467" y="67" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#111827">CFA Pattern</text>
+  <line x1="517" y1="63" x2="547" y2="63" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="554" y="34" width="90" height="58" rx="4" fill="#dc2626" stroke="#991b1b" stroke-width="1.2"/>
+  <text x="599" y="67" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">CẢM BIẾN</text>
+  <text x="599" y="108" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1f2937">CCD/CMOS</text>
+
+  <!-- Turn down-left -->
+  <path d="M 599 116 L 599 169 L 525 169" fill="none" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- Bottom row (right to left) -->
+  <rect x="419" y="140" width="96" height="58" rx="4" fill="#60a5fa" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="467" y="173" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">Nội suy CFA</text>
+  <line x1="417" y1="169" x2="387" y2="169" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="284" y="140" width="96" height="58" rx="4" fill="#60a5fa" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="332" y="165" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">Xử lý trên</text>
+  <text x="332" y="180" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">máy ảnh</text>
+  <text x="332" y="213" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#1f2937">Cân bằng trắng, hiệu chỉnh nét...</text>
+  <line x1="282" y1="169" x2="252" y2="169" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="155" y="140" width="90" height="58" rx="4" fill="#60a5fa" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="200" y="165" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">Nén ảnh</text>
+  <text x="200" y="180" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">JPEG</text>
+  <line x1="153" y1="169" x2="118" y2="169" stroke="#ea580c" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="20" y="140" width="90" height="58" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="65" y="173" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e3a8a">Ảnh gốc</text>
+</svg>

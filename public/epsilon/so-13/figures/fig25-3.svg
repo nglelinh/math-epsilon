@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <rect width="300" height="240" fill="white"/>
+  <polygon points="150,30 70,210 230,210" fill="none" stroke="#222" stroke-width="1.6"/>
+  <line x1="70" y1="210" x2="190.0" y2="120.0" stroke="#1565c0" stroke-width="1.4"/>
+  <line x1="70" y1="210" x2="203.6" y2="150.6" stroke="#2e7d32" stroke-width="1.4"/>
+  <polyline points="199.5,141.5 190.4,145.5 194.5,154.7" fill="none" stroke="#2e7d32" stroke-width="1.2"/>
+  <circle cx="150" cy="30" r="2.3" fill="#222"/>
+  <circle cx="70" cy="210" r="2.3" fill="#222"/>
+  <circle cx="230" cy="210" r="2.3" fill="#222"/>
+  <circle cx="190.0" cy="120.0" r="2.3" fill="#222"/>
+  <circle cx="203.6" cy="150.6" r="2.3" fill="#222"/>
+  <text x="138" y="34" font-family="serif" font-style="italic" font-size="14">A</text>
+  <text x="54" y="216" font-family="serif" font-style="italic" font-size="14">B</text>
+  <text x="238" y="216" font-family="serif" font-style="italic" font-size="14">C</text>
+  <text x="198.0" y="120.0" font-family="serif" font-style="italic" font-size="14">D</text>
+  <text x="211.6" y="154.6" font-family="serif" font-style="italic" font-size="14">E</text>
+</svg>

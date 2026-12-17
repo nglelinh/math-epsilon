@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-134.8 -144.3 269.5 279.1" width="269" height="278">
+<rect x="-134.8" y="-144.3" width="269.5" height="279.1" fill="#ffffff"/>
+<circle cx="0.00" cy="0.00" r="109.77" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="-95.00" y1="55.00" x2="95.00" y2="55.00" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-95.00" y1="55.00" x2="-95.00" y2="-119.31" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-62.96" y1="-89.92" x2="-95.00" y2="-32.16" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-62.96" y1="-89.92" x2="-62.96" y2="55.00" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="95.00" y1="55.00" x2="-95.00" y2="-32.16" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="95.00" y1="55.00" x2="-95.00" y2="-119.31" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-62.96" y1="-89.92" x2="-0.00" y2="-55.00" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="0.00" y1="55.00" x2="-0.00" y2="-55.00" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="-62.96" y1="-89.92" x2="-95.00" y2="55.00" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="95.00" y1="55.00" x2="-62.96" y2="-89.92" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5,4"/>
+<circle cx="0.00" cy="0.00" r="3" fill="#111827"/>
+<circle cx="-95.00" cy="55.00" r="3" fill="#111827"/>
+<circle cx="95.00" cy="55.00" r="3" fill="#111827"/>
+<circle cx="0.00" cy="55.00" r="3" fill="#111827"/>
+<circle cx="-0.00" cy="-55.00" r="3" fill="#111827"/>
+<circle cx="-62.96" cy="-89.92" r="3" fill="#111827"/>
+<circle cx="-62.96" cy="55.00" r="3" fill="#111827"/>
+<circle cx="-95.00" cy="-32.16" r="3" fill="#dc2626"/>
+<circle cx="-95.00" cy="-119.31" r="3" fill="#111827"/>
+<text x="5.00" y="-5.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">O</text>
+<text x="-109.00" y="69.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">A</text>
+<text x="101.00" y="69.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">B</text>
+<text x="3.00" y="69.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">M</text>
+<text x="4.00" y="-61.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">K</text>
+<text x="-76.96" y="-97.92" font-family="serif" font-style="italic" font-size="14" fill="#111827">P</text>
+<text x="-66.96" y="71.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">H</text>
+<text x="-111.00" y="-28.16" font-family="serif" font-style="italic" font-size="14" fill="#111827">Q</text>
+<text x="-109.00" y="-125.31" font-family="serif" font-style="italic" font-size="14" fill="#111827">R</text>
+</svg>

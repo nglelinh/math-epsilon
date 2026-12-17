@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+  <rect width="420" height="320" fill="#ffffff"/>
+  <text x="210" y="26" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="16" fill="#111">All resistors are 1 &#937;</text>
+
+  <!-- Cube vertices:
+       Front face:
+         F_TL (130, 120), F_TR (250, 120), F_BR (250, 240), F_BL (130, 240)
+       Back face:
+         B_TL (190, 70), B_TR (310, 70), B_BR (310, 190), B_BL (190, 190)
+       Wait: in the original figure, A connects to B_TL=(170,60), B connects to F_BR? Let's match original:
+       Top-back-left = (170, 55), Top-back-right = (290, 55), Top-front-left = (120, 110), Top-front-right = (240, 110)
+       Bot-back-left = (170, 175), Bot-back-right = (290, 175), Bot-front-left = (120, 240), Bot-front-right = (240, 240)
+       A lead goes left from (170, 55) to (90, 55).
+       B lead goes right from (240, 240) to (320, 240).
+  -->
+  <!-- External leads -->
+  <line x1="95" y1="55" x2="170" y2="55" stroke="#111" stroke-width="1.8"/>
+  <text x="80" y="60" font-family="sans-serif" font-weight="bold" font-size="16" fill="#111">A</text>
+  <line x1="240" y1="240" x2="315" y2="240" stroke="#111" stroke-width="1.8"/>
+  <text x="323" y="245" font-family="sans-serif" font-weight="bold" font-size="16" fill="#111">B</text>
+
+  <!-- 12 edges with resistors -->
+  <!-- 1. Top-back: (170,55) -> (290,55) -->
+  <polyline points="170,55 205,55 210,48 218,62 226,48 234,62 242,48 250,62 255,55 290,55" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 2. Top-front: (120,115) -> (240,115) -->
+  <polyline points="120,115 155,115 160,108 168,122 176,108 184,122 192,108 200,122 205,115 240,115" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 3. Bot-back: (170,180) -> (290,180) -->
+  <polyline points="170,180 205,180 210,173 218,187 226,173 234,187 242,173 250,187 255,180 290,180" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 4. Bot-front: (120,240) -> (240,240) -->
+  <polyline points="120,240 155,240 160,233 168,247 176,233 184,247 192,233 200,247 205,240 240,240" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+
+  <!-- 5. Vert-front-left: (120,115) -> (120,240) -->
+  <polyline points="120,115 120,152 113,157 127,165 113,173 127,181 113,189 127,197 120,202 120,240" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 6. Vert-front-right: (240,115) -> (240,240) -->
+  <polyline points="240,115 240,152 233,157 247,165 233,173 247,181 233,189 247,197 240,202 240,240" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 7. Vert-back-left: (170,55) -> (170,180) -->
+  <polyline points="170,55 170,92 163,97 177,105 163,113 177,121 163,129 177,137 170,142 170,180" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 8. Vert-back-right: (290,55) -> (290,180) -->
+  <polyline points="290,55 290,92 283,97 297,105 283,113 297,121 283,129 297,137 290,142 290,180" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+
+  <!-- 9. Diag-top-left: (170,55) -> (120,115) -->
+  <polyline points="170,55 157,70 162,76 147,75 152,88 137,87 142,100 133,100 120,115" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 10. Diag-top-right: (290,55) -> (240,115) -->
+  <polyline points="290,55 277,70 282,76 267,75 272,88 257,87 262,100 253,100 240,115" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 11. Diag-bot-left: (170,180) -> (120,240) -->
+  <polyline points="170,180 157,195 162,201 147,200 152,213 137,212 142,225 133,225 120,240" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- 12. Diag-bot-right: (290,180) -> (240,240) -->
+  <polyline points="290,180 277,195 282,201 267,200 272,213 257,212 262,225 253,225 240,240" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+
+  <!-- Vertices -->
+  <circle cx="170" cy="55" r="3.5" fill="#111"/>
+  <circle cx="290" cy="55" r="3.5" fill="#111"/>
+  <circle cx="120" cy="115" r="3.5" fill="#111"/>
+  <circle cx="240" cy="115" r="3.5" fill="#111"/>
+  <circle cx="170" cy="180" r="3.5" fill="#111"/>
+  <circle cx="290" cy="180" r="3.5" fill="#111"/>
+  <circle cx="120" cy="240" r="3.5" fill="#111"/>
+  <circle cx="240" cy="240" r="3.5" fill="#111"/>
+</svg>

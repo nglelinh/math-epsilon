@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-125.0 -140.5 250.0 265.5" width="250" height="265">
+<rect x="-125.0" y="-140.5" width="250.0" height="265.5" fill="#ffffff"/>
+<circle cx="0.00" cy="0.00" r="100.00" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="-100.00" y1="0.00" x2="100.00" y2="0.00" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-100.00" y1="0.00" x2="-100.00" y2="-115.47" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-50.00" y1="-86.60" x2="-100.00" y2="-57.74" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="-50.00" y1="-86.60" x2="-50.00" y2="0.00" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="100.00" y1="0.00" x2="-100.00" y2="-57.74" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="100.00" y1="0.00" x2="-100.00" y2="-115.47" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="0.00" y1="0.00" x2="-50.00" y2="-86.60" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5,4"/>
+<circle cx="0.00" cy="0.00" r="3" fill="#111827"/>
+<circle cx="-100.00" cy="0.00" r="3" fill="#111827"/>
+<circle cx="100.00" cy="0.00" r="3" fill="#111827"/>
+<circle cx="-50.00" cy="-86.60" r="3" fill="#111827"/>
+<circle cx="-50.00" cy="0.00" r="3" fill="#111827"/>
+<circle cx="-100.00" cy="-57.74" r="3" fill="#dc2626"/>
+<circle cx="-100.00" cy="-115.47" r="3" fill="#111827"/>
+<text x="-4.00" y="16.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">O</text>
+<text x="-116.00" y="12.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">A</text>
+<text x="108.00" y="12.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">B</text>
+<text x="-60.00" y="-96.60" font-family="serif" font-style="italic" font-size="14" fill="#111827">P</text>
+<text x="-54.00" y="16.00" font-family="serif" font-style="italic" font-size="14" fill="#111827">H</text>
+<text x="-116.00" y="-55.74" font-family="serif" font-style="italic" font-size="14" fill="#111827">Q</text>
+<text x="-116.00" y="-121.47" font-family="serif" font-style="italic" font-size="14" fill="#111827">R</text>
+</svg>
